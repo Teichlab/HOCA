@@ -1,0 +1,10 @@
+R packages used by MiloR scripts:
+- miloR
+- SingleCellExperiment
+- S4Vectors
+- Matrix
+- data.table
+- ggplot2
+- dplyr
+- scales
+- BiocParallel

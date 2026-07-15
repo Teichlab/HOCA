@@ -1,0 +1,19 @@
+name: scGPT
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch==2.3.0
+      - torchvision==0.18.0
+      - torchaudio==2.3.0
+      - scgpt==0.2.4
+      - scanpy==1.11.5
+      - scikit-learn==1.7.2
+      - gdown==6.0.0
+      - faiss-cpu==1.13.2
+      - ipython==8.39.0
+      - joblib==1.5.3
+      - tqdm==4.67.3
+      - -e .

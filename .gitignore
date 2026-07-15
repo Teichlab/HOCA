@@ -1,0 +1,14 @@
+# build scratch — not part of the release
+_build_logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# large data / models are referenced, never committed
+*.h5ad
+*.pt
+*.pkl
+*.mtx
+# pip wheels / build artefacts
+*.whl
+*.tar.gz
+src/pipeline/oracle/

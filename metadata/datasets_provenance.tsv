@@ -1,0 +1,50 @@
+primary_accession	accession_type	source_publication_title	first_author	year	journal	DOI	PMID	PMCID
+E-MTAB-10596	ArrayExpress	Organoids from human tooth showing epithelial stemness phenotype and differentiation potential	Hemeryck	2022	Cell Mol Life Sci	10.1007/s00018-022-04183-8	35217915	PMC8881251
+E-MTAB-13687	ArrayExpress	An Atlas of Cells in the Human Tonsil	Massoni-Badosa	2024	Immunity	10.1016/j.immuni.2024.01.006	38301653	PMC10869140
+E-MTAB-9005	ArrayExpress	Single-cell analysis of human B cell maturation predicts how antibody class switching shapes selection dynamics	King	2021	Sci Immunol	10.1126/sciimmunol.abe6291	33579751	NA
+GSE139324	GEO	Immune Landscape of Viral- and Carcinogen-Driven Head and Neck Cancer	Cillo	2020	Immunity	10.1016/j.immuni.2019.11.014	31924475	PMC7201194
+GSE146123	GEO	Dental cell type atlas reveals stem and differentiated cell types in mouse and human teeth	Krivanek	2020	Nat Commun	10.1038/s41467-020-18512-7	32968047	PMC7511944
+GSE152042	GEO	Defining human mesenchymal and epithelial heterogeneity in response to oral inflammatory disease	Caetano	2021	Elife	10.7554/elife.62810	33393902	PMC7781605
+GSE161267	GEO	A single-cell atlas of human teeth	Pagella	2021	iScience	10.1016/j.isci.2021.102405	33997688	PMC8099559
+GSE163633	GEO	Extricating human tumour immune alterations from tissue inflammation	Mair	2022	Nature	10.1038/s41586-022-04718-w	35545675	PMC9132772
+GSE164241	GEO	Human oral mucosa cell atlas reveals a stromal-neutrophil axis regulating tissue immunity	Williams	2021	Cell	10.1016/j.cell.2021.05.013	34129837	PMC8359928
+GSE172577	GEO	Single-cell profiling of tumor-infiltrating TCF1/TCF7(+) T cells reveals a T lymphocyte subset associated with tertiary lymphoid structures/organs and a superior prognosis in oral cancer	Peng	2021	Oral Oncology	10.1016/j.oraloncology.2021.105348	34044317	NA
+GSE173468	GEO	Pan-cancer T cell atlas links a cellular stress response state to immunotherapy resistance	Chu	2023	Nat Med	10.1038/s41591-023-02371-y	37248301	PMC11421770
+GSE180544	GEO	Salivary ZG16B expression loss follows exocrine gland dysfunction related to oral chronic graft-versus-host disease	Costa-da-Silva	2022	iScience	10.1016/j.isci.2021.103592	35005541	PMC8718990
+GSE181688	GEO	Single-Cell Sequencing Unveils the Heterogeneity of Nonimmune Cells in Chronic Apical Periodontitis	Lin	2021	Front Cell Dev Biol	10.3389/fcell.2021.820274	35237614	PMC8883837
+GSE181919	GEO	Single-cell transcriptome profiling of the stepwise progression of head and neck cancer	Choi	2023	Nat Commun	10.1038/s41467-023-36691-x	36828832	PMC9958029
+GSE182227	GEO	Cellular states are coupled to genomic and viral heterogeneity in HPV-related oropharyngeal carcinoma	Puram	2023	Nat Genet	10.1038/s41588-023-01357-3	37012457	PMC10191634
+GSE185222	GEO	Single-Cell Transcriptomic Profiling of Human Dental Pulp in Sound and Carious Teeth: A Pilot Study	Opasawatchai	2022	Frontiers in Dental Medicine	10.3389/fdmed.2021.806294	NA	NA
+GSE185965	GEO	Ferroptosis Signature Shapes the Immune Profiles to Enhance the Response to Immune Checkpoint Inhibitors in Head and Neck Cancer	Chung	2023	Adv Sci (Weinh)	10.1002/advs.202204514	37026630	PMC10214241
+GSE188478	GEO	Transcriptomic Mapping for Human Parotid Gland at Single-Cell Resolution	Chen	2022	J Dent Res	10.1177/00220345221076069	35220796	NA
+GSE197680	GEO	Integration of single-cell RNA sequencing of endothelial cells and proteomics to unravel the role of ICAM1-PTGS2 communication in apical periodontitis: A laboratory investigation	Lv	2024	Int Endod J	10.1111/iej.14080	38713190	NA
+GSE199169	GEO	High-Resolution Transcriptomic Landscape of the Human Submandibular Gland	Horeth	2023	J Dent Res	10.1177/00220345221147908	36726292	PMC10249006
+GSE207502	GEO	Mural cell composition and functional analysis in the healing process of human gingiva from periodontal intrabony defects	Zhu	2023	Arch Oral Biol	10.1016/j.archoralbio.2023.105687	36947913	NA
+GSE211630	GEO	CD8(+) tissue-resident memory T cells induce oral lichen planus erosion via cytokine network	Qing	2023	Elife	10.7554/elife.83981	37555396	PMC10465124
+GSE216852	GEO	Increased retinoic acid signaling decreases lung metastasis in salivary adenoid cystic carcinoma by inhibiting the noncanonical Notch1 pathway	Zhou	2023	Exp Mol Med	10.1038/s12276-023-00957-7	36879115	PMC10073150
+GSE217603	GEO	NKT cells contribute to alleviating lung metastases in adenoid cystic carcinoma	Feng	2023	MedComm – Oncology	10.1002/mog2.29	NA	NA
+GSE217720	GEO	Distinct Fibroblast Progenitor Subpopulation Expedites Regenerative Mucosal Healing by Immunomodulation	Ko	2023	J Exp Med	10.1084/jem.20221350	36584405	PMC9827523
+GSE227731	GEO	Single-Cell Transcriptomic Analysis of Dental Pulp and Periodontal Ligament Stem Cells	Yang	2024	J Dent Res	10.1177/00220345231205283	37982164	PMC10850875
+GSE247582	GEO	Expansion of CD4+ cytotoxic T lymphocytes with specific gene expression patterns may contribute to suppression of tumor immunity in oral squamous cell carcinoma: single-cell analysis and in vitro experiments	Chen	2023	Front Immunol	10.3389/fimmu.2023.1305783	38077321	PMC10702345
+GSE251953	GEO	Extracellular matrix remodelling in dental pulp tissue of carious human teeth through the prism of single-cell RNA sequencing	Balic	2023	Int J Oral Sci	10.1038/s41368-023-00238-z	37532703	PMC10397277
+GSE262446	GEO	DPSCs regulate epithelial-T cell interactions in oral submucous fibrosis	Wang	2024	Stem Cell Res Ther	10.1186/s13287-024-03720-5	38650025	PMC11036714
+GSE266897	GEO	Single-cell and spatially resolved interactomics of tooth-associated keratinocytes in periodontitis	Easter	2024	Nat Commun	10.1038/s41467-024-49037-y	38876998	PMC11178863
+GSE272409	GEO	Molecular and spatial analysis of tertiary lymphoid structures in Sjogren's syndrome	Nayar	2025	Nat Commun	10.1038/s41467-024-54686-0	39747819	PMC11697438
+GSE274562	GEO	Insulin-like growth factor binding protein 7 identified in aged dental pulp by single-cell RNA sequencing	Tong	2025	J Adv Res	10.1016/j.jare.2024.12.018	39674503	PMC12793749
+GSE280528	GEO	Thymosin α1 alleviates pulpitis by inhibiting ferroptosis of dental pulp cells	Wu	2025	Int J Oral Sci	10.1038/s41368-025-00394-4	41087337	PMC12521540
+GSE280982	GEO	Radiation therapy results in preferential tumor antigen-specific lymphodepletion in head and neck cancer	Zenga	2025	Nat Commun	10.1038/s41467-025-60827-w	40593620	PMC12219838
+GSE286827	GEO	4-1BB(+) Tregs and inhibitory progenitor exhausted T cells confer resistance to anti-PD-L1 and anti-CTLA-4 combination therapy	Cha	2025	Cell Reports Medicine	10.1016/j.xcrm.2025.102408	41045934	PMC12629806
+GSE294254	GEO	Single-cell transcriptomics reveals cellular evolution underlying pleomorphic adenoma recurrence and malignant transformation	Li	2025	Sci Rep	10.1038/s41598-025-19764-3	41087442	PMC12521576
+GSE298850	GEO	An integrated single-cell and spatial proteotranscriptomics atlas of fibroblast-driven immunoregulation within the human adult oral cavity	Matuck	2026	Cell Press Blue	10.1016/j.cpblue.2026.100007	42147490	NA
+GSE317219	GEO	An integrated single-cell and spatial proteotranscriptomics atlas of fibroblast-driven immunoregulation within the human adult oral cavity	Matuck	2026	Cell Press Blue	10.1016/j.cpblue.2026.100007	42147490	NA
+HRA001006	GSA-Human	TDO2+ myofibroblasts mediate immune suppression in malignant transformation of squamous cell carcinoma	Hu	2022	J Clin Invest	10.1172/jci157649	35972800	PMC9525123
+HRA002370	GSA-Human	Single-cell immune profiling reveals immune responses in Oral Lichen Planus	Li	2023	Front Immunol	10.3389/fimmu.2023.1182732	37090715	PMC10116058
+HRA003753	GSA-Human	Single-Cell Transcriptomes and Immune Repertoires Reveal the Cell State and Molecular Changes in Pemphigus Vulgaris	Duan	2024	J Immunol	10.4049/jimmunol.2300312	38117802	NA
+HRA004340	GSA-Human	Single_cell transcriptome dissecting the microenvironment remodeled by PD1 blockade combined with photodynamic therapy in a mouse model of oral carcinogenesis	Dong	2024	MedComm	10.1002/mco2.636	38962427	PMC11220179
+HRA010197	GSA-Human	Single-cell and molecular insights into the immunopathogenic mechanisms of oral mucous membrane pemphigoid	Kuang	2025	Comput Struct Biotechnol J	10.1016/j.csbj.2025.10.062	41357299	PMC12677065
+HRA010961	GSA-Human	NRF2 modulates WNT signaling pathway to enhance photodynamic therapy resistance in oral leukoplakia	Xu	2025	EMBO Mol Med	10.1038/s44321-025-00256-w	40494896	PMC12254380
+Milne SG data	NA	NA	Milne	NA	NA	NA	NA	NA
+OralDB	OralDB	OralDB: A Transcriptomic Resource for Mechanistic Exploration in Oral Diseases	Li	2024	OralDB	10.1177/00220345251410498	41796996	NA
+https://cellxgene.cziscience.com/collections/3c34e6f1-6827-47dd-8e19-9edcd461893f	CELLxGENE	Single cell and spatial analysis of immune-hot and immune-cold tumours identifies fibroblast subtypes associated with distinct immunological niches and positive immunotherapy response	Jenkins	2025	Mol Cancer	10.1186/s12943-024-02191-9	39757146	PMC11702232
+GSE201333	GEO	The Tabula Sapiens: A multiple-organ, single-cell transcriptomic atlas of humans	Tabula	2022	Science	10.1126/science.abl4896	35549404	PMC9812260
+phs002446.v1.p1	dbGaP	An integrated single-cell and spatial proteotranscriptomics atlas of fibroblast-driven immunoregulation within the human adult oral cavity	NA	NA	NA	NA	NA	NA

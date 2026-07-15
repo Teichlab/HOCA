@@ -1,0 +1,10 @@
+# Python packages required by the plotting scripts
+# Exact versions were not pinned during interactive figure editing; use a modern scientific Python stack.
+anndata
+scanpy
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn

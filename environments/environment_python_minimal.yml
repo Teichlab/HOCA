@@ -1,0 +1,15 @@
+name: hoca_fig3_replot
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - h5py
+  - scipy
+  - pip
+  - pip:
+      - scanpy
+      - anndata

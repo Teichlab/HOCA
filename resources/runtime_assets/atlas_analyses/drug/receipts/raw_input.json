@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "atlas": "${HOCA_DATA}/atlas/HOCA_Joint.h5ad",
+  "cells": 2235254,
+  "genes": 124,
+  "all_gene_denominator": 33570,
+  "CSR_entries": 4975948719,
+  "ordered_cells_sha256": "511473893fe0d296e3fce5b56db4f05987e0e899533d87b3c2f50d05c06a2084"
+}

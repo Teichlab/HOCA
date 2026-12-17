@@ -1,0 +1,9 @@
+{
+  "sha256": "fed1fac0cbfc570b29c8e95ea2e93d4896630e2d5171e38603868f1290d6dd9e",
+  "cells": 674235,
+  "genes": 33570,
+  "native_cell_sha256": "893b6f50d0d55c837156264c2c907d58efc861a9f66909201528083ec063687f",
+  "gene_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+  "Level3_sha256": "ff7453717b94e2f8644918571dbdaf583cd25f825f180ac8ddb1affd115504d6",
+  "raw_counts_and_order_exact_to_registered_scoring_input": true
+}

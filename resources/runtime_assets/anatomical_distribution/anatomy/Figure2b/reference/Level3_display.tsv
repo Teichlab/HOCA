@@ -1,0 +1,40 @@
+source_label	colour	display_label
+Skeletal muscle	#8c564b	Muscle
+Melanocyte	#5e4a8a	Melanocyte
+Schwann cell	#b9a6cf	Schwann
+Arterial endothelial cell	#7f1d1d	Art. endo
+Venous endothelial cell	#a33a3a	Ven. endo
+Lymphatic endothelial cell	#c75d5d	Lym. endo
+Capillary endothelial cell	#de8a8a	Cap. endo
+Pericyte	#525252	Pericyte
+Vascular smooth muscle	#bdbdbd	VSMC
+Ductal epithelium	#1b7837	Ductal
+Acinar epithelium	#2f8f46	Acinar
+Myoepithelium	#4f9f5a	Myoepi
+Basal epithelium	#79b96f	Basal epi
+Specialized epithelium	#a0c96d	Spec. epi
+Suprabasal epithelium	#c5d982	Supra epi
+Junctional epithelium	#e1e6a3	Junc. epi
+Pulp stroma	#7f7a34	"Pulp
+stroma"
+Non-pulp stroma	#c7bf63	"Non-pulp
+stroma"
+Macrophage	#9c5a1a	Macro
+Dendritic cell	#c2742d	DC
+Monocyte	#dc944c	Monocyte
+Mast cell	#e8b27a	Mast
+Granulocyte	#f0cda5	Gran
+Osteoclast	#b37b3b	Osteoclast
+CD4 T cell	#084081	CD4 T
+CD8 T cell	#0868ac	CD8 T
+Follicular helper T cell	#2b8cbe	Tfh
+MAIT cell	#74a9cf	MAIT
+Gamma-delta T cell	#5595bc	g-d T
+Regulatory T cell	#d0d1e6	Treg
+NK cell	#c77dbb	NK
+Innate lymphoid cell	#d49acb	ILC
+Memory B cell	#1b6f73	Memory B
+Naive B cell	#4fa7aa	Naive B
+GC B cell	#9bd2d0	GC B
+Mature B cell	#36898b	Mature B
+Plasma cell	#c7a6cf	Plasma

@@ -1,0 +1,38 @@
+number	source_label	display_label	colour	marker_x_pt	baseline_y_pt	text_x_pt
+1	Skeletal muscle	Muscle	#8c564b	21.2115	292.786	29.0032
+2	Melanocyte	Melanocyte	#5e4a8a	21.2115	308.096	29.0032
+3	Schwann cell	Schwann	#b9a6cf	21.2115	316.336	29.0032
+4	Arterial endothelial cell	Arterial endo	#7f1d1d	21.2115	338.176	29.0032
+5	Venous endothelial cell	Venous endo	#a33a3a	21.2115	346.416	29.0032
+6	Lymphatic endothelial cell	Lymphatic endo	#c75d5d	21.2115	354.656	29.0032
+7	Capillary endothelial cell	Capillary endo	#de8a8a	21.2115	362.896	29.0032
+8	Pericyte	Pericyte	#525252	21.2115	371.136	29.0032
+9	Vascular smooth muscle	VSMC	#bdbdbd	21.2115	379.376	29.0032
+10	Ductal epithelium	Ductal	#1b7837	101.5608	294.866	109.3511
+11	Acinar epithelium	Acinar	#2f8f46	101.5608	303.104	109.3511
+12	Myoepithelium	Myoepithelial	#4f9f5a	101.5608	311.342	109.3511
+13	Basal epithelium	Basal epi	#79b96f	101.5608	319.58	109.3511
+14	Specialized epithelium	Specialized epi	#a0c96d	101.5608	327.818	109.3511
+15	Suprabasal epithelium	Suprabasal epi	#c5d982	101.5608	336.056	109.3511
+16	Junctional epithelium	Junctional epi	#e1e6a3	101.5608	344.294	109.3511
+17	Pulp stroma	Pulp stroma	#7f7a34	101.5608	362.386	109.3511
+18	Non-pulp stroma	Non-pulp stroma	#c7bf63	101.5608	371.056	109.3511
+19	Macrophage	Macrophage	#9c5a1a	101.5608	379.296	109.3511
+20	Dendritic cell	DC	#c2742d	178.1	294.866	185.9077
+21	Monocyte	Monocyte	#dc944c	178.1	303.104	185.9077
+22	Mast cell	Mast	#e8b27a	178.1	311.342	185.9077
+23	Granulocyte	Granulocyte	#f0cda5	178.1	319.58	185.9077
+24	Osteoclast	Osteoclast	#b37b3b	178.1	327.818	185.9077
+25	CD4 T cell	CD4 T	#084081	178.1	337.194	185.9077
+26	CD8 T cell	CD8 T	#0868ac	178.1	345.432	185.9077
+27	Follicular helper T cell	Follicular T	#2b8cbe	178.1	353.67	185.9077
+28	MAIT cell	MAIT	#74a9cf	178.1	361.908	185.9077
+29	Gamma-delta T cell	Gamma-delta T	#5595bc	178.1	370.146	185.9077
+30	Regulatory T cell	Treg	#d0d1e6	178.1	378.384	185.9077
+31	NK cell	NK	#c77dbb	246.2	294.866	254.0181
+32	Innate lymphoid cell	ILC	#d49acb	246.2	303.104	254.0181
+33	Memory B cell	Memory B	#1b6f73	246.2	321.346	254.0181
+34	Naive B cell	Naive B	#4fa7aa	246.2	329.584	254.0181
+35	GC B cell	GC B	#9bd2d0	246.2	337.822	254.0181
+36	Mature B cell	Mature B	#36898b	246.2	346.06	254.0181
+37	Plasma cell	Plasma	#c7a6cf	246.2	364.296	254.0181

@@ -1,0 +1,21 @@
+tissue_metadata	column_number	display_label	n_cells	n_samples
+Buccal Mucosa	1	Buccal	91439	16
+Gingival Mucosa	2	Gingiva	60638	16
+Hard Palatal Mucosa	3	Hard pal.	6511	2
+Labial Mucosa	4	Labial	1891	5
+Lateral Tongue Mucosa	5	Lat. tongue	25560	7
+Posterior Tongue Mucosa	6	Post. tongue	8447	1
+Filiform Papillae	7	Filiform pap.	4030	2
+Circumvallate Papillae	8	Circumv. pap.	10047	2
+Dental Pulp	9	Pulp	84911	17
+Apical Papilla	10	Apical pap.	13046	2
+Dental Follicle	11	Follicle	3780	2
+Periodontal Ligament (PDL)	12	PDL	3670	5
+Parotid Gland	13	Parotid	48141	8
+Labial Minor SGs	14	Labial SG	45399	13
+Lingual Minor SGs	15	Lingual SG	18084	2
+Submandibular Gland	16	Submand.	15721	3
+Soft Palatal Mucosa	17	Soft pal.	915	2
+Oropharyngeal Mucosa	18	Orophar.	35575	14
+Lower Laryngopharyngeal Mucosa	19	Laryngophar.	4453	1
+Palatine Tonsil	20	Tonsil	169880	13

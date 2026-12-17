@@ -1,0 +1,7 @@
+row_order	current_label	native_current_parent	lineage
+1	Pericyte SPARC+	Pericyte	Mural
+3	Universal fibroblast	Non-pulp stroma	Fibro-stroma
+9	Fibroblast CXCL13/CXCL6+	Non-pulp stroma	Fibro-stroma
+4	Venous endothelial cell IL6+	Venous endothelial cell	Endothelium
+10	Venous endothelial cell COL15A1+	Venous endothelial cell	Endothelium
+7	Capillary endothelial cell CD36+	Capillary endothelial cell	Endothelium

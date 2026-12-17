@@ -1,0 +1,40 @@
+drug_order	drug	group	display	colour	group_label
+0	Nintedanib	fibrovascular remodel	Nintedanib	#637939	"Fibro-
+vascular"
+1	Imatinib	fibrovascular remodel	Imatinib	#637939	"Fibro-
+vascular"
+2	Tivozanib	fibrovascular remodel	Tivozanib	#637939	"Fibro-
+vascular"
+3	Dexamethasone	mucosal immune standards	Dexamethasone	#E7BA52	"Mucosal
+immune"
+4	Tacrolimus Anhydrous	mucosal immune standards	Tacrolimus	#E7BA52	"Mucosal
+immune"
+5	Cyclosporine	mucosal immune standards	Cyclosporine	#E7BA52	"Mucosal
+immune"
+6	Abrocitinib	JAK/TYK axis	Abrocitinib	#393B79	"JAK/TYK
+axis"
+7	Baricitinib	JAK/TYK axis	Baricitinib	#393B79	"JAK/TYK
+axis"
+8	Ritlecitinib	JAK/TYK axis	Ritlecitinib	#393B79	"JAK/TYK
+axis"
+9	Tocilizumab	IL-axis biologic	Tocilizumab	#843C39	"IL-axis
+biologic"
+10	Siltuximab	IL-axis biologic	Siltuximab	#843C39	"IL-axis
+biologic"
+11	Dupilumab	IL-axis biologic	Dupilumab	#843C39	"IL-axis
+biologic"
+12	Adalimumab	TNF axis	Adalimumab	#AD494A	TNF
+13	Etanercept	TNF axis	Etanercept	#AD494A	TNF
+14	Axatilimab	myeloid / CSF1R	Axatilimab	#D6616B	CSF1R
+15	Pexidartinib	myeloid / CSF1R	Pexidartinib	#D6616B	CSF1R
+16	Celecoxib	COX / NSAID	Celecoxib	#8C6D31	COX2
+17	Diclofenac	COX / NSAID	Diclofenac	#8C6D31	COX2
+18	Apremilast	PDE4 / antimetabolite	Apremilast	#BD9E39	"PDE4/
+DHFR"
+19	Methotrexate	PDE4 / antimetabolite	Methotrexate	#BD9E39	"PDE4/
+DHFR"
+20	Cetuximab	OSCC EGFR	Cetuximab	#6B6ECF	EGFR
+21	Pembrolizumab	OSCC checkpoint	Pembrolizumab	#5254A3	"Check
+point"
+22	Relatlimab	OSCC checkpoint	Relatlimab	#5254A3	"Check
+point"

@@ -1,0 +1,252 @@
+study_current	sample_id	condition	celltype_level4	cells	UMI_total
+Williams et al. 2021	GSM5005053	Healthy	Fibroblast CXCL13/CXCL6+	272	913373
+Williams et al. 2021	GSM5005053	Healthy	Peri-epithelial fibroblast GREM2+	317	862682
+Williams et al. 2021	GSM5005056	Healthy	Peri-epithelial fibroblast GREM2+	271	569172
+Williams et al. 2021	GSM5005057	Healthy	Peri-epithelial fibroblast ASIP+	258	420411
+Williams et al. 2021	GSM5005052	Healthy	Fibroblast CXCL13/CXCL6+	1262	5702088
+Caetano et al. 2021	GSM4600897	Healthy	Perivascular fibroblast	101	744031
+Caetano et al. 2021	GSM4600896	Healthy	Fibroblast CXCL13/CXCL6+	18	483410
+Caetano et al. 2021	GSM4600896	Healthy	Perivascular fibroblast	4	122291
+Caetano et al. 2021	GSM4600896	Healthy	Peri-epithelial fibroblast GREM2+	13	316434
+Caetano et al. 2021	GSM4600896	Healthy	Peri-epithelial fibroblast TNFRSF11B+	1	29733
+Caetano et al. 2021	GSM4600896	Healthy	Fibroblast PRSS35+	2	35925
+Caetano et al. 2021	GSM4600897	Healthy	Fibroblast CXCL13/CXCL6+	95	1168463
+Caetano et al. 2021	GSM4600897	Healthy	Fibroblast PRSS35+	45	458366
+Caetano et al. 2021	GSM4600897	Healthy	Peri-epithelial fibroblast GREM2+	68	585895
+Caetano et al. 2021	GSM4600897	Healthy	Peri-epithelial fibroblast TNFRSF11B+	30	293553
+Caetano et al. 2021	GSM4600897	Healthy	Peri-epithelial fibroblast ASIP+	6	60625
+Caetano et al. 2021	GSM4600897	Healthy	Stress-responsive fibroblast	11	74352
+Caetano et al. 2021	GSM4600897	Healthy	Universal fibroblast	1	8262
+Caetano et al. 2021	GSM4600897	Healthy	Inflammatory fibroblast	2	10858
+Williams et al. 2021	GSM5005054	Healthy	Peri-epithelial fibroblast GREM2+	154	657640
+Williams et al. 2021	GSM5005054	Healthy	Stress-responsive fibroblast	128	490010
+Williams et al. 2021	GSM5005054	Healthy	Perivascular fibroblast	116	334408
+Williams et al. 2021	GSM5005054	Healthy	Universal fibroblast	25	96181
+Williams et al. 2021	GSM5005054	Healthy	Fibroblast PRSS35+	2	8441
+Williams et al. 2021	GSM5005054	Healthy	Fibroblast CXCL13/CXCL6+	2	4659
+Williams et al. 2021	GSM5005054	Healthy	Fibroblast WNT16+	2	3708
+Williams et al. 2021	GSM5005054	Healthy	Inflammatory fibroblast	1	2860
+Williams et al. 2021	GSM5005053	Healthy	Peri-epithelial fibroblast ASIP+	22	74954
+Williams et al. 2021	GSM5005053	Healthy	Fibroblast PRSS35+	125	420272
+Williams et al. 2021	GSM5005053	Healthy	Peri-epithelial fibroblast TNFRSF11B+	95	226839
+Williams et al. 2021	GSM5005053	Healthy	Perivascular fibroblast	188	381234
+Williams et al. 2021	GSM5005053	Healthy	Stress-responsive fibroblast	57	132139
+Williams et al. 2021	GSM5005053	Healthy	Inflammatory fibroblast	3	5844
+Williams et al. 2021	GSM5005053	Healthy	Universal fibroblast	5	9040
+Williams et al. 2021	GSM5005056	Healthy	Stress-responsive fibroblast	188	240058
+Williams et al. 2021	GSM5005056	Healthy	Fibroblast CXCL13/CXCL6+	45	87235
+Williams et al. 2021	GSM5005056	Healthy	Perivascular fibroblast	132	172423
+Williams et al. 2021	GSM5005056	Healthy	Fibroblast PRSS35+	21	39823
+Williams et al. 2021	GSM5005056	Healthy	Universal fibroblast	45	62810
+Williams et al. 2021	GSM5005056	Healthy	Peri-epithelial fibroblast ASIP+	4	7439
+Williams et al. 2021	GSM5005056	Healthy	Fibroblast WNT16+	4	3882
+Williams et al. 2021	GSM5177040	Healthy	FRC-like fibroblast CXCL13/CCL19+	3	65638
+Williams et al. 2021	GSM5177040	Healthy	Fibroblast CXCL13/CXCL6+	148	2123260
+Williams et al. 2021	GSM5177040	Healthy	Fibroblast PRSS35+	38	385509
+Williams et al. 2021	GSM5177040	Healthy	Perivascular fibroblast	39	283335
+Williams et al. 2021	GSM5177040	Healthy	Peri-epithelial fibroblast GREM2+	88	917487
+Williams et al. 2021	GSM5177040	Healthy	Stress-responsive fibroblast	13	106489
+Williams et al. 2021	GSM5177040	Healthy	Peri-epithelial fibroblast ASIP+	7	73132
+Williams et al. 2021	GSM5177040	Healthy	Peri-epithelial fibroblast TNFRSF11B+	6	53237
+Williams et al. 2021	GSM5177039	Healthy	Fibroblast CXCL13/CXCL6+	286	5064006
+Williams et al. 2021	GSM5177039	Healthy	Fibroblast PRSS35+	88	1145060
+Williams et al. 2021	GSM5177039	Healthy	Peri-epithelial fibroblast GREM2+	140	1743362
+Williams et al. 2021	GSM5177039	Healthy	Peri-epithelial fibroblast TNFRSF11B+	141	1486452
+Williams et al. 2021	GSM5177039	Healthy	Universal fibroblast	1	37982
+Williams et al. 2021	GSM5177039	Healthy	Perivascular fibroblast	79	810594
+Williams et al. 2021	GSM5177039	Healthy	Stress-responsive fibroblast	11	143100
+Williams et al. 2021	GSM5177039	Healthy	Peri-epithelial fibroblast ASIP+	38	419804
+Williams et al. 2021	GSM5177039	Healthy	FRC-like fibroblast CXCL13/CCL19+	1	18123
+Williams et al. 2021	GSM5005050	Healthy	Fibroblast CXCL13/CXCL6+	62	652905
+Williams et al. 2021	GSM5005050	Healthy	Peri-epithelial fibroblast GREM2+	23	156607
+Williams et al. 2021	GSM5005050	Healthy	Fibroblast PRSS35+	5	31339
+Williams et al. 2021	GSM5005050	Healthy	Peri-epithelial fibroblast TNFRSF11B+	16	75340
+Williams et al. 2021	GSM5005050	Healthy	Perivascular fibroblast	36	109062
+Williams et al. 2021	GSM5005050	Healthy	Peri-epithelial fibroblast ASIP+	3	13473
+Williams et al. 2021	GSM5005057	Healthy	Fibroblast PRSS35+	236	693210
+Williams et al. 2021	GSM5005057	Healthy	Fibroblast CXCL13/CXCL6+	429	1181803
+Williams et al. 2021	GSM5005057	Healthy	Peri-epithelial fibroblast GREM2+	113	269828
+Williams et al. 2021	GSM5005057	Healthy	Perivascular fibroblast	103	179180
+Williams et al. 2021	GSM5005057	Healthy	Stress-responsive fibroblast	14	29486
+Williams et al. 2021	GSM5005057	Healthy	Universal fibroblast	3	5144
+Williams et al. 2021	GSM5005057	Healthy	Inflammatory fibroblast	4	10871
+Williams et al. 2021	GSM5005057	Healthy	Peri-epithelial fibroblast TNFRSF11B+	41	74104
+Williams et al. 2021	GSM5005055	Healthy	Fibroblast CXCL13/CXCL6+	506	2499089
+Williams et al. 2021	GSM5005055	Healthy	Peri-epithelial fibroblast GREM2+	193	788993
+Williams et al. 2021	GSM5005055	Healthy	Fibroblast PRSS35+	201	804143
+Williams et al. 2021	GSM5005055	Healthy	Universal fibroblast	3	18415
+Williams et al. 2021	GSM5005055	Healthy	Perivascular fibroblast	218	544024
+Williams et al. 2021	GSM5005055	Healthy	Peri-epithelial fibroblast ASIP+	61	187896
+Williams et al. 2021	GSM5005055	Healthy	Stress-responsive fibroblast	35	126391
+Williams et al. 2021	GSM5005055	Healthy	Inflammatory fibroblast	54	177722
+Williams et al. 2021	GSM5005055	Healthy	Peri-epithelial fibroblast TNFRSF11B+	122	367878
+Williams et al. 2021	GSM5005055	Healthy	FRC-like fibroblast CXCL13/CCL19+	10	40613
+Williams et al. 2021	GSM5005051	Healthy	Fibroblast CXCL13/CXCL6+	47	233593
+Williams et al. 2021	GSM5005051	Healthy	Fibroblast PRSS35+	25	104942
+Williams et al. 2021	GSM5005051	Healthy	Stress-responsive fibroblast	13	53788
+Williams et al. 2021	GSM5005051	Healthy	Peri-epithelial fibroblast TNFRSF11B+	14	64621
+Williams et al. 2021	GSM5005051	Healthy	Peri-epithelial fibroblast GREM2+	85	340161
+Williams et al. 2021	GSM5005051	Healthy	Perivascular fibroblast	35	110482
+Williams et al. 2021	GSM5005051	Healthy	Universal fibroblast	2	7397
+Williams et al. 2021	GSM5005051	Healthy	Inflammatory fibroblast	2	6023
+Williams et al. 2021	GSM5005049	Healthy	Fibroblast CXCL13/CXCL6+	106	846917
+Williams et al. 2021	GSM5005049	Healthy	Fibroblast PRSS35+	11	48943
+Williams et al. 2021	GSM5005049	Healthy	Peri-epithelial fibroblast GREM2+	31	126061
+Williams et al. 2021	GSM5005049	Healthy	Peri-epithelial fibroblast TNFRSF11B+	48	250098
+Williams et al. 2021	GSM5005049	Healthy	Perivascular fibroblast	35	125196
+Williams et al. 2021	GSM5005049	Healthy	Universal fibroblast	4	19604
+Williams et al. 2021	GSM5005049	Healthy	Stress-responsive fibroblast	3	11061
+Williams et al. 2021	GSM5005052	Healthy	Peri-epithelial fibroblast GREM2+	432	1659802
+Williams et al. 2021	GSM5005052	Healthy	Fibroblast PRSS35+	298	1284854
+Williams et al. 2021	GSM5005052	Healthy	Stress-responsive fibroblast	134	463482
+Williams et al. 2021	GSM5005052	Healthy	Perivascular fibroblast	200	646531
+Williams et al. 2021	GSM5005052	Healthy	Universal fibroblast	14	58366
+Williams et al. 2021	GSM5005052	Healthy	Peri-epithelial fibroblast TNFRSF11B+	78	248287
+Williams et al. 2021	GSM5005052	Healthy	Inflammatory fibroblast	25	96494
+Williams et al. 2021	GSM5005052	Healthy	Peri-epithelial fibroblast ASIP+	5	13429
+Williams et al. 2021	GSM5005052	Healthy	Fibroblast WNT16+	3	7608
+Williams et al. 2021	GSM5005048	Healthy	Fibroblast CXCL13/CXCL6+	297	2377392
+Williams et al. 2021	GSM5005048	Healthy	Peri-epithelial fibroblast GREM2+	111	748138
+Williams et al. 2021	GSM5005048	Healthy	Perivascular fibroblast	55	242565
+Williams et al. 2021	GSM5005048	Healthy	Fibroblast PRSS35+	64	383186
+Williams et al. 2021	GSM5005048	Healthy	Peri-epithelial fibroblast TNFRSF11B+	20	109031
+Williams et al. 2021	GSM5005048	Healthy	Stress-responsive fibroblast	10	58779
+Williams et al. 2021	GSM5005048	Healthy	Peri-epithelial fibroblast ASIP+	4	19137
+Williams et al. 2021	GSM5177041	Healthy	Fibroblast CXCL13/CXCL6+	84	998137
+Williams et al. 2021	GSM5177041	Healthy	Peri-epithelial fibroblast GREM2+	70	578307
+Williams et al. 2021	GSM5177041	Healthy	Perivascular fibroblast	74	437000
+Williams et al. 2021	GSM5177041	Healthy	Perineural fibroblast	1	15758
+Williams et al. 2021	GSM5177041	Healthy	Stress-responsive fibroblast	49	302263
+Williams et al. 2021	GSM5177041	Healthy	Fibroblast PRSS35+	20	157550
+Williams et al. 2021	GSM5177041	Healthy	FRC-like fibroblast CXCL13/CCL19+	2	20650
+Williams et al. 2021	GSM5177041	Healthy	Universal fibroblast	12	75759
+Williams et al. 2021	GSM5177041	Healthy	Peri-epithelial fibroblast TNFRSF11B+	3	16355
+Williams et al. 2021	GSM5177041	Healthy	Inflammatory fibroblast	1	6686
+Williams et al. 2021	GSM5177041	Healthy	Fibroblast WNT16+	1	5536
+Williams et al. 2021	GSM5005054	Healthy	Perineural fibroblast	1	1516
+Hu et al. 2022	HRR328522	Healthy	Inflammatory fibroblast	33	298275
+Hu et al. 2022	HRR328522	Healthy	Stress-responsive fibroblast	331	3188535
+Hu et al. 2022	HRR328522	Healthy	Peri-epithelial fibroblast GREM2+	158	1645891
+Hu et al. 2022	HRR328522	Healthy	Perivascular fibroblast	108	782540
+Hu et al. 2022	HRR328522	Healthy	Universal fibroblast	14	140455
+Hu et al. 2022	HRR328522	Healthy	Fibroblast CXCL13/CXCL6+	16	178800
+Hu et al. 2022	HRR328522	Healthy	Fibroblast PRSS35+	4	40636
+Hu et al. 2022	HRR328522	Healthy	Fibroblast WNT16+	2	18661
+Hu et al. 2022	HRR328522	Healthy	Perineural fibroblast	2	12589
+Zhu et al. 2023	GSM6290648	Periodontitis	Perivascular fibroblast	109	1019364
+Williams et al. 2021	GSM5005058	Periodontitis	Perivascular fibroblast	51	67491
+Zhu et al. 2023	GSM6290648	Periodontitis	Fibroblast CXCL13/CXCL6+	1113	17193180
+Zhu et al. 2023	GSM6290648	Periodontitis	Stress-responsive fibroblast	84	688849
+Zhu et al. 2023	GSM6290649	Periodontitis	Fibroblast CXCL13/CXCL6+	716	11030355
+Zhu et al. 2023	GSM6290650	Periodontitis	Fibroblast CXCL13/CXCL6+	1049	13723769
+Williams et al. 2021	GSM5177044	Periodontitis	Fibroblast CXCL13/CXCL6+	310	3471426
+Williams et al. 2021	GSM5005058	Periodontitis	Fibroblast CXCL13/CXCL6+	154	498856
+Williams et al. 2021	GSM5005059	Periodontitis	Fibroblast CXCL13/CXCL6+	289	3341205
+Williams et al. 2021	GSM5005062	Periodontitis	Fibroblast CXCL13/CXCL6+	422	4272735
+Williams et al. 2021	GSM5005061	Periodontitis	Fibroblast CXCL13/CXCL6+	505	4366817
+Williams et al. 2021	GSM5005060	Periodontitis	Fibroblast CXCL13/CXCL6+	35	462414
+Williams et al. 2021	GSM5177042	Periodontitis	Fibroblast CXCL13/CXCL6+	250	1289878
+Zhu et al. 2023	GSM6290648	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	164	2291201
+Zhu et al. 2023	GSM6290648	Periodontitis	Fibroblast PRSS35+	311	3864278
+Zhu et al. 2023	GSM6290648	Periodontitis	Peri-epithelial fibroblast GREM2+	316	3639103
+Zhu et al. 2023	GSM6290648	Periodontitis	Peri-epithelial fibroblast TNFRSF11B+	32	345317
+Zhu et al. 2023	GSM6290648	Periodontitis	Inflammatory fibroblast	21	245752
+Zhu et al. 2023	GSM6290648	Periodontitis	Antigen-presenting fibroblast	3	46220
+Zhu et al. 2023	GSM6290648	Periodontitis	Peri-epithelial fibroblast ASIP+	10	82698
+Zhu et al. 2023	GSM6290648	Periodontitis	Universal fibroblast	1	11829
+Zhu et al. 2023	GSM6290648	Periodontitis	Perineural fibroblast	1	3639
+Zhu et al. 2023	GSM6290649	Periodontitis	Peri-epithelial fibroblast GREM2+	384	4905626
+Zhu et al. 2023	GSM6290649	Periodontitis	Perivascular fibroblast	281	2656438
+Zhu et al. 2023	GSM6290649	Periodontitis	Fibroblast PRSS35+	390	4687060
+Zhu et al. 2023	GSM6290649	Periodontitis	Universal fibroblast	4	62032
+Zhu et al. 2023	GSM6290649	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	121	1456206
+Zhu et al. 2023	GSM6290649	Periodontitis	Antigen-presenting fibroblast	4	65114
+Zhu et al. 2023	GSM6290649	Periodontitis	Stress-responsive fibroblast	52	458201
+Zhu et al. 2023	GSM6290649	Periodontitis	Inflammatory fibroblast	5	46567
+Zhu et al. 2023	GSM6290649	Periodontitis	Peri-epithelial fibroblast TNFRSF11B+	2	21396
+Zhu et al. 2023	GSM6290650	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	192	2055058
+Zhu et al. 2023	GSM6290650	Periodontitis	Peri-epithelial fibroblast GREM2+	73	762827
+Zhu et al. 2023	GSM6290650	Periodontitis	Inflammatory fibroblast	54	510986
+Zhu et al. 2023	GSM6290650	Periodontitis	Fibroblast PRSS35+	321	2859906
+Zhu et al. 2023	GSM6290650	Periodontitis	Antigen-presenting fibroblast	9	107812
+Zhu et al. 2023	GSM6290650	Periodontitis	Perivascular fibroblast	158	1034419
+Zhu et al. 2023	GSM6290650	Periodontitis	Universal fibroblast	2	21467
+Zhu et al. 2023	GSM6290650	Periodontitis	Stress-responsive fibroblast	89	581461
+Mair et al. 2022	GSM4983139	Periodontitis	Fibroblast CXCL13/CXCL6+	2	22759
+Mair et al. 2022	GSM4983129	Periodontitis	Fibroblast CXCL13/CXCL6+	1	8272
+Mair et al. 2022	GSM4983128	Periodontitis	Fibroblast CXCL13/CXCL6+	1	25460
+Williams et al. 2021	GSM5177043	Periodontitis	Fibroblast CXCL13/CXCL6+	669	6438838
+Williams et al. 2021	GSM5177043	Periodontitis	Peri-epithelial fibroblast GREM2+	151	1146724
+Williams et al. 2021	GSM5177043	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	60	529706
+Williams et al. 2021	GSM5177043	Periodontitis	Fibroblast PRSS35+	130	911662
+Williams et al. 2021	GSM5177043	Periodontitis	Perivascular fibroblast	331	1567235
+Williams et al. 2021	GSM5177043	Periodontitis	Inflammatory fibroblast	13	96684
+Williams et al. 2021	GSM5177043	Periodontitis	Stress-responsive fibroblast	17	82577
+Williams et al. 2021	GSM5177043	Periodontitis	Antigen-presenting fibroblast	1	3428
+Williams et al. 2021	GSM5177043	Periodontitis	Perineural fibroblast	1	1342
+Williams et al. 2021	GSM5177044	Periodontitis	Fibroblast PRSS35+	40	310869
+Williams et al. 2021	GSM5177044	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	24	226187
+Williams et al. 2021	GSM5177044	Periodontitis	Stress-responsive fibroblast	3	34063
+Williams et al. 2021	GSM5177044	Periodontitis	Peri-epithelial fibroblast GREM2+	47	429436
+Williams et al. 2021	GSM5177044	Periodontitis	Perivascular fibroblast	40	338412
+Williams et al. 2021	GSM5177044	Periodontitis	Universal fibroblast	1	12248
+Williams et al. 2021	GSM5177044	Periodontitis	Inflammatory fibroblast	2	15443
+Williams et al. 2021	GSM5005058	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	37	83383
+Williams et al. 2021	GSM5005058	Periodontitis	Fibroblast PRSS35+	26	61840
+Williams et al. 2021	GSM5005058	Periodontitis	Peri-epithelial fibroblast GREM2+	17	30740
+Williams et al. 2021	GSM5005058	Periodontitis	Stress-responsive fibroblast	4	8610
+Williams et al. 2021	GSM5005058	Periodontitis	Inflammatory fibroblast	5	12586
+Williams et al. 2021	GSM5005058	Periodontitis	Antigen-presenting fibroblast	1	1210
+Williams et al. 2021	GSM5005058	Periodontitis	Universal fibroblast	1	1082
+Williams et al. 2021	GSM5005059	Periodontitis	Peri-epithelial fibroblast GREM2+	48	491568
+Williams et al. 2021	GSM5005059	Periodontitis	Fibroblast PRSS35+	38	419398
+Williams et al. 2021	GSM5005059	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	31	288788
+Williams et al. 2021	GSM5005059	Periodontitis	Perivascular fibroblast	38	149802
+Williams et al. 2021	GSM5005059	Periodontitis	Stress-responsive fibroblast	2	5899
+Williams et al. 2021	GSM5005059	Periodontitis	Fibroblast WNT16+	2	1753
+Williams et al. 2021	GSM5005062	Periodontitis	Perivascular fibroblast	44	323659
+Williams et al. 2021	GSM5005062	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	30	228426
+Williams et al. 2021	GSM5005062	Periodontitis	Peri-epithelial fibroblast GREM2+	53	485355
+Williams et al. 2021	GSM5005062	Periodontitis	Fibroblast PRSS35+	76	637328
+Williams et al. 2021	GSM5005062	Periodontitis	Inflammatory fibroblast	9	91681
+Williams et al. 2021	GSM5005062	Periodontitis	Peri-epithelial fibroblast ASIP+	2	22041
+Williams et al. 2021	GSM5005062	Periodontitis	Stress-responsive fibroblast	3	19621
+Williams et al. 2021	GSM5005062	Periodontitis	Universal fibroblast	1	5400
+Williams et al. 2021	GSM5005061	Periodontitis	Fibroblast PRSS35+	185	1405256
+Williams et al. 2021	GSM5005061	Periodontitis	Peri-epithelial fibroblast GREM2+	133	897983
+Williams et al. 2021	GSM5005061	Periodontitis	Perivascular fibroblast	155	896436
+Williams et al. 2021	GSM5005061	Periodontitis	Inflammatory fibroblast	15	107901
+Williams et al. 2021	GSM5005061	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	56	401195
+Williams et al. 2021	GSM5005061	Periodontitis	Antigen-presenting fibroblast	1	10725
+Williams et al. 2021	GSM5005061	Periodontitis	Stress-responsive fibroblast	18	85056
+Williams et al. 2021	GSM5005061	Periodontitis	Universal fibroblast	3	15945
+Williams et al. 2021	GSM5005061	Periodontitis	Fibroblast WNT16+	3	11044
+Williams et al. 2021	GSM5005060	Periodontitis	Peri-epithelial fibroblast GREM2+	14	191556
+Williams et al. 2021	GSM5005060	Periodontitis	Fibroblast PRSS35+	3	45222
+Williams et al. 2021	GSM5005060	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	3	43706
+Williams et al. 2021	GSM5005060	Periodontitis	Perivascular fibroblast	69	451379
+Williams et al. 2021	GSM5005060	Periodontitis	Stress-responsive fibroblast	4	19774
+Williams et al. 2021	GSM5177042	Periodontitis	Fibroblast PRSS35+	82	357300
+Williams et al. 2021	GSM5177042	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	29	118220
+Williams et al. 2021	GSM5177042	Periodontitis	Perivascular fibroblast	86	280789
+Williams et al. 2021	GSM5177042	Periodontitis	Peri-epithelial fibroblast GREM2+	25	113123
+Williams et al. 2021	GSM5177042	Periodontitis	Antigen-presenting fibroblast	1	6284
+Williams et al. 2021	GSM5177042	Periodontitis	Inflammatory fibroblast	2	9600
+Williams et al. 2021	GSM5177042	Periodontitis	Stress-responsive fibroblast	5	22307
+Williams et al. 2021	GSM5177042	Periodontitis	Peri-epithelial fibroblast ASIP+	1	4938
+Caetano et al. 2021	GSM4600898	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	24	672004
+Caetano et al. 2021	GSM4600898	Periodontitis	Fibroblast CXCL13/CXCL6+	235	6461688
+Caetano et al. 2021	GSM4600898	Periodontitis	Fibroblast PRSS35+	48	1204599
+Caetano et al. 2021	GSM4600898	Periodontitis	Peri-epithelial fibroblast GREM2+	76	1468948
+Caetano et al. 2021	GSM4600898	Periodontitis	Perivascular fibroblast	45	779709
+Caetano et al. 2021	GSM4600898	Periodontitis	Stress-responsive fibroblast	12	227197
+Caetano et al. 2021	GSM4600898	Periodontitis	Antigen-presenting fibroblast	6	162416
+Caetano et al. 2021	GSM4600898	Periodontitis	Universal fibroblast	1	25073
+Caetano et al. 2021	GSM4600898	Periodontitis	FRC-like fibroblast CXCL13/CCL19+	1	24670
+Caetano et al. 2021	GSM4600898	Periodontitis	Inflammatory fibroblast	1	20635
+Caetano et al. 2021	GSM4600899	Periodontitis	Fibroblast CXCL13/CXCL6+	32	355893
+Caetano et al. 2021	GSM4600899	Periodontitis	Fibroblast PRSS35+	18	154962
+Caetano et al. 2021	GSM4600899	Periodontitis	Myofibroblast CTHRC1/ADAMTS12+	13	129920
+Caetano et al. 2021	GSM4600899	Periodontitis	Perivascular fibroblast	21	171181
+Caetano et al. 2021	GSM4600899	Periodontitis	Peri-epithelial fibroblast GREM2+	2	14673
+Caetano et al. 2021	GSM4600899	Periodontitis	Stress-responsive fibroblast	2	11967

@@ -1,0 +1,51 @@
+disease	drug	mechanism	human_marker_eligible	evidence_scope	independent_subsite_estimate	PMID	DOI	NCT	primary_URL	human_record_eligible
+ACC	Imatinib	PDGFR/KIT inhibitor	True	same_disease_human	True	21071117	10.1016/j.bjoms.2010.09.013		https://pubmed.ncbi.nlm.nih.gov/21071117/	True
+ACC	Nivolumab	anti-PD-1	True	same_disease_human	True	39886516	10.1136/bmjonc-2023-000065	NCT03132038	https://pubmed.ncbi.nlm.nih.gov/39886516/	True
+ACC	Pembrolizumab	anti-PD-1	True	same_disease_human	True	32781104	10.1016/j.ijrobp.2020.08.018		https://pubmed.ncbi.nlm.nih.gov/32781104/	True
+ACC	Sorafenib	PDGFR/KIT inhibitor	True	same_disease_human	True	27821319	10.1016/j.ejca.2016.09.022		https://pubmed.ncbi.nlm.nih.gov/27821319/	True
+ACC	Sunitinib	PDGFR/KIT inhibitor	True	same_disease_human	True	22080184	10.1093/annonc/mdr522		https://pubmed.ncbi.nlm.nih.gov/22080184/	True
+Leukoplakia	Cetuximab	EGFR blockade	True	related_oral_premalignancy_human	True	26686755	10.1016/j.oraloncology.2015.11.016		https://pubmed.ncbi.nlm.nih.gov/26686755/	True
+Leukoplakia	Erlotinib	EGFR blockade	True	same_disease_human	True	26540028	10.1001/jamaoncol.2015.4364	NCT00402779	https://pubmed.ncbi.nlm.nih.gov/26540028/	True
+Leukoplakia	Nivolumab	anti-PD-1	True	same_disease_human	True	37971722	10.1001/jamaoncol.2023.4853	NCT03692325	https://pubmed.ncbi.nlm.nih.gov/37971722/	True
+OLP	Baricitinib	JAK inhibitor	True	same_disease_human	True	41236260	10.5826/dpc.1504a5848		https://www.dpcj.org/index.php/dpc/article/download/5848/3263/100520	True
+OLP	Ritlecitinib	JAK inhibitor	True	same_disease_human	True	40787044	10.1016/j.jdcr.2025.05.017		https://pmc.ncbi.nlm.nih.gov/articles/PMC12329467/	True
+OLP	Upadacitinib	JAK inhibitor	True	same_disease_human	True	40791760	10.1016/j.jdcr.2025.05.041		https://pmc.ncbi.nlm.nih.gov/articles/PMC12336656/	True
+LPSCC	Afatinib	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	31501887	10.1093/annonc/mdz388	NCT01856478	https://pubmed.ncbi.nlm.nih.gov/31501887/	True
+LPSCC	Amivantamab	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	42218660	10.1200/jco-26-01042	NCT06385080	https://pubmed.ncbi.nlm.nih.gov/42218660/	True
+LPSCC	Cabozantinib	VEGF/angiogenic axis	True	mixed_HNSCC_relevant_subsites	False	37012550	10.1038/s41591-023-02275-x	NCT03468218	https://pubmed.ncbi.nlm.nih.gov/37012550/	True
+LPSCC	Cemiplimab	anti-PD-1	True	same_disease_HPV16_positive_human	True	40921630	10.1136/jitc-2025-012555	NCT03669718	https://pubmed.ncbi.nlm.nih.gov/40921630/	True
+LPSCC	Cetuximab	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	18784101	10.1056/nejmoa0802656	NCT00122460	https://pubmed.ncbi.nlm.nih.gov/18784101/	True
+LPSCC	Dacomitinib Anhydrous	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	23108949	10.1093/annonc/mds503		https://pubmed.ncbi.nlm.nih.gov/23108949/	True
+LPSCC	Erlotinib	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	42868984	10.1016/j.esmoop.2026.108584		https://pubmed.ncbi.nlm.nih.gov/42868984/	True
+LPSCC	Gefitinib	EGFR blockade	False	human_HNSCC_subsite_unverified	False	16896930	10.1007/s00280-006-0286-6		https://pubmed.ncbi.nlm.nih.gov/16896930/	False
+LPSCC	Lapatinib	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	29741773	10.1002/cncr.31526	NCT01612351	https://pubmed.ncbi.nlm.nih.gov/29741773/	True
+LPSCC	Nivolumab	anti-PD-1	True	mixed_HNSCC_relevant_subsites	False	27718784	10.1056/nejmoa1602252	NCT02105636	https://pubmed.ncbi.nlm.nih.gov/27718784/	True
+LPSCC	Pazopanib	CSF1R inhibitor	True	mixed_HNSCC_relevant_subsites	False	30001987	10.1016/s1470-2045(18)30350-4	NCT01716416	https://pubmed.ncbi.nlm.nih.gov/30001987/	True
+LPSCC	Pembrolizumab	anti-PD-1	True	mixed_HNSCC_relevant_subsites	False	36219809	10.1200/jco.21.02508		https://pubmed.ncbi.nlm.nih.gov/36219809/	True
+LPSCC	Ramucirumab	VEGF/angiogenic axis	True	mixed_HNSCC_relevant_subsites	False	38851207	10.1016/s1470-2045(24)00204-3	NCT03650764	https://pubmed.ncbi.nlm.nih.gov/38851207/	True
+LPSCC	Sunitinib	PDGFR/KIT inhibitor	True	mixed_HNSCC_relevant_subsites	False	19655144	10.1007/s00280-009-1070-1		https://pubmed.ncbi.nlm.nih.gov/19655144/	True
+LPSCC	Tislelizumab	anti-PD-1	True	mixed_HNSCC_relevant_subsites	False	41057358	10.1038/s41467-025-63978-y	NCT05517330	https://pubmed.ncbi.nlm.nih.gov/41057358/	True
+LPSCC	Toripalimab	anti-PD-1	True	same_subsite_human	True	42523785	10.3389/fimmu.2026.1890647	NCT07353723	https://pubmed.ncbi.nlm.nih.gov/42523785/	True
+OSCC	Afatinib	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	31501887	10.1093/annonc/mdz388	NCT01856478	https://pubmed.ncbi.nlm.nih.gov/31501887/	True
+OSCC	Amivantamab	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	42218660	10.1200/jco-26-01042	NCT06385080	https://pubmed.ncbi.nlm.nih.gov/42218660/	True
+OSCC	Bevacizumab	VEGF/angiogenic axis	True	mixed_HNSCC_relevant_subsites	False	31618129	10.1200/jco.19.00555		https://pubmed.ncbi.nlm.nih.gov/31618129/	True
+OSCC	Cabozantinib	VEGF/angiogenic axis	True	mixed_HNSCC_relevant_subsites	False	37012550	10.1038/s41591-023-02275-x	NCT03468218	https://pubmed.ncbi.nlm.nih.gov/37012550/	True
+OSCC	Cetuximab	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	18784101	10.1056/nejmoa0802656	NCT00122460	https://pubmed.ncbi.nlm.nih.gov/18784101/	True
+OSCC	Dacomitinib Anhydrous	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	23108949	10.1093/annonc/mds503		https://pubmed.ncbi.nlm.nih.gov/23108949/	True
+OSCC	Dasatinib Anhydrous	PDGFR/KIT inhibitor	True	mixed_HNSCC_relevant_subsites	False	21523723	10.1002/cncr.25769		https://pubmed.ncbi.nlm.nih.gov/21523723/	True
+OSCC	Erlotinib	EGFR blockade	True	mixed_HNSCC_relevant_subsites	False	42868984	10.1016/j.esmoop.2026.108584		https://pubmed.ncbi.nlm.nih.gov/42868984/	True
+OSCC	Nivolumab	anti-PD-1	True	mixed_HNSCC_relevant_subsites	False	27718784	10.1056/nejmoa1602252	NCT02105636	https://pubmed.ncbi.nlm.nih.gov/27718784/	True
+OSCC	Pazopanib	CSF1R inhibitor	True	mixed_HNSCC_relevant_subsites	False	30001987	10.1016/s1470-2045(18)30350-4	NCT01716416	https://pubmed.ncbi.nlm.nih.gov/30001987/	True
+OSCC	Pembrolizumab	anti-PD-1	True	mixed_HNSCC_relevant_subsites	False	36219809	10.1200/jco.21.02508		https://pubmed.ncbi.nlm.nih.gov/36219809/	True
+OSCC	Ramucirumab	VEGF/angiogenic axis	True	mixed_HNSCC_relevant_subsites	False	38851207	10.1016/s1470-2045(24)00204-3	NCT03650764	https://pubmed.ncbi.nlm.nih.gov/38851207/	True
+OSCC	Relatlimab	anti-LAG3	True	mixed_HNSCC_relevant_subsites	False		10.1200/JCO.2023.41.16_suppl.6018	NCT04080804	https://ascopubs.org/doi/10.1200/JCO.2023.41.16_suppl.6018	True
+OSCC	Sorafenib	PDGFR/KIT inhibitor	True	mixed_HNSCC_relevant_subsites	False	17704426	10.1200/jco.2006.10.2871		https://pubmed.ncbi.nlm.nih.gov/17704426/	True
+OSCC	Sunitinib	PDGFR/KIT inhibitor	True	mixed_HNSCC_relevant_subsites	False	19655144	10.1007/s00280-009-1070-1		https://pubmed.ncbi.nlm.nih.gov/19655144/	True
+OSCC	Tislelizumab	anti-PD-1	True	mixed_HNSCC_relevant_subsites	False	40382318	10.1038/s41467-025-59865-1	NCT05343325	https://pubmed.ncbi.nlm.nih.gov/40382318/	True
+OSCC	Toripalimab	anti-PD-1	True	same_disease_human	True	37288582	10.1097/js9.0000000000000489		https://pubmed.ncbi.nlm.nih.gov/37288582/	True
+Pemphigoid	Dupilumab	IL4R blockade	True	same_broad_MMP_human_different_severity	True	39188088	10.2340/actadv.v104.40162		https://pmc.ncbi.nlm.nih.gov/articles/PMC11367779/	True
+Pemphigoid	Tocilizumab	IL6R blockade	True	same_broad_MMP_human_different_severity	True	42200380	10.1111/jdv.70510		https://pubmed.ncbi.nlm.nih.gov/42200380/	True
+Periodontitis	Baricitinib	JAK inhibitor	True	periodontal_endpoint_in_RA_cohort	True	31962162	10.1016/j.jbspin.2019.12.003		https://pubmed.ncbi.nlm.nih.gov/31962162/	True
+Periodontitis	Pexidartinib	CSF1R inhibitor	False	preclinical_only	True	40721848	10.1038/s41598-025-13153-6		https://pubmed.ncbi.nlm.nih.gov/40721848/	False
+Periodontitis	Trafermin	FGFR axis	True	same_disease_human	True	21059869	10.1177/0022034510384616		https://pubmed.ncbi.nlm.nih.gov/21059869/	True
+Sjögren's Disease	Baricitinib	JAK inhibitor	True	same_disease_human	True	35338034	10.1136/annrheumdis-2021-222053	NCT04916756	https://pubmed.ncbi.nlm.nih.gov/35338034/	True

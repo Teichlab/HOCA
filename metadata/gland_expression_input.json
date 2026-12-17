@@ -1,0 +1,9 @@
+{
+  "data_relative_path": "atlas/marker_inputs/ExtendedData3i.h5ad",
+  "bytes": 372641530,
+  "sha256": "6f7efdd2959112dfb2a1b06c2d8666ffeb1068b7641489b35c920332d1d3acde",
+  "ordered_cell_sha256": "df0ec874ac5859f8f8e6960818f955ffb30cc4aa2923710ec069cedccff50074",
+  "ordered_var_index_sha256": "1bc234c901ef2a94c147de59f8d939f5b3a8e69559e00aee9657f0767f8306b1",
+  "celltype_level4_sha256": "95697e0e3f224b723a40739863558a53f3eae051bd5554069101cf1682e52150",
+  "X_umap_sha256": "1b5701da6a394b3fb6cd9dd04d58646d03e9793777f3d2ed2fd0fc82986ee758"
+}

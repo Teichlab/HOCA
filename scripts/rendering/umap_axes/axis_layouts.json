@@ -1,0 +1,389 @@
+{
+  "Figure1b": {
+    "mode": "first",
+    "origin": [
+      26,
+      460
+    ],
+    "length": 35,
+    "fontsize": 10,
+    "clear_axes_rect": null,
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      504.0
+    ],
+    "panel_pdf": "Figure 1/Figure1b.pdf",
+    "variant": "first"
+  },
+  "Figure2a": {
+    "mode": "first",
+    "origin": [
+      21,
+      269
+    ],
+    "length": 20,
+    "fontsize": 6,
+    "clear_axes_rect": [
+      10,
+      244,
+      46,
+      282
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      294.0,
+      383.0
+    ],
+    "panel_pdf": "Figure 2/Figure2a.pdf",
+    "variant": "first"
+  },
+  "Figure3a": {
+    "mode": "first",
+    "origin": [
+      32,
+      466
+    ],
+    "length": 36,
+    "fontsize": 10,
+    "clear_axes_rect": null,
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      504.0
+    ],
+    "panel_pdf": "Figure 3/Figure3a.pdf",
+    "variant": "first"
+  },
+  "Figure4a": {
+    "mode": "second",
+    "axes": [
+      40,
+      470,
+      48,
+      10,
+      false,
+      0.75
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      504.0
+    ],
+    "panel_pdf": "Figure 4/Figure4a.pdf",
+    "variant": "second"
+  },
+  "Figure4b": {
+    "mode": "second",
+    "axes": [
+      22,
+      395,
+      40,
+      9,
+      false,
+      0.7
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      420.0
+    ],
+    "panel_pdf": "Figure 4/Figure4b.pdf",
+    "variant": "second"
+  },
+  "Figure4e": {
+    "mode": "second",
+    "axes": [
+      22,
+      480,
+      48,
+      10,
+      false,
+      0.75
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      504.0
+    ],
+    "panel_pdf": "Figure 4/Figure4e.pdf",
+    "variant": "second"
+  },
+  "Figure5b": {
+    "mode": "second",
+    "axes": [
+      8,
+      180,
+      18,
+      4.8,
+      false,
+      0.45
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      135.32859802246094,
+      210.56100463867188
+    ],
+    "panel_pdf": "Figure 5/Figure5b.pdf",
+    "variant": "second"
+  },
+  "Figure5c": {
+    "mode": "second",
+    "axes": [
+      14,
+      174,
+      18,
+      4.8,
+      false,
+      0.45
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      121.85749816894531,
+      190.75762939453125
+    ],
+    "panel_pdf": "Figure 5/Figure5c.pdf",
+    "variant": "second"
+  },
+  "Figure5d": {
+    "mode": "second",
+    "axes": [
+      11,
+      140,
+      17,
+      4.5,
+      false,
+      0.45
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      116.33924865722656,
+      152.38699340820312
+    ],
+    "panel_pdf": "Figure 5/Figure5d.pdf",
+    "variant": "second"
+  },
+  "Figure6f": {
+    "mode": "second",
+    "axes": [
+      28,
+      476,
+      48,
+      10,
+      false,
+      0.75
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      504.0
+    ],
+    "panel_pdf": "Figure 6/Figure6f.pdf",
+    "variant": "second"
+  },
+  "Figure6h": {
+    "mode": "second",
+    "axes": [
+      28,
+      476,
+      48,
+      10,
+      false,
+      0.75
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      504.0
+    ],
+    "panel_pdf": "Figure 6/Figure6h.pdf",
+    "variant": "second"
+  },
+  "Figure6j": {
+    "mode": "second",
+    "axes": [
+      28,
+      476,
+      48,
+      10,
+      false,
+      0.75
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      504.0,
+      504.0
+    ],
+    "panel_pdf": "Figure 6/Figure6j.pdf",
+    "variant": "second"
+  },
+  "ExtendedData4a": {
+    "mode": "connect_existing",
+    "origin": [
+      10.33,
+      419.33
+    ],
+    "length": 18.3,
+    "font_size": 5,
+    "ends": [
+      [
+        28.6,
+        419.33
+      ],
+      [
+        10.33,
+        409.0
+      ]
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      419.0,
+      431.0
+    ],
+    "panel_pdf": "Extended Data Figure 4/ExtendedData4a.pdf",
+    "variant": "third"
+  },
+  "ExtendedData5d": {
+    "mode": "add",
+    "origin": [
+      8,
+      180
+    ],
+    "length": 18,
+    "font_size": 5,
+    "page_rect": [
+      0.0,
+      0.0,
+      207.0,
+      194.0
+    ],
+    "panel_pdf": "Extended Data Figure 5/ExtendedData5d.pdf",
+    "variant": "third"
+  },
+  "ExtendedData4e": {
+    "mode": "add",
+    "origin": [
+      8,
+      180
+    ],
+    "length": 18,
+    "font_size": 5,
+    "page_rect": [
+      0.0,
+      0.0,
+      216.0,
+      194.0
+    ],
+    "panel_pdf": "Extended Data Figure 4/ExtendedData4e.pdf",
+    "variant": "third"
+  },
+  "ExtendedData6a": {
+    "mode": "connect_existing",
+    "origin": [
+      35.4,
+      280.6
+    ],
+    "length": 23.09,
+    "font_size": 6,
+    "ends": [
+      [
+        58.4904,
+        280.6
+      ],
+      [
+        35.4,
+        257.5096
+      ]
+    ],
+    "page_rect": [
+      0.0,
+      0.0,
+      324.0,
+      362.0
+    ],
+    "panel_pdf": "Extended Data Figure 6/ExtendedData6a.pdf",
+    "variant": "third"
+  },
+  "SI14c": {
+    "mode": "add",
+    "origin": [
+      25,
+      382
+    ],
+    "length": 18,
+    "font_size": 5.5,
+    "page_rect": [
+      0.0,
+      0.0,
+      742.7994995117188,
+      410.009765625
+    ],
+    "panel_pdf": "Supplementary Figure 14/SI14c.pdf",
+    "variant": "third"
+  },
+  "SI13a": {
+    "mode": "fourth",
+    "origin": [
+      11,
+      505
+    ],
+    "length": 24,
+    "font_size": 7,
+    "page_rect": [
+      0.0,
+      0.0,
+      1077.425048828125,
+      523.24365234375
+    ],
+    "panel_pdf": "Supplementary Figure 13/SI13a.pdf",
+    "variant": "fourth"
+  },
+  "SI14c_endothelial_zoom": {
+    "mode": "add",
+    "variant": "third",
+    "origin": [
+      15,
+      190
+    ],
+    "length": 20,
+    "font_size": 6,
+    "page_rect": [
+      0.0,
+      0.0,
+      432.0,
+      216.0
+    ],
+    "panel_pdf": "Supplementary Figure 14/SI14c_endothelial_zoom.pdf"
+  },
+  "Figure2c": {
+    "mode": "first",
+    "origin": [
+      8,
+      130
+    ],
+    "length": 11,
+    "fontsize": 4.8,
+    "clear_axes_rect": null,
+    "page_rect": [
+      0.0,
+      0.0,
+      185.0,
+      141.0
+    ],
+    "panel_pdf": "Figure 2/Figure2c.pdf",
+    "variant": "first"
+  }
+}

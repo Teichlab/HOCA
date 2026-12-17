@@ -1,0 +1,81 @@
+mechanism	drug_class	axis_order	drug	molecule_chembl_id	rna_genes	action_type	source_drug_class	coverage_genes	coverage_interpretable	RNA_interpretation
+JAK inhibitor	JAK-family kinase axis	0	Abrocitinib	CHEMBL3655081	JAK1	INHIBITOR	JAK-STAT	JAK1	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Baricitinib	CHEMBL2105759	JAK1;JAK2	INHIBITOR	JAK-STAT	JAK1;JAK2	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Cravacitinib	CHEMBL4596392	TYK2	NEGATIVE ALLOSTERIC MODULATOR	JAK-STAT	TYK2	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Fedratinib	CHEMBL1287853	FLT3;JAK2	INHIBITOR	JAK-STAT	FLT3;JAK2	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Filgotinib	CHEMBL3301607	JAK1;JAK2;JAK3;TYK2	INHIBITOR	JAK-STAT	JAK1;JAK2;JAK3;TYK2	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Momelotinib	CHEMBL1078178	ACVR1;JAK1;JAK2	INHIBITOR	JAK-STAT	ACVR1;JAK1;JAK2	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Pacritinib	CHEMBL2035187	ACVR1;FLT3;IRAK1;JAK2	INHIBITOR	JAK-STAT	ACVR1;FLT3;IRAK1;JAK2	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Ritlecitinib	CHEMBL4085457	JAK3	INHIBITOR	JAK-STAT	JAK3	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Ruxolitinib	CHEMBL1789941	JAK1;JAK2;JAK3;TYK2	INHIBITOR	JAK-STAT	JAK1;JAK2;JAK3;TYK2	True	cell_associated_target_RNA_union
+JAK inhibitor	JAK-family kinase axis	0	Upadacitinib	CHEMBL3622821	JAK1;JAK2;JAK3;TYK2	INHIBITOR	JAK-STAT	JAK1;JAK2;JAK3;TYK2	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Afatinib	CHEMBL1173655	EGFR;ERBB2;ERBB4	INHIBITOR	EGFR/ERBB	EGFR;ERBB2;ERBB4	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Amivantamab	CHEMBL4297774	EGFR;MET	INHIBITOR	EGFR/ERBB	EGFR;MET	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Brigatinib	CHEMBL3545311	ALK;EGFR	INHIBITOR	EGFR/ERBB	ALK;EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Cetuximab	CHEMBL1201577	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Dacomitinib Anhydrous	CHEMBL2110732	EGFR;ERBB2;ERBB4	INHIBITOR	EGFR/ERBB	EGFR;ERBB2;ERBB4	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Erlotinib	CHEMBL553	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Gefitinib	CHEMBL939	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Lapatinib	CHEMBL554	EGFR;ERBB2	INHIBITOR	EGFR/ERBB	EGFR;ERBB2	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Lazertinib	CHEMBL4558324	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Mobocertinib	CHEMBL4650319	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Necitumumab	CHEMBL1743047	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Neratinib	CHEMBL180022	EGFR;ERBB2;ERBB4	INHIBITOR	EGFR/ERBB	EGFR;ERBB2;ERBB4	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Olmutinib	CHEMBL3786343	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Osimertinib	CHEMBL3353410	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR blockade	EGFR/ERBB axis	1	Panitumumab	CHEMBL1201827	EGFR	INHIBITOR	EGFR/ERBB	EGFR	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Margetuximab	CHEMBL2364649	ERBB2	INHIBITOR	EGFR/ERBB	ERBB2	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Masoprocol	CHEMBL313972	ERBB2;IGF1R	INHIBITOR	EGFR/ERBB	ERBB2;IGF1R	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Pertuzumab	CHEMBL2007641	ERBB2	INHIBITOR	EGFR/ERBB	ERBB2	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Trastuzumab	CHEMBL1201585	ERBB2	INHIBITOR	EGFR/ERBB	ERBB2	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Trastuzumab Deruxtecan	CHEMBL4297844	ERBB2;TOP1	BINDING AGENT,INHIBITOR	EGFR/ERBB	ERBB2;TOP1	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Trastuzumab Emtansine	CHEMBL1743082	ERBB2	BINDING AGENT	EGFR/ERBB	ERBB2	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Tucatinib	CHEMBL3989868	ERBB2	INHIBITOR	EGFR/ERBB	ERBB2	True	cell_associated_target_RNA_union
+EGFR/ERBB axis	EGFR/ERBB axis	2	Zanidatamab	CHEMBL4650256	ERBB2	INHIBITOR	EGFR/ERBB	ERBB2	True	cell_associated_target_RNA_union
+PDGFR/KIT inhibitor	fibrovascular/angiogenic axis	3	Avapritinib	CHEMBL4204794	KIT;PDGFRA	INHIBITOR	fibrovascular RTK	KIT;PDGFRA	True	cell_associated_target_RNA_union
+PDGFR/KIT inhibitor	fibrovascular/angiogenic axis	3	Dasatinib Anhydrous	CHEMBL1421	ABL1;EPHA2;KIT;PDGFRB	INHIBITOR	fibrovascular RTK	ABL1;EPHA2;KIT;PDGFRB	True	cell_associated_target_RNA_union
+PDGFR/KIT inhibitor	fibrovascular/angiogenic axis	3	Imatinib	CHEMBL941	ABL1;KIT;PDGFRB	INHIBITOR	fibrovascular RTK	ABL1;KIT;PDGFRB	True	cell_associated_target_RNA_union
+PDGFR/KIT inhibitor	fibrovascular/angiogenic axis	3	Ripretinib	CHEMBL4216467	KIT;PDGFRA	INHIBITOR	fibrovascular RTK	KIT;PDGFRA	True	cell_associated_target_RNA_union
+PDGFR/KIT inhibitor	fibrovascular/angiogenic axis	3	Sorafenib	CHEMBL1336	BRAF;FLT3;KIT;PDGFRB;RAF1;RET	INHIBITOR	fibrovascular RTK	BRAF;FLT3;KIT;PDGFRB;RAF1;RET	True	cell_associated_target_RNA_union
+PDGFR/KIT inhibitor	fibrovascular/angiogenic axis	3	Sunitinib	CHEMBL535	CSF1R;FLT1;FLT3;FLT4;KDR;KIT;PDGFRA;PDGFRB;RET	INHIBITOR	fibrovascular RTK	CSF1R;FLT1;FLT3;FLT4;KDR;KIT;PDGFRA;PDGFRB;RET	True	cell_associated_target_RNA_union
+PDGFR/KIT inhibitor	fibrovascular/angiogenic axis	3	Tivozanib	CHEMBL1289494	KIT;PDGFRB	INHIBITOR	fibrovascular RTK	KIT;PDGFRB	True	cell_associated_target_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Aflibercept	CHEMBL1742982	PGF;VEGFA	INHIBITOR	fibrovascular RTK	PGF;VEGFA	True	ligand_source_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Bevacizumab	CHEMBL1201583	VEGFA	INHIBITOR	fibrovascular RTK	VEGFA	True	ligand_source_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Bevacizumab Gamma	CHEMBL5314727	VEGFA	BINDING AGENT	fibrovascular RTK	VEGFA	True	ligand_source_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Brolucizumab	CHEMBL3707357	VEGFA	INHIBITOR	fibrovascular RTK	VEGFA	True	ligand_source_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Cabozantinib	CHEMBL2105717	KDR;MET	INHIBITOR	fibrovascular RTK	KDR;MET	True	cell_associated_target_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Faricimab	CHEMBL4297750	ANGPT2;VEGFA	INHIBITOR	fibrovascular RTK	ANGPT2;VEGFA	True	ligand_source_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Midostaurin	CHEMBL608533	FLT3;KDR;KIT	INHIBITOR	fibrovascular RTK	FLT3;KDR;KIT	True	cell_associated_target_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Pegaptanib Sodium	CHEMBL1201421	VEGFA	ANTAGONIST	fibrovascular RTK	VEGFA	True	ligand_source_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Ramucirumab	CHEMBL1743062	KDR	INHIBITOR	fibrovascular RTK	KDR	True	cell_associated_target_RNA_union
+VEGF/angiogenic axis	fibrovascular/angiogenic axis	4	Ranibizumab	CHEMBL1201825	VEGFA	INHIBITOR	fibrovascular RTK	VEGFA	True	ligand_source_RNA_union
+FGFR axis	fibrovascular/angiogenic axis	5	Palifermin	CHEMBL1201821	FGFR2	AGONIST	fibrovascular RTK	FGFR2	True	cell_associated_target_RNA_union
+FGFR axis	fibrovascular/angiogenic axis	5	Pemigatinib	CHEMBL4297522	FGFR1;FGFR2;FGFR3	INHIBITOR	fibrovascular RTK	FGFR1;FGFR2;FGFR3	True	cell_associated_target_RNA_union
+FGFR axis	fibrovascular/angiogenic axis	5	Trafermin	CHEMBL2108081	FGFR2	AGONIST	fibrovascular RTK	FGFR2	True	cell_associated_target_RNA_union
+PDGFR blockade	fibrovascular/angiogenic axis	6	Olaratumab	CHEMBL1743049	PDGFRA	ANTAGONIST	fibrovascular RTK	PDGFRA	True	cell_associated_target_RNA_union
+CSF1R inhibitor	immune/myeloid kinase axis	7	Axatilimab	CHEMBL4594608	CSF1R	INHIBITOR	kinase/immune	CSF1R	True	cell_associated_target_RNA_union
+CSF1R inhibitor	immune/myeloid kinase axis	7	Pazopanib	CHEMBL477772	CSF1R;FGFR1;FGFR3;ITK;KIT;LCK	INHIBITOR	fibrovascular RTK	CSF1R;FGFR1;FGFR3;ITK;KIT;LCK	True	cell_associated_target_RNA_union
+CSF1R inhibitor	immune/myeloid kinase axis	7	Pexidartinib	CHEMBL3813873	CSF1R;FLT3;KIT	INHIBITOR	kinase/immune	CSF1R;FLT3;KIT	True	cell_associated_target_RNA_union
+CSF1R inhibitor	immune/myeloid kinase axis	7	Quizartinib	CHEMBL576982	CSF1R;FLT3;KIT;RET	INHIBITOR	kinase/immune	CSF1R;FLT3;KIT;RET	True	cell_associated_target_RNA_union
+SRC/ABL inhibitor	immune/myeloid kinase axis	8	Asciminib	CHEMBL4208229	ABL1	INHIBITOR	kinase/immune	ABL1	True	cell_associated_target_RNA_union
+SRC/ABL inhibitor	immune/myeloid kinase axis	8	Bosutinib	CHEMBL288441	ABL1;HCK;LYN;SRC	INHIBITOR	kinase/immune	ABL1;HCK;LYN;SRC	True	cell_associated_target_RNA_union
+SRC/ABL inhibitor	immune/myeloid kinase axis	8	Nilotinib	CHEMBL255863	ABL1	INHIBITOR	kinase/immune	ABL1	True	cell_associated_target_RNA_union
+SRC/ABL inhibitor	immune/myeloid kinase axis	8	Umbralisib	CHEMBL3948730	ABL1;CSNK1E;PIK3CD	INHIBITOR	kinase/immune	ABL1;CSNK1E;PIK3CD	True	cell_associated_target_RNA_union
+AXL/FLT3 immune kinase axis	immune/myeloid kinase axis	9	Gilteritinib	CHEMBL3301622	AXL;FLT3	INHIBITOR	kinase/immune	AXL;FLT3	True	cell_associated_target_RNA_union
+uPA axis	protease/matrix-remodeling axis	10	Urokinase	CHEMBL1201420	PLAU	EXOGENOUS PROTEIN	kinase/immune	PLAU	False	administered_protein_RNA_context_only
+cytokine blockade	cytokine receptor/signaling blockade	11	Siltuximab	CHEMBL1743070	IL6	ANTAGONIST	cytokine	IL6	True	ligand_source_RNA_union
+IL6R blockade	cytokine receptor/signaling blockade	12	Sarilumab	CHEMBL2108730	IL6R	ANTAGONIST	cytokine	IL6R	True	cell_associated_target_RNA_union
+IL6R blockade	cytokine receptor/signaling blockade	12	Tocilizumab	CHEMBL1237022	IL6R	INHIBITOR	cytokine	IL6R	True	cell_associated_target_RNA_union
+IL4R blockade	cytokine receptor/signaling blockade	13	Dupilumab	CHEMBL2108675	IL4R	ANTAGONIST	cytokine	IL4R	True	cell_associated_target_RNA_union
+CXCR4 antagonist	chemokine receptor axis	14	Mavorixafor	CHEMBL518924	CXCR4	ANTAGONIST	chemokine	CXCR4	True	cell_associated_target_RNA_union
+CXCR4 antagonist	chemokine receptor axis	14	Plerixafor	CHEMBL18442	CXCR4	PARTIAL AGONIST	chemokine	CXCR4	True	cell_associated_target_RNA_union
+anti-LAG3	immune checkpoint blockade	15	Relatlimab	CHEMBL3990044	LAG3	INHIBITOR	checkpoint	LAG3	True	cell_associated_target_RNA_union
+anti-CTLA4	immune checkpoint blockade	16	Ipilimumab	CHEMBL1789844	CTLA4	INHIBITOR	checkpoint	CTLA4	True	cell_associated_target_RNA_union
+anti-CTLA4	immune checkpoint blockade	16	Tremelimumab	CHEMBL2108658	CTLA4	INHIBITOR	checkpoint	CTLA4	True	cell_associated_target_RNA_union
+anti-PD-1	immune checkpoint blockade	17	Cemiplimab	CHEMBL4297723	PDCD1	INHIBITOR	checkpoint	PDCD1	True	cell_associated_target_RNA_union
+anti-PD-1	immune checkpoint blockade	17	Dostarlimab	CHEMBL4298124	PDCD1	ANTAGONIST	checkpoint	PDCD1	True	cell_associated_target_RNA_union
+anti-PD-1	immune checkpoint blockade	17	Nivolumab	CHEMBL2108738	PDCD1	INHIBITOR	checkpoint	PDCD1	True	cell_associated_target_RNA_union
+anti-PD-1	immune checkpoint blockade	17	Pembrolizumab	CHEMBL3137343	PDCD1	INHIBITOR	checkpoint	PDCD1	True	cell_associated_target_RNA_union
+anti-PD-1	immune checkpoint blockade	17	Retifanlimab	CHEMBL4298037	PDCD1	ANTAGONIST	checkpoint	PDCD1	True	cell_associated_target_RNA_union
+anti-PD-1	immune checkpoint blockade	17	Tislelizumab	CHEMBL4297840	PDCD1	INHIBITOR	checkpoint	PDCD1	True	cell_associated_target_RNA_union
+anti-PD-1	immune checkpoint blockade	17	Toripalimab	CHEMBL4297843	PDCD1	ANTAGONIST	checkpoint	PDCD1	True	cell_associated_target_RNA_union

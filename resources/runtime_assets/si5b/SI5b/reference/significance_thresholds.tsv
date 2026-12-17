@@ -1,0 +1,10 @@
+celltype	adjusted_P	stars	bracket_y_midpoint	glyph_ink_centre_y	ink_centre_error_pt
+Exhausted CD8 T cell	0.0001119638741087	***	0.5	0.5	0.0
+IgG plasma cell	0.0054623308992565	**	0.5	0.5	0.0
+Tfh IL21+	0.0054623308992565	**	0.5	0.5	0.0
+Effector-memory CD4 T cell	0.0161498112316599	*	0.5	0.5	0.0
+Classical monocyte S100A8+	0.0221897860622117	*	0.5	0.5	0.0
+Cycling plasma cell	0.0224675863907642	*	0.5	0.5	0.0
+NK cell CD56+	0.0224675863907642	*	0.5	0.5	0.0
+Tfh-like CD4 T cell CXCL13+	0.024021177104701	*	0.5	0.5	0.0
+CD4 T cell IL17A-high	0.0454621014195862	*	0.5	0.5	0.0

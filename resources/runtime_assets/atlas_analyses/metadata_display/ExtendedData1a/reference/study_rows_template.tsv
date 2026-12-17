@@ -1,0 +1,27 @@
+study	n_libraries	Tier5	n_Tier5	mean_documentation_percent	annotation_rank	row_color
+Cillo et al. 2020	5	Palatine Tonsil	1	88.0952380952381	0	#6A3D9A
+Massoni-Badosa et al. 2024	11	Palatine Tonsil	1	85.71428571428571	0	#6A3D9A
+Li et al. 2023	2	Buccal Mucosa	1	80.95238095238095	1	#1F78B4
+Zhao et al. 2026	4	Buccal Mucosa	1	76.19047619047619	1	#1F78B4
+Wang et al. 2024	1	Buccal Mucosa	1	76.19047619047619	1	#1F78B4
+Qing et al. 2023	1	Buccal Mucosa	1	73.80952380952381	1	#1F78B4
+Opasawatchai et al. 2022	1	Dental Pulp	1	88.0952380952381	2	#33A02C
+Tong et al. 2025	6	Dental Pulp	1	73.41269841269842	2	#33A02C
+Caetano et al. 2021	2	Gingival Mucosa	1	78.57142857142857	3	#E31A1C
+Chen et al. 2022	1	Parotid Gland	1	80.95238095238095	4	#FF7F00
+Li et al. 2025	2	Parotid Gland	1	76.19047619047619	4	#FF7F00
+Costa-da-Silva et al. 2022	4	Labial Minor SGs	1	92.85714285714286	5	#17BECF
+Jenkins et al. 2025	9	Oropharyngeal Mucosa	1	80.95238095238095	8	#8C6BB1
+Horeth et al. 2023	2	Submandibular Gland	1	95.23809523809524	9	#B15928
+Zhou et al. 2023	1	Lingual Minor SGs	1	76.19047619047619	13	#1B9E77
+Feng et al. 2023	1	Lingual Minor SGs	1	73.80952380952381	13	#1B9E77
+Ko et al. 2023	2	Hard Palatal Mucosa	1	78.57142857142857	14	#FB9A99
+Hemeryck et al. 2022	2	Dental Follicle	1	90.47619047619048	16	#7570B3
+Krivanek et al. 2020	7	Multiple	2	80.95238095238095	21	#777777
+Williams et al. 2021	21	Multiple	2	80.95238095238095	21	#777777
+Pagella et al. 2021	10	Multiple	2	80.71428571428571	21	#777777
+Tabula Sapiens et al. 2022	8	Multiple	4	80.35714285714286	21	#777777
+Choi et al. 2023	9	Multiple	3	76.19047619047619	21	#777777
+Hu et al. 2022	8	Multiple	2	73.80952380952381	21	#777777
+Puram et al. 2023	3	Multiple	2	73.80952380952381	21	#777777
+Matuck et al. 2026	18	Multiple	4	71.95767195767195	21	#777777

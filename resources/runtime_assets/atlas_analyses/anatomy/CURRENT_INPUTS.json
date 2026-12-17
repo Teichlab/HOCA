@@ -1,0 +1,77 @@
+{
+  "healthy_atlas": "${HOCA_DATA}/atlas/HOCA_Healthy.h5ad",
+  "metadata": "${HOCA_DATA}/metadata/current/sample_metadata.tsv",
+  "metadata_sha256": "2a1045251490bf8bd81199320ae78d5715b8a0cd0b82a92738b760862f260925",
+  "lineage_inputs": [
+    {
+      "code": "H01",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H01_non_pulp_fibroblast.h5ad",
+      "bytes": 371249060,
+      "cells": 63972
+    },
+    {
+      "code": "H02",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H02_non_gland_epithelium.h5ad",
+      "bytes": 369247771,
+      "cells": 40971
+    },
+    {
+      "code": "H03",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H03_gland_epithelium.h5ad",
+      "bytes": 372641530,
+      "cells": 55203
+    },
+    {
+      "code": "H04",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H04_pulp_stroma.h5ad",
+      "bytes": 285922073,
+      "cells": 53115
+    },
+    {
+      "code": "H05",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H05_mural.h5ad",
+      "bytes": 133560165,
+      "cells": 27162
+    },
+    {
+      "code": "H06",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H06_t_nk_ilc.h5ad",
+      "bytes": 916027026,
+      "cells": 181571
+    },
+    {
+      "code": "H07",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H07_b_plasma.h5ad",
+      "bytes": 948926148,
+      "cells": 139484
+    },
+    {
+      "code": "H08",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H08_myeloid.h5ad",
+      "bytes": 189844920,
+      "cells": 35680
+    },
+    {
+      "code": "H09",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H09_endothelium.h5ad",
+      "bytes": 390411131,
+      "cells": 64794
+    },
+    {
+      "code": "H10",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H10_neural.h5ad",
+      "bytes": 66579690,
+      "cells": 11037
+    },
+    {
+      "code": "H11",
+      "path": "${HOCA_DATA}/atlas/lineages/Healthy/HOCA_H11_muscle.h5ad",
+      "bytes": 13902828,
+      "cells": 1246
+    }
+  ],
+  "healthy_cells": 674235,
+  "healthy_states": 131,
+  "healthy_samples": 141,
+  "seed": 100
+}

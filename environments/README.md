@@ -1,17 +1,22 @@
-# environments/
+# Environments
 
-This is a multi-environment project — different stages used different conda
-environments (documented, not a single lockfile). Exact versions for every tool are in `hoca_analysis_package_versions.tsv`.
+Software environments used across HOCA stages (complete package versions in [`hoca_analysis_package_versions.tsv`](hoca_analysis_package_versions.tsv) and per-notebook mapping in [`notebook_environments.tsv`](notebook_environments.tsv)):
 
-| Stage / analysis | Environment spec |
-|---|---|
-| Integration, benchmark, main scRNA | `environment_scib_benchmark.yml`, `pip_freeze_scib_benchmark.txt`, `ccc_env.yml` |
-| scDRS / gsMAP (Fig 5) | `environment_requirements_figure5_scdrs_gsmap.txt` |
-| ORACLE / scGPT (Fig 6) | `environment.scgpt.yml`, `environment.celltypist_gpu.yml` |
-| R (miloR / limma / edgeR / Seurat) | `environment_R_miloR_notes.txt` |
-| Fig 4 / disease remodelling | `ENVIRONMENT_REQUIREMENTS_figure4.md` |
-| Full per-package version table | `hoca_analysis_package_versions.tsv` (+ summary `.md`) |
+| Stage / analysis | Environment specification |
+| --- | --- |
+| General notebook execution (Python 3.11) | `environment_python_minimal.yml`, `requirements_rendering.txt`, `fibroblast_programmes.txt` |
+| Atlas & lineage scVI / scArches annotation (`00_annotation`, `01_atlas/14`) | `environment_scarches.yml` |
+| Integration benchmark & main scRNA (`01_atlas`, `03_spatial`) | `environment_scib_benchmark.yml`, `pip_freeze_scib_benchmark.txt`, `ccc_env.yml` |
+| Disease remodelling & R differential models (`04_disease`, `05_drug_targets`) | `environment_macrophage_expression.yml` + R (`limma`, `edgeR`, `miloR`, `SingleCellExperiment`, `BiocParallel`, `data.table`, `ggplot2`, `dplyr`) |
+| Genetic associations (`06_genetics`: scDRS, gsMAP, RCTD) | `environment_requirements_figure5_scdrs_gsmap.txt` (Python 3.8.20), `environment_requirements_figure5_gsmap.txt` (Python 3.11.15), `environment_figure5_RCTD.txt` (R 4.5.0 / `spacexr`), `environment_gene_prioritisation.yml` |
+| ORACLE / scGPT & CellTypist (`07_oracle`) | `environment.scgpt.yml`, `environment.celltypist_gpu.yml` |
 
-The minimal Python replot env is `environment_python_minimal.yml`. Preprocessing-tool
-versions (STARsolo 2.7.10a, CellBender 0.3.2, sctk 0.2.4) are recorded in
-`hoca_analysis_package_versions.tsv`.
+## Notebook kernel setup
+
+```bash
+conda env create -f environments/environment_python_minimal.yml
+conda activate hoca-analysis
+python -m ipykernel install --user --name hoca-analysis --display-name "HOCA analysis"
+```
+
+Set `HOCA_REPO`, `HOCA_DATA` and `HOCA_OUTPUT` before running Jupyter. Use separate Python environments for scDRS (`Python 3.8.20`) and gsMAP (`Python 3.11.15`, matching CUDA build for PyTorch). Figure exports require Arial fonts (installed system-wide or provided via `HOCA_FONT_DIR`) together with `Pillow`, `fonttools`, `PyMuPDF` and `pypdf`.

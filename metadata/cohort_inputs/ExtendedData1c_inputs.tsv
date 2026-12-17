@@ -1,0 +1,4 @@
+path	bytes	sha256
+${HOCA_DATA}/analyses/figures/atlas_panels/ExtendedData1c/inputs/anatomical_scaffold.xlsx	10284	642323a01c8de76f65cfc6191f801f9352a93bc7e9f103e7f927e7ee722baf74
+${HOCA_DATA}/metadata/current/sample_metadata.tsv	372006	2a1045251490bf8bd81199320ae78d5715b8a0cd0b82a92738b760862f260925
+${HOCA_REPO}/metadata/cohort_inputs/ExtendedData1c_joint.json	1395	c2c224b891b8ab3a449df3fe8fa2ead4a0c1140b312b8920d5e3e149fb7a2e13

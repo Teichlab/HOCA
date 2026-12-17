@@ -1,0 +1,44 @@
+{
+  "816fb7db91f9433b7c94fa1b1fba7dcf660c91e510806a709351835f0be7f8f0": {
+    "reference_cells": 60638,
+    "reference_genes": 33570,
+    "reference_labels": 106,
+    "matrix_fingerprints": {
+      "ordered_cell_sha256": "45d9795d88807bc8c0a4ccc4ef3c1b307b5fbd8b59700f72704f5a7db5a82f76",
+      "ordered_gene_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+      "ordered_labels_sha256": "524f69fa09de64974782dfd0cd8aa61f506ad850bfa67c6f47b2b837d5269bde",
+      "counts_indptr_sha256": "c7c5c57b6f299a3d7959a776e35e1e5a4bf30e72fb782751654f0ca2f7702544",
+      "counts_indices_sha256": "8a5aeddf79748a998fcf7f7e72bbd877a0ab91c13be020c634b85639c8e530dd",
+      "counts_data_sha256": "a2847016e726c99b099cf3eee80e9684f73c963b02a9d4ace292411d1b36c874"
+    },
+    "current_source_ordered_labels_sha256": "bd6921e19ad3b3e43d7c72efa8c2890fdba4ea56e9249819013c9d5f02c8232e"
+  },
+  "74a978e8b6ac92e0e3229cfd23a2e290fa6f6193a767542afab238cd3cf01d55": {
+    "reference_cells": 158926,
+    "reference_genes": 33570,
+    "reference_labels": 113,
+    "matrix_fingerprints": {
+      "ordered_cell_sha256": "9dd151042b829b38e560f3d732dce0f4b501688a97e75255091199886b223e51",
+      "ordered_gene_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+      "ordered_labels_sha256": "08c6192f7c48af0b5f990b1e04566ff0c549b082f7c0a17fd1c89e3b48798cd6",
+      "counts_indptr_sha256": "e4df6fd0176e773006722b84748650a791707d3ec57750506c47ba7eb34b2fad",
+      "counts_indices_sha256": "8d903474c773314ee1d60537592392fdb58d3c81b5188e4e7652e73bec4bf5d3",
+      "counts_data_sha256": "94d3b899ca759eadfd144e51e0cc1b408690507d41f37e80c3ab123126443cce"
+    },
+    "current_source_ordered_labels_sha256": "bd6921e19ad3b3e43d7c72efa8c2890fdba4ea56e9249819013c9d5f02c8232e"
+  },
+  "851280350edcbdbe9df57dfe26789710a9f97091ddbc43603dc63061dac648c9": {
+    "reference_cells": 158926,
+    "reference_genes": 33570,
+    "reference_labels": 113,
+    "matrix_fingerprints": {
+      "ordered_cell_sha256": "9dd151042b829b38e560f3d732dce0f4b501688a97e75255091199886b223e51",
+      "ordered_gene_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+      "ordered_labels_sha256": "806a173badd5ffec60243d2ebe6440eb18fa43813ec9e137925c647fb78172f4",
+      "counts_indptr_sha256": "e4df6fd0176e773006722b84748650a791707d3ec57750506c47ba7eb34b2fad",
+      "counts_indices_sha256": "8d903474c773314ee1d60537592392fdb58d3c81b5188e4e7652e73bec4bf5d3",
+      "counts_data_sha256": "94d3b899ca759eadfd144e51e0cc1b408690507d41f37e80c3ab123126443cce"
+    },
+    "current_source_ordered_labels_sha256": "dc4d02d0d0f778e024bad353b3c14d22fb7fbdef4db7753b10a9e583a34939b7"
+  }
+}

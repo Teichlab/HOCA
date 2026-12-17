@@ -1,0 +1,72 @@
+{
+  "Peri-epithelial fibroblast GREM2+": [
+    "GREM2",
+    "NTRK3",
+    "ENPP2"
+  ],
+  "Stress-responsive fibroblast": [
+    "DNAJB1",
+    "FOSB",
+    "HSPA1A"
+  ],
+  "Perivascular fibroblast": [
+    "ABCA10",
+    "ABCA6",
+    "LAMA2"
+  ],
+  "Universal fibroblast": [
+    "PI16",
+    "MFAP5",
+    "PCOLCE2"
+  ],
+  "Inflammatory fibroblast": [
+    "CXCL2",
+    "IL6",
+    "TNFAIP6"
+  ],
+  "Fibroblast CXCL13/CXCL6+": [
+    "CXCL13",
+    "CXCL6",
+    "IL24"
+  ],
+  "Fibroblast PRSS35+": [
+    "PRSS35",
+    "COL11A1",
+    "ASPN"
+  ],
+  "Fibroblast WNT16+": [
+    "WNT16",
+    "WIF1",
+    "ENPP1"
+  ],
+  "Peri-epithelial fibroblast TNFRSF11B+": [
+    "TNFRSF11B",
+    "COMP",
+    "CYP26B1"
+  ],
+  "Peri-epithelial fibroblast ASIP+": [
+    "ASIP",
+    "PLCXD3",
+    "CCSER1"
+  ],
+  "FRC-like fibroblast CXCL13/CCL19+": [
+    "CCL21",
+    "CCL19",
+    "PDPN"
+  ],
+  "Perineural fibroblast": [
+    "CLDN1",
+    "SLC2A1",
+    "KRT19"
+  ],
+  "Antigen-presenting fibroblast": [
+    "HLA-DRA",
+    "HLA-DPB1",
+    "CD74"
+  ],
+  "Myofibroblast CTHRC1/ADAMTS12+": [
+    "CTHRC1",
+    "ADAMTS12",
+    "TAGLN"
+  ]
+}

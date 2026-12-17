@@ -1,0 +1,35 @@
+data_relative_path	modules	description
+atlas/HOCA_Healthy.h5ad	00_annotation, 01_atlas, 02_gene_programmes, 06_genetics	Healthy reference atlas H5AD
+atlas/HOCA_Joint.h5ad	00_annotation, 01_atlas, 04_disease, 05_drug_targets, 07_oracle	Joint healthy and disease atlas H5AD
+atlas/HOCA_scArches.h5ad	00_annotation, 01_atlas	Whole-atlas scArches reference-mapped object
+atlas/Supplementary_Table_1_HOCA_sample_metadata.xlsx	01_atlas	Sample- and study-level metadata workbook
+atlas/lineages/Healthy/HOCA_H01_non_pulp_fibroblast.h5ad	00_annotation, 01_atlas, 02_gene_programmes	Healthy non-pulp fibroblast compartment H5AD
+atlas/lineages/Healthy/HOCA_H02_non_gland_epithelium.h5ad	00_annotation, 01_atlas, 02_gene_programmes	Healthy non-gland epithelium compartment H5AD
+atlas/lineages/Healthy/HOCA_H03_gland_epithelium.h5ad	00_annotation, 01_atlas, 06_genetics	Healthy gland epithelium compartment H5AD
+atlas/lineages/Healthy/HOCA_H04_pulp_stroma.h5ad	00_annotation, 01_atlas	Healthy dental pulp stroma compartment H5AD
+atlas/lineages/Healthy/HOCA_H05_mural.h5ad	00_annotation, 01_atlas	Healthy mural cell compartment H5AD
+atlas/lineages/Healthy/HOCA_H06_t_nk_ilc.h5ad	00_annotation, 01_atlas	Healthy T/NK/ILC compartment H5AD
+atlas/lineages/Healthy/HOCA_H07_b_plasma.h5ad	00_annotation, 01_atlas	Healthy B/Plasma cell compartment H5AD
+atlas/lineages/Healthy/HOCA_H08_myeloid.h5ad	00_annotation, 01_atlas	Healthy myeloid cell compartment H5AD
+atlas/lineages/Healthy/HOCA_H09_endothelium.h5ad	00_annotation, 01_atlas	Healthy endothelial cell compartment H5AD
+atlas/lineages/Healthy/HOCA_H10_neural.h5ad	00_annotation, 01_atlas	Healthy neural and glial compartment H5AD
+atlas/lineages/Healthy/HOCA_H11_muscle.h5ad	00_annotation, 01_atlas	Healthy skeletal muscle compartment H5AD
+atlas/lineages/Joint/HOCA_J01_non_pulp_fibroblast.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease non-pulp fibroblast compartment H5AD
+atlas/lineages/Joint/HOCA_J02_non_gland_epithelium.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease non-gland epithelium compartment H5AD
+atlas/lineages/Joint/HOCA_J03_gland_epithelium.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease gland epithelium compartment H5AD
+atlas/lineages/Joint/HOCA_J04_pulp_stroma.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease dental pulp stroma compartment H5AD
+atlas/lineages/Joint/HOCA_J05_mural.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease mural cell compartment H5AD
+atlas/lineages/Joint/HOCA_J06_t_nk_ilc.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease T/NK/ILC compartment H5AD
+atlas/lineages/Joint/HOCA_J07_b_plasma.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease B/Plasma cell compartment H5AD
+atlas/lineages/Joint/HOCA_J08_myeloid.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease myeloid cell compartment H5AD
+atlas/lineages/Joint/HOCA_J09_endothelium.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease endothelial cell compartment H5AD
+atlas/lineages/Joint/HOCA_J10_neural.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease neural and glial compartment H5AD
+atlas/lineages/Joint/HOCA_J11_muscle.h5ad	00_annotation, 01_atlas, 04_disease	Joint healthy and disease skeletal muscle compartment H5AD
+annotation/	00_annotation	Per-lineage raw-count inputs and scVI/scArches checkpoints (falls back to atlas/lineages/ H5ADs)
+scarches/D01..D11	01_atlas/scarches	Per-lineage scArches reference models and disease query inputs
+spatial/	03_spatial	Spatial transcriptomics sections and TACCO deconvolution outputs (access per Data Availability)
+analyses/genetics/salivary_spatial/inputs/salivary_gland_visium_section.h5ad	06_genetics	Salivary gland 10x Visium section for spatial genetic localisation
+analyses/scdrs/analyses/gsmap_gingiva_periodontitis/resources/gsMap_resource	06_genetics	Public gsMAP human genome annotation and LD reference bundle
+models/scgpt/models/scGPT-human	07_oracle	Public pretrained scGPT-human backbone checkpoint
+models/scgpt/PI_scVI_annotated.h5ad	07_oracle	External peri-implantitis validation cohort H5AD
+oracle/	07_oracle	Pretrained ORACLE model bundle (installed via oracle download-model)

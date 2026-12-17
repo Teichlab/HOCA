@@ -1,0 +1,97 @@
+{
+  "canvas_pt": [
+    518.4,
+    399.6
+  ],
+  "axes_bounds_pt": [
+    111.52880096435547,
+    46.721099853515625,
+    429.174169921875,
+    333.14208984375
+  ],
+  "colourbar_bounds_pt": [
+    436.34580078125,
+    46.721099853515625,
+    450.6667846679687,
+    333.14208984375
+  ],
+  "red_colours": [
+    "#F7F7F7",
+    "#FEE5D9",
+    "#FCBBA1",
+    "#FB6A4A",
+    "#CB181D",
+    "#67000D"
+  ],
+  "CELL_SELECTIVE_TRANSLATABLE_DRUGS": [
+    [
+      "Avacopan",
+      "Complement"
+    ],
+    [
+      "Iptacopan",
+      "Complement"
+    ],
+    [
+      "Danicopan",
+      "Complement"
+    ],
+    [
+      "Pegcetacoplan",
+      "Complement"
+    ],
+    [
+      "Sutimlimab",
+      "Complement"
+    ],
+    [
+      "Axatilimab",
+      "Myeloid-cytokine/JAK"
+    ],
+    [
+      "Siltuximab",
+      "Myeloid-cytokine/JAK"
+    ],
+    [
+      "Peficitinib",
+      "Myeloid-cytokine/JAK"
+    ],
+    [
+      "Omaveloxolone",
+      "Nrf2/stress"
+    ],
+    [
+      "Etrasimod",
+      "S1P immune trafficking"
+    ],
+    [
+      "Icatibant",
+      "Vascular permeability/adhesion"
+    ],
+    [
+      "Crizanlizumab",
+      "Vascular permeability/adhesion"
+    ],
+    [
+      "Pranlukast",
+      "Leukotriene axis"
+    ]
+  ],
+  "GROUP_LABELS": {
+    "Complement": "Complement",
+    "Myeloid-cytokine/JAK": "Myeloid-\ncytokine/JAK",
+    "Nrf2/stress": "Nrf2/\nstress",
+    "S1P immune trafficking": "S1P immune\ntrafficking",
+    "Vascular permeability/adhesion": "Vascular perm./\nadhesion",
+    "Leukotriene axis": "Leukotriene\naxis"
+  },
+  "GROUP_COLORS": {
+    "Complement": "#3B6EA5",
+    "Myeloid-cytokine/JAK": "#A83E3E",
+    "Nrf2/stress": "#3E8E41",
+    "S1P immune trafficking": "#79B473",
+    "Vascular permeability/adhesion": "#D98A3D",
+    "Leukotriene axis": "#8A5FA8"
+  },
+  "DRUG_DISPLAY": {}
+}

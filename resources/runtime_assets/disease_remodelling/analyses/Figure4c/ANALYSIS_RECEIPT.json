@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "source_metadata": "${HOCA_DATA}/metadata/current/sample_metadata.tsv",
+  "source_metadata_SHA256": "2a1045251490bf8bd81199320ae78d5715b8a0cd0b82a92738b760862f260925",
+  "source_counts": "${HOCA_DATA}/analyses/disease_remodelling/current_H5AD_cell_hierarchy_counts.tsv.gz",
+  "source_counts_SHA256": "cbca23258354576ef192ac3e46faa212fd938711aa47c444327c8a636f09eee2",
+  "current_Level4_annotations": 154,
+  "Level3_types": 37,
+  "disease_groups": 18,
+  "sample_unit": "sample_id",
+  "within_arm_weight": "equal eligible libraries",
+  "overall_mean_weight": "equal diseases; each disease contributes once",
+  "denominator": "captured non-tumour and healthy-reference-supported Level3 classes",
+  "display_threshold_abs_delta_pp": 1,
+  "seed": 100,
+  "H5AD_count_receipt": "${HOCA_DATA}/analyses/disease_remodelling/INPUT_VALIDATION.json",
+  "CD8_increase_rank": 2
+}

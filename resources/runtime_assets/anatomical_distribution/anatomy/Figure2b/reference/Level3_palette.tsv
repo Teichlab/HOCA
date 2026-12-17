@@ -1,0 +1,40 @@
+number	source_label	display_label	colour	original_colour	n_cells	broad_lineage
+1	Skeletal muscle	Muscle	#8c564b	#8c564b	1246	Muscle
+2	Melanocyte	Melanocyte	#5e4a8a	#5e4a8a	478	Neural
+3	Schwann cell	Schwann	#b9a6cf	#b9a6cf	10559	Neural
+4	Arterial endothelial cell	Arterial endo	#7f1d1d	#7f1d1d	10238	Endothelium
+5	Venous endothelial cell	Venous endo	#a33a3a	#a33a3a	33243	Endothelium
+6	Lymphatic endothelial cell	Lymphatic endo	#c75d5d	#c75d5d	5503	Endothelium
+7	Capillary endothelial cell	Capillary endo	#de8a8a	#de8a8a	15810	Endothelium
+8	Pericyte	Pericyte	#525252	#525252	10258	Mural
+9	Vascular smooth muscle	VSMC	#bdbdbd	#bdbdbd	16904	Mural
+10	Ductal epithelium	Ductal	#1b7837	#1b7837	13970	Epithelial
+11	Acinar epithelium	Acinar	#2f8f46	#2f8f46	39299	Epithelial
+12	Myoepithelium	Myoepithelial	#4f9f5a	#4f9f5a	1934	Epithelial
+13	Basal epithelium	Basal epi	#79b96f	#79b96f	11360	Epithelial
+14	Specialized epithelium	Specialized epi	#a0c96d	#a0c96d	2336	Epithelial
+15	Suprabasal epithelium	Suprabasal epi	#c5d982	#c5d982	25981	Epithelial
+16	Junctional epithelium	Junctional epi	#e1e6a3	#e1e6a3	1294	Epithelial
+17	Pulp stroma	"Pulp
+stroma"	#7f7a34	#7f7a34	53115	Fibro-stroma
+18	Non-pulp stroma	"Non-pulp
+stroma"	#c7bf63	#c7bf63	63972	Fibro-stroma
+19	Macrophage	Macrophage	#9c5a1a	#9c5a1a	9877	Myeloid
+20	Dendritic cell	DC	#c2742d	#c2742d	9963	Myeloid
+21	Monocyte	Monocyte	#dc944c	#dc944c	4968	Myeloid
+22	Mast cell	Mast	#e8b27a	#e8b27a	3745	Myeloid
+23	Granulocyte	Granulocyte	#f0cda5	#f0cda5	7073	Myeloid
+24	Osteoclast	Osteoclast	#b37b3b	#9c5a1a	54	Myeloid
+25	CD4 T cell	CD4 T	#084081	#084081	59676	T
+26	CD8 T cell	CD8 T	#0868ac	#0868ac	60860	T
+27	Follicular helper T cell	Follicular T	#2b8cbe	#2b8cbe	35659	T
+28	MAIT cell	MAIT	#74a9cf	#74a9cf	1708	T
+29	Gamma-delta T cell	Gamma-delta T	#5595bc	#74a9cf	809	T
+30	Regulatory T cell	Treg	#d0d1e6	#d0d1e6	15849	T
+31	NK cell	NK	#c77dbb	#c77dbb	5051	NK/ILC
+32	Innate lymphoid cell	ILC	#d49acb	#c77dbb	1959	NK/ILC
+33	Memory B cell	Memory B	#1b6f73	#1b6f73	53803	B
+34	Naive B cell	Naive B	#4fa7aa	#4fa7aa	55605	B
+35	GC B cell	GC B	#9bd2d0	#9bd2d0	11244	B
+36	Mature B cell	Mature B	#36898b	#1b6f73	6107	B
+37	Plasma cell	Plasma	#c7a6cf	#c7a6cf	12725	Plasma

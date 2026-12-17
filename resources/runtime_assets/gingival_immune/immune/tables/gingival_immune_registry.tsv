@@ -1,0 +1,65 @@
+celltype_level2	celltype_level3	celltype_level4	captured_cells	observed_in_cohort
+B	GC B cell	Cycling GC B cell	1	True
+B	GC B cell	Dark-zone GC B cell	1	True
+B	GC B cell	Intermediate GC B cell	5	True
+B	GC B cell	Light-zone GC B cell	0	False
+B	GC B cell	Plasma cell-committed B cell	0	False
+B	GC B cell	Recycling centrocytes	2	True
+B	Mature B cell	Activated B cell	2660	True
+B	Mature B cell	Activated B cell CD83+	270	True
+B	Mature B cell	IFN-responsive B cell	5	True
+B	Memory B cell	Atypical memory B cell	580	True
+B	Memory B cell	Class-switched memory B cell	1520	True
+B	Memory B cell	Unswitched memory B cell	588	True
+B	Naive B cell	Naive B cell	744	True
+B	Naive B cell	Naive B cell CCND2+	53	True
+B	Naive B cell	Pre-B-like cell	0	False
+Myeloid	Dendritic cell	CDC2A IL22RA2+	85	True
+Myeloid	Dendritic cell	DC AXL+ SIGLEC6+	415	True
+Myeloid	Dendritic cell	DC CLEC4A+ LAMP3+	15	True
+Myeloid	Dendritic cell	DC3	40	True
+Myeloid	Dendritic cell	Langerhans cell CD207+	158	True
+Myeloid	Dendritic cell	Migratory DC LAMP3+	532	True
+Myeloid	Dendritic cell	cDC1	1959	True
+Myeloid	Dendritic cell	cDC2	4598	True
+Myeloid	Dendritic cell	pDC	1514	True
+Myeloid	Granulocyte	Basophil	21	True
+Myeloid	Granulocyte	Neutrophil	5904	True
+Myeloid	Macrophage	Macrophage C3+	283	True
+Myeloid	Macrophage	Macrophage CXCL9+	874	True
+Myeloid	Macrophage	Macrophage SPP1+	245	True
+Myeloid	Macrophage	Resident macrophage FOLR2+	1335	True
+Myeloid	Mast cell	Mast cell	4648	True
+Myeloid	Monocyte	Classical monocyte S100A8+	5953	True
+Myeloid	Monocyte	Non-classical monocyte FCGR3A+	255	True
+Myeloid	Osteoclast	Osteoclast	243	True
+NK/ILC	Innate lymphoid cell	Innate lymphoid cell	938	True
+NK/ILC	NK cell	NK cell CD16+ CD56dim	927	True
+NK/ILC	NK cell	NK cell CD56+	1175	True
+Plasma	Plasma cell	Cycling plasma cell	135	True
+Plasma	Plasma cell	IgA plasma cell	1039	True
+Plasma	Plasma cell	IgG plasma cell	8105	True
+Plasma	Plasma cell	Plasmablast-like	20	True
+T	CD4 T cell	CD4 T cell IL17A-high	230	True
+T	CD4 T cell	Central-memory non-Tfh CD4 T cell	3492	True
+T	CD4 T cell	Effector-memory CD4 T cell	4201	True
+T	CD4 T cell	Memory CD4 T cell KLRB1+	2173	True
+T	CD4 T cell	Naive CD4 T cell	3492	True
+T	CD4 T cell	T cell IL17A+ CSF2+	183	True
+T	CD8 T cell	Central-memory CD8 T cell	69	True
+T	CD8 T cell	Effector cytotoxic CD8 T cell	1148	True
+T	CD8 T cell	Effector-memory CD8 T cell	13476	True
+T	CD8 T cell	Exhausted CD8 T cell	413	True
+T	CD8 T cell	Naive CD8 T cell	509	True
+T	CD8 T cell	Tissue-resident CD8 T cell	2597	True
+T	Follicular helper T cell	Central-memory pre-Tfh	3200	True
+T	Follicular helper T cell	GC Tfh	557	True
+T	Follicular helper T cell	Tfh IL21+	102	True
+T	Follicular helper T cell	Tfh-like CD4 T cell CXCL13+	238	True
+T	Follicular helper T cell	Tfr-like CD4 T cell	156	True
+T	Follicular helper T cell	Tph-like CD4 T cell CXCL13+	15	True
+T	Gamma-delta T cell	Gamma-delta T cell	525	True
+T	MAIT cell	MAIT cell	1096	True
+T	Regulatory T cell	Activated Treg KLRB1+	858	True
+T	Regulatory T cell	Effector Treg	2243	True
+T	Regulatory T cell	Resting Treg	1378	True

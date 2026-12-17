@@ -1,0 +1,155 @@
+source_lineage	celltype_level4	endpoint_id
+B/Plasma	Activated B cell	C026_L4_001
+B/Plasma	Activated B cell CD83+	C026_L4_002
+B/Plasma	Atypical memory B cell	C026_L4_003
+B/Plasma	Class-switched memory B cell	C026_L4_004
+B/Plasma	Cycling GC B cell	C026_L4_005
+B/Plasma	Cycling plasma cell	C026_L4_006
+B/Plasma	Dark-zone GC B cell	C026_L4_007
+B/Plasma	IFN-responsive B cell	C026_L4_008
+B/Plasma	IgA plasma cell	C026_L4_009
+B/Plasma	IgG plasma cell	C026_L4_010
+B/Plasma	Intermediate GC B cell	C026_L4_011
+B/Plasma	Light-zone GC B cell	C026_L4_012
+B/Plasma	Naive B cell	C026_L4_013
+B/Plasma	Naive B cell CCND2+	C026_L4_014
+B/Plasma	Plasma cell-committed B cell	C026_L4_015
+B/Plasma	Plasmablast-like	C026_L4_016
+B/Plasma	Pre-B-like cell	C026_L4_017
+B/Plasma	Recycling centrocytes	C026_L4_018
+B/Plasma	Unswitched memory B cell	C026_L4_019
+Endothelium	Arterial endothelial cell	C026_L4_020
+Endothelium	Capillary endothelial cell CD36+	C026_L4_021
+Endothelium	Capillary endothelial cell GPIHBP1+	C026_L4_022
+Endothelium	Capillary endothelial cell PDGFD+	C026_L4_023
+Endothelium	Capillary lymphatic endothelial cell CCL21+	C026_L4_024
+Endothelium	Collecting lymphatic endothelial cell NTS+	C026_L4_025
+Endothelium	Downstream-valve lymphatic endothelial cell GJA4+	C026_L4_026
+Endothelium	Valve lymphatic endothelial cell CD24+	C026_L4_027
+Endothelium	Venous endothelial cell	C026_L4_028
+Endothelium	Venous endothelial cell COL15A1+	C026_L4_029
+Endothelium	Venous endothelial cell DKK3+	C026_L4_030
+Endothelium	Venous endothelial cell IL6+	C026_L4_031
+Gland epithelium	Acinar cell MEIS2-high	C026_L4_032
+Gland epithelium	Basal duct cell	C026_L4_033
+Gland epithelium	Ductal epithelial cell ERBB4+	C026_L4_034
+Gland epithelium	Ductal epithelial cell MHC-II+	C026_L4_035
+Gland epithelium	Intercalated duct cell	C026_L4_036
+Gland epithelium	Ionocyte	C026_L4_037
+Gland epithelium	Luminal excretory duct cell	C026_L4_038
+Gland epithelium	Mucous acinar cell MUC5B+ TFF3-high	C026_L4_039
+Gland epithelium	Mucous acinar cell MUC5B+ TFF3-low	C026_L4_040
+Gland epithelium	Myoepithelial cell	C026_L4_041
+Gland epithelium	Salivary epithelial cell ACAN/COL9A2+	C026_L4_042
+Gland epithelium	Salivary epithelial cell ADARB2/SDK1+	C026_L4_043
+Gland epithelium	Salivary epithelial cell ALOX15B/MUCL1+	C026_L4_044
+Gland epithelium	Salivary epithelial cell BMPR1B/COL9A2+	C026_L4_045
+Gland epithelium	Salivary epithelial cell EN1+	C026_L4_046
+Gland epithelium	Salivary epithelial cell KIT/EN1+	C026_L4_047
+Gland epithelium	Salivary epithelial cell KRT14/ACTA2/EN1+	C026_L4_048
+Gland epithelium	Salivary epithelial cell KRT14/NTRK2+	C026_L4_049
+Gland epithelium	Salivary epithelial cell KRT15/SPINK5+	C026_L4_050
+Gland epithelium	Seromucous acinar cell	C026_L4_051
+Gland epithelium	Serous acinar cell HTN1/HTN3-high	C026_L4_052
+Gland epithelium	Striated duct cell	C026_L4_053
+Mural	Pericyte	C026_L4_054
+Mural	Pericyte CCL19/TM4SF1+	C026_L4_055
+Mural	Pericyte SPARC+	C026_L4_056
+Mural	Vascular smooth muscle cell	C026_L4_057
+Muscle	Fast skeletal muscle cell	C026_L4_058
+Muscle	Skeletal muscle satellite cell	C026_L4_059
+Muscle	Slow skeletal muscle cell	C026_L4_060
+Myeloid	Basophil	C026_L4_061
+Myeloid	CDC2A IL22RA2+	C026_L4_062
+Myeloid	Classical monocyte S100A8+	C026_L4_063
+Myeloid	DC AXL+ SIGLEC6+	C026_L4_064
+Myeloid	DC CLEC4A+ LAMP3+	C026_L4_065
+Myeloid	DC3	C026_L4_066
+Myeloid	Langerhans cell CD207+	C026_L4_067
+Myeloid	Macrophage C3+	C026_L4_068
+Myeloid	Macrophage CXCL9+	C026_L4_069
+Myeloid	Macrophage SPP1+	C026_L4_070
+Myeloid	Mast cell	C026_L4_071
+Myeloid	Migratory DC LAMP3+	C026_L4_072
+Myeloid	Neutrophil	C026_L4_073
+Myeloid	Non-classical monocyte FCGR3A+	C026_L4_074
+Myeloid	Osteoclast	C026_L4_075
+Myeloid	Resident macrophage FOLR2+	C026_L4_076
+Myeloid	cDC1	C026_L4_077
+Myeloid	cDC2	C026_L4_078
+Myeloid	pDC	C026_L4_079
+Neural	Melanocyte	C026_L4_080
+Neural	Myelinating Schwann cell	C026_L4_081
+Neural	Non-myelinating Schwann cell	C026_L4_082
+Non-gland epithelium	Basal junctional keratinocyte FDCSP+	C026_L4_083
+Non-gland epithelium	Basal keratinocyte	C026_L4_084
+Non-gland epithelium	Basal keratinocyte CCL2+	C026_L4_085
+Non-gland epithelium	Basal keratinocyte FSCN1+	C026_L4_086
+Non-gland epithelium	Basal keratinocyte MHC-II+	C026_L4_087
+Non-gland epithelium	Basal keratinocyte WIF1+ KRT23+	C026_L4_088
+Non-gland epithelium	Basal-like keratinocyte	C026_L4_089
+Non-gland epithelium	Basal-like keratinocyte AKR1C1+	C026_L4_090
+Non-gland epithelium	Basal-like keratinocyte GPNMB+	C026_L4_091
+Non-gland epithelium	Basal-like keratinocyte VEGFA+	C026_L4_092
+Non-gland epithelium	Ciliated epithelial cell	C026_L4_093
+Non-gland epithelium	Differentiating keratinocyte	C026_L4_094
+Non-gland epithelium	Epithelial cell POU2F3+	C026_L4_095
+Non-gland epithelium	Epithelium SCGB3A1+	C026_L4_096
+Non-gland epithelium	IFN-responsive basal epithelium	C026_L4_097
+Non-gland epithelium	Junctional keratinocyte ODAM+	C026_L4_098
+Non-gland epithelium	Keratinocyte CCL20+	C026_L4_099
+Non-gland epithelium	Keratinocyte KRT36+	C026_L4_100
+Non-gland epithelium	Keratinocyte KRT78+	C026_L4_101
+Non-gland epithelium	Keratinocyte MUC1+	C026_L4_102
+Non-gland epithelium	Keratinocyte MUC1+ KRT78+	C026_L4_103
+Non-gland epithelium	Keratinocyte PI3+	C026_L4_104
+Non-gland epithelium	Merkel cell	C026_L4_105
+Non-gland epithelium	Parabasal keratinocyte	C026_L4_106
+Non-gland epithelium	Suprabasal keratinocyte	C026_L4_107
+Non-gland epithelium	Suprabasal keratinocyte TJP1+	C026_L4_108
+Non-pulp fibroblast	Antigen-presenting fibroblast	C026_L4_109
+Non-pulp fibroblast	FRC-like fibroblast CXCL13/CCL19+	C026_L4_110
+Non-pulp fibroblast	Fibroblast CXCL13/CXCL6+	C026_L4_111
+Non-pulp fibroblast	Fibroblast PRSS35+	C026_L4_112
+Non-pulp fibroblast	Fibroblast WNT16+	C026_L4_113
+Non-pulp fibroblast	Inflammatory fibroblast	C026_L4_114
+Non-pulp fibroblast	Myofibroblast CTHRC1/ADAMTS12+	C026_L4_115
+Non-pulp fibroblast	Peri-epithelial fibroblast ASIP+	C026_L4_116
+Non-pulp fibroblast	Peri-epithelial fibroblast GREM2+	C026_L4_117
+Non-pulp fibroblast	Peri-epithelial fibroblast TNFRSF11B+	C026_L4_118
+Non-pulp fibroblast	Perineural fibroblast	C026_L4_119
+Non-pulp fibroblast	Perivascular fibroblast	C026_L4_120
+Non-pulp fibroblast	Stress-responsive fibroblast	C026_L4_121
+Non-pulp fibroblast	Universal fibroblast	C026_L4_122
+Pulp stroma	Apical papilla-like cell GPC6+	C026_L4_123
+Pulp stroma	ECM-producing stromal cell IBSP+	C026_L4_124
+Pulp stroma	Odontoblast	C026_L4_125
+Pulp stroma	Pulp stromal cell NGF+	C026_L4_126
+Pulp stroma	Pulp stromal cell RSPO2+	C026_L4_127
+Pulp stroma	Pulp stromal cell SPARCL1+	C026_L4_128
+T/NK/ILC	Activated Treg KLRB1+	C026_L4_129
+T/NK/ILC	CD4 T cell IL17A-high	C026_L4_130
+T/NK/ILC	Central-memory CD8 T cell	C026_L4_131
+T/NK/ILC	Central-memory non-Tfh CD4 T cell	C026_L4_132
+T/NK/ILC	Central-memory pre-Tfh	C026_L4_133
+T/NK/ILC	Effector Treg	C026_L4_134
+T/NK/ILC	Effector cytotoxic CD8 T cell	C026_L4_135
+T/NK/ILC	Effector-memory CD4 T cell	C026_L4_136
+T/NK/ILC	Effector-memory CD8 T cell	C026_L4_137
+T/NK/ILC	Exhausted CD8 T cell	C026_L4_138
+T/NK/ILC	GC Tfh	C026_L4_139
+T/NK/ILC	Gamma-delta T cell	C026_L4_140
+T/NK/ILC	Innate lymphoid cell	C026_L4_141
+T/NK/ILC	MAIT cell	C026_L4_142
+T/NK/ILC	Memory CD4 T cell KLRB1+	C026_L4_143
+T/NK/ILC	NK cell CD16+ CD56dim	C026_L4_144
+T/NK/ILC	NK cell CD56+	C026_L4_145
+T/NK/ILC	Naive CD4 T cell	C026_L4_146
+T/NK/ILC	Naive CD8 T cell	C026_L4_147
+T/NK/ILC	Resting Treg	C026_L4_148
+T/NK/ILC	T cell IL17A+ CSF2+	C026_L4_149
+T/NK/ILC	Tfh IL21+	C026_L4_150
+T/NK/ILC	Tfh-like CD4 T cell CXCL13+	C026_L4_151
+T/NK/ILC	Tfr-like CD4 T cell	C026_L4_152
+T/NK/ILC	Tissue-resident CD8 T cell	C026_L4_153
+T/NK/ILC	Tph-like CD4 T cell CXCL13+	C026_L4_154

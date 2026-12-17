@@ -1,0 +1,5 @@
+celltype_level4	display_label	color	cells	largest_component_cells	anchor_cell_id	anchor_x	anchor_y
+Peri-epithelial fibroblast TNFRSF11B+	"Peri-epi. fibroblast
+TNFRSF11B+"	#6A1B9A	649	645	GSM5005052_Williams_et_al__2021_-_Buccal_and_Gingiva_-_GSE164241__GSM5005052__AACCGCGTCACGACTA-0	-1.6718295812606812	3.2233819961547847
+Peri-epithelial fibroblast ASIP+	"Peri-epi. fibroblast
+ASIP+"	#D89000	421	418	GSM5005057_Williams_et_al__2021_-_Buccal_and_Gingiva_-_GSE164241__GSM5005057__AGAGCGACATACGCCG-0	-1.546771764755249	2.131103515625

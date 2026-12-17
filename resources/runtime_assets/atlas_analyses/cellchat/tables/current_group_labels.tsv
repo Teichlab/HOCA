@@ -1,0 +1,147 @@
+group_id	celltype_level2	label	model_id
+F03	Fibro-stroma	Fibroblast CXCL13/CXCL6+	NI6_Healthy
+L01	Fibro-stroma	Fibro-stroma	NI6_Healthy
+F06	Fibro-stroma	Peri-epithelial fibroblast ASIP+	NI6_Healthy
+F04	Fibro-stroma	Peri-epithelial fibroblast TNFRSF11B+	NI6_Healthy
+F05	Fibro-stroma	Fibroblast PRSS35+	NI6_Healthy
+L02	Epithelial	Epithelial	NI6_Healthy
+F02	Epithelial	Junctional keratinocyte ODAM+	NI6_Healthy
+L04	Mural	Mural	NI6_Healthy
+L07	T	T	NI6_Healthy
+L08	NK/ILC	NK/ILC	NI6_Healthy
+L05	B	B	NI6_Healthy
+L06	Plasma	Plasma	NI6_Healthy
+L09	Myeloid	Myeloid	NI6_Healthy
+L03	Endothelium	Endothelium	NI6_Healthy
+F01	Endothelium	Venous endothelial cell COL15A1+	NI6_Healthy
+L11	Neural	Neural	NI6_Healthy
+L10	Muscle	Muscle	NI6_Healthy
+L01	Fibro-stroma	Fibro-stroma	AXL_Healthy
+L02	Epithelial	Epithelial	AXL_Healthy
+L04	Mural	Mural	AXL_Healthy
+L07	T	T	AXL_Healthy
+L08	NK/ILC	NK/ILC	AXL_Healthy
+L05	B	B	AXL_Healthy
+L06	Plasma	Plasma	AXL_Healthy
+L09	Myeloid	Myeloid	AXL_Healthy
+FOCAL	Myeloid	DC AXL+ SIGLEC6+	AXL_Healthy
+L03	Endothelium	Endothelium	AXL_Healthy
+L11	Neural	Neural	AXL_Healthy
+L10	Muscle	Muscle	AXL_Healthy
+L01	Fibro-stroma	Fibro-stroma	Macrophage CXCL9+_Healthy
+L02	Epithelial	Epithelial	Macrophage CXCL9+_Healthy
+L04	Mural	Mural	Macrophage CXCL9+_Healthy
+L07	T	T	Macrophage CXCL9+_Healthy
+L08	NK/ILC	NK/ILC	Macrophage CXCL9+_Healthy
+L05	B	B	Macrophage CXCL9+_Healthy
+L06	Plasma	Plasma	Macrophage CXCL9+_Healthy
+L09	Myeloid	Myeloid	Macrophage CXCL9+_Healthy
+FOCAL	Myeloid	Macrophage CXCL9+	Macrophage CXCL9+_Healthy
+L03	Endothelium	Endothelium	Macrophage CXCL9+_Healthy
+L11	Neural	Neural	Macrophage CXCL9+_Healthy
+L10	Muscle	Muscle	Macrophage CXCL9+_Healthy
+L01	Fibro-stroma	Fibro-stroma	Mast cell_Healthy
+L02	Epithelial	Epithelial	Mast cell_Healthy
+L04	Mural	Mural	Mast cell_Healthy
+L07	T	T	Mast cell_Healthy
+L08	NK/ILC	NK/ILC	Mast cell_Healthy
+L05	B	B	Mast cell_Healthy
+L06	Plasma	Plasma	Mast cell_Healthy
+L09	Myeloid	Myeloid	Mast cell_Healthy
+FOCAL	Myeloid	Mast cell	Mast cell_Healthy
+L03	Endothelium	Endothelium	Mast cell_Healthy
+L11	Neural	Neural	Mast cell_Healthy
+L10	Muscle	Muscle	Mast cell_Healthy
+L01	Fibro-stroma	Fibro-stroma	Neutrophil_Healthy
+L02	Epithelial	Epithelial	Neutrophil_Healthy
+L04	Mural	Mural	Neutrophil_Healthy
+L07	T	T	Neutrophil_Healthy
+L08	NK/ILC	NK/ILC	Neutrophil_Healthy
+L05	B	B	Neutrophil_Healthy
+L06	Plasma	Plasma	Neutrophil_Healthy
+L09	Myeloid	Myeloid	Neutrophil_Healthy
+FOCAL	Myeloid	Neutrophil	Neutrophil_Healthy
+L03	Endothelium	Endothelium	Neutrophil_Healthy
+L11	Neural	Neural	Neutrophil_Healthy
+L10	Muscle	Muscle	Neutrophil_Healthy
+L01	Fibro-stroma	Fibro-stroma	same_L2_Healthy
+L02	Epithelial	Epithelial	same_L2_Healthy
+L04	Mural	Mural	same_L2_Healthy
+L07	T	T	same_L2_Healthy
+L08	NK/ILC	NK/ILC	same_L2_Healthy
+L05	B	B	same_L2_Healthy
+L06	Plasma	Plasma	same_L2_Healthy
+L09	Myeloid	Myeloid	same_L2_Healthy
+L03	Endothelium	Endothelium	same_L2_Healthy
+L10	Neural	Neural	same_L2_Healthy
+L11	Muscle	Muscle	same_L2_Healthy
+L01	Fibro-stroma	Fibro-stroma	NI6_Periodontitis
+F03	Fibro-stroma	Fibroblast CXCL13/CXCL6+	NI6_Periodontitis
+F05	Fibro-stroma	Fibroblast PRSS35+	NI6_Periodontitis
+F04	Fibro-stroma	Peri-epithelial fibroblast TNFRSF11B+	NI6_Periodontitis
+F06	Fibro-stroma	Peri-epithelial fibroblast ASIP+	NI6_Periodontitis
+F02	Epithelial	Junctional keratinocyte ODAM+	NI6_Periodontitis
+L02	Epithelial	Epithelial	NI6_Periodontitis
+L04	Mural	Mural	NI6_Periodontitis
+L07	T	T	NI6_Periodontitis
+L08	NK/ILC	NK/ILC	NI6_Periodontitis
+L06	Plasma	Plasma	NI6_Periodontitis
+L05	B	B	NI6_Periodontitis
+L09	Myeloid	Myeloid	NI6_Periodontitis
+L03	Endothelium	Endothelium	NI6_Periodontitis
+F01	Endothelium	Venous endothelial cell COL15A1+	NI6_Periodontitis
+L11	Neural	Neural	NI6_Periodontitis
+L01	Fibro-stroma	Fibro-stroma	AXL_Periodontitis
+L02	Epithelial	Epithelial	AXL_Periodontitis
+L04	Mural	Mural	AXL_Periodontitis
+L07	T	T	AXL_Periodontitis
+L08	NK/ILC	NK/ILC	AXL_Periodontitis
+L06	Plasma	Plasma	AXL_Periodontitis
+L05	B	B	AXL_Periodontitis
+L09	Myeloid	Myeloid	AXL_Periodontitis
+FOCAL	Myeloid	DC AXL+ SIGLEC6+	AXL_Periodontitis
+L03	Endothelium	Endothelium	AXL_Periodontitis
+L11	Neural	Neural	AXL_Periodontitis
+L01	Fibro-stroma	Fibro-stroma	Macrophage CXCL9+_Periodontitis
+L02	Epithelial	Epithelial	Macrophage CXCL9+_Periodontitis
+L04	Mural	Mural	Macrophage CXCL9+_Periodontitis
+L07	T	T	Macrophage CXCL9+_Periodontitis
+L08	NK/ILC	NK/ILC	Macrophage CXCL9+_Periodontitis
+L06	Plasma	Plasma	Macrophage CXCL9+_Periodontitis
+L05	B	B	Macrophage CXCL9+_Periodontitis
+L09	Myeloid	Myeloid	Macrophage CXCL9+_Periodontitis
+FOCAL	Myeloid	Macrophage CXCL9+	Macrophage CXCL9+_Periodontitis
+L03	Endothelium	Endothelium	Macrophage CXCL9+_Periodontitis
+L11	Neural	Neural	Macrophage CXCL9+_Periodontitis
+L01	Fibro-stroma	Fibro-stroma	Mast cell_Periodontitis
+L02	Epithelial	Epithelial	Mast cell_Periodontitis
+L04	Mural	Mural	Mast cell_Periodontitis
+L07	T	T	Mast cell_Periodontitis
+L08	NK/ILC	NK/ILC	Mast cell_Periodontitis
+L06	Plasma	Plasma	Mast cell_Periodontitis
+L05	B	B	Mast cell_Periodontitis
+L09	Myeloid	Myeloid	Mast cell_Periodontitis
+FOCAL	Myeloid	Mast cell	Mast cell_Periodontitis
+L03	Endothelium	Endothelium	Mast cell_Periodontitis
+L11	Neural	Neural	Mast cell_Periodontitis
+L01	Fibro-stroma	Fibro-stroma	Neutrophil_Periodontitis
+L02	Epithelial	Epithelial	Neutrophil_Periodontitis
+L04	Mural	Mural	Neutrophil_Periodontitis
+L07	T	T	Neutrophil_Periodontitis
+L08	NK/ILC	NK/ILC	Neutrophil_Periodontitis
+L06	Plasma	Plasma	Neutrophil_Periodontitis
+L05	B	B	Neutrophil_Periodontitis
+L09	Myeloid	Myeloid	Neutrophil_Periodontitis
+FOCAL	Myeloid	Neutrophil	Neutrophil_Periodontitis
+L03	Endothelium	Endothelium	Neutrophil_Periodontitis
+L11	Neural	Neural	Neutrophil_Periodontitis
+L01	Fibro-stroma	Fibro-stroma	same_L2_PD
+L02	Epithelial	Epithelial	same_L2_PD
+L04	Mural	Mural	same_L2_PD
+L07	T	T	same_L2_PD
+L08	NK/ILC	NK/ILC	same_L2_PD
+L06	Plasma	Plasma	same_L2_PD
+L05	B	B	same_L2_PD
+L09	Myeloid	Myeloid	same_L2_PD
+L03	Endothelium	Endothelium	same_L2_PD
+L10	Neural	Neural	same_L2_PD

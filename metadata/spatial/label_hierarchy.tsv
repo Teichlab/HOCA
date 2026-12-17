@@ -1,0 +1,114 @@
+celltype_level4	celltype_level3	celltype_level2
+Activated B cell	Mature B cell	B
+Activated B cell CD83+	Mature B cell	B
+Activated Treg KLRB1+	Regulatory T cell	T
+Antigen-presenting fibroblast	Non-pulp stroma	Fibro-stroma
+Arterial endothelial cell	Arterial endothelial cell	Endothelium
+Atypical memory B cell	Memory B cell	B
+Basal junctional keratinocyte FDCSP+	Junctional epithelium	Epithelial
+Basal keratinocyte	Basal epithelium	Epithelial
+Basal keratinocyte CCL2+	Basal epithelium	Epithelial
+Basal keratinocyte FSCN1+	Basal epithelium	Epithelial
+Basal keratinocyte MHC-II+	Basal epithelium	Epithelial
+Basophil	Granulocyte	Myeloid
+CD4 T cell IL17A-high	CD4 T cell	T
+CDC2A IL22RA2+	Dendritic cell	Myeloid
+Capillary endothelial cell CD36+	Capillary endothelial cell	Endothelium
+Capillary endothelial cell GPIHBP1+	Capillary endothelial cell	Endothelium
+Capillary endothelial cell PDGFD+	Capillary endothelial cell	Endothelium
+Capillary lymphatic endothelial cell CCL21+	Lymphatic endothelial cell	Endothelium
+Central-memory CD8 T cell	CD8 T cell	T
+Central-memory non-Tfh CD4 T cell	CD4 T cell	T
+Central-memory pre-Tfh	Follicular helper T cell	T
+Ciliated epithelial cell	Specialized epithelium	Epithelial
+Class-switched memory B cell	Memory B cell	B
+Classical monocyte S100A8+	Monocyte	Myeloid
+Collecting lymphatic endothelial cell NTS+	Lymphatic endothelial cell	Endothelium
+Cycling GC B cell	GC B cell	B
+Cycling plasma cell	Plasma cell	Plasma
+DC AXL+ SIGLEC6+	Dendritic cell	Myeloid
+DC CLEC4A+ LAMP3+	Dendritic cell	Myeloid
+DC3	Dendritic cell	Myeloid
+Dark-zone GC B cell	GC B cell	B
+Differentiating keratinocyte	Suprabasal epithelium	Epithelial
+Downstream-valve lymphatic endothelial cell GJA4+	Lymphatic endothelial cell	Endothelium
+Effector Treg	Regulatory T cell	T
+Effector cytotoxic CD8 T cell	CD8 T cell	T
+Effector-memory CD4 T cell	CD4 T cell	T
+Effector-memory CD8 T cell	CD8 T cell	T
+Epithelium SCGB3A1+	Specialized epithelium	Epithelial
+Exhausted CD8 T cell	CD8 T cell	T
+FRC-like fibroblast CXCL13/CCL19+	Non-pulp stroma	Fibro-stroma
+Fast skeletal muscle cell	Skeletal muscle	Muscle
+Fibroblast CXCL13/CXCL6+	Non-pulp stroma	Fibro-stroma
+Fibroblast PRSS35+	Non-pulp stroma	Fibro-stroma
+Fibroblast WNT16+	Non-pulp stroma	Fibro-stroma
+GC Tfh	Follicular helper T cell	T
+Gamma-delta T cell	Gamma-delta T cell	T
+IFN-responsive B cell	Mature B cell	B
+IFN-responsive basal epithelium	Basal epithelium	Epithelial
+IgA plasma cell	Plasma cell	Plasma
+IgG plasma cell	Plasma cell	Plasma
+Inflammatory fibroblast	Non-pulp stroma	Fibro-stroma
+Innate lymphoid cell	Innate lymphoid cell	NK/ILC
+Intermediate GC B cell	GC B cell	B
+Junctional keratinocyte ODAM+	Junctional epithelium	Epithelial
+Keratinocyte CCL20+	Specialized epithelium	Epithelial
+Keratinocyte KRT36+	Suprabasal epithelium	Epithelial
+Keratinocyte KRT78+	Suprabasal epithelium	Epithelial
+Langerhans cell CD207+	Dendritic cell	Myeloid
+MAIT cell	MAIT cell	T
+Macrophage C3+	Macrophage	Myeloid
+Macrophage CXCL9+	Macrophage	Myeloid
+Macrophage SPP1+	Macrophage	Myeloid
+Mast cell	Mast cell	Myeloid
+Melanocyte	Melanocyte	Neural
+Memory CD4 T cell KLRB1+	CD4 T cell	T
+Merkel cell	Specialized epithelium	Epithelial
+Migratory DC LAMP3+	Dendritic cell	Myeloid
+Myelinating Schwann cell	Schwann cell	Neural
+Myofibroblast CTHRC1/ADAMTS12+	Non-pulp stroma	Fibro-stroma
+NK cell CD16+ CD56dim	NK cell	NK/ILC
+NK cell CD56+	NK cell	NK/ILC
+Naive B cell	Naive B cell	B
+Naive B cell CCND2+	Naive B cell	B
+Naive CD4 T cell	CD4 T cell	T
+Naive CD8 T cell	CD8 T cell	T
+Neutrophil	Granulocyte	Myeloid
+Non-classical monocyte FCGR3A+	Monocyte	Myeloid
+Non-myelinating Schwann cell	Schwann cell	Neural
+Osteoclast	Osteoclast	Myeloid
+Parabasal keratinocyte	Suprabasal epithelium	Epithelial
+Peri-epithelial fibroblast ASIP+	Non-pulp stroma	Fibro-stroma
+Peri-epithelial fibroblast GREM2+	Non-pulp stroma	Fibro-stroma
+Peri-epithelial fibroblast TNFRSF11B+	Non-pulp stroma	Fibro-stroma
+Pericyte	Pericyte	Mural
+Pericyte CCL19/TM4SF1+	Pericyte	Mural
+Pericyte SPARC+	Pericyte	Mural
+Perineural fibroblast	Non-pulp stroma	Fibro-stroma
+Perivascular fibroblast	Non-pulp stroma	Fibro-stroma
+Plasmablast-like	Plasma cell	Plasma
+Recycling centrocytes	GC B cell	B
+Resident macrophage FOLR2+	Macrophage	Myeloid
+Resting Treg	Regulatory T cell	T
+Slow skeletal muscle cell	Skeletal muscle	Muscle
+Stress-responsive fibroblast	Non-pulp stroma	Fibro-stroma
+Suprabasal keratinocyte	Suprabasal epithelium	Epithelial
+Suprabasal keratinocyte TJP1+	Suprabasal epithelium	Epithelial
+T cell IL17A+ CSF2+	CD4 T cell	T
+Tfh IL21+	Follicular helper T cell	T
+Tfh-like CD4 T cell CXCL13+	Follicular helper T cell	T
+Tfr-like CD4 T cell	Follicular helper T cell	T
+Tissue-resident CD8 T cell	CD8 T cell	T
+Tph-like CD4 T cell CXCL13+	Follicular helper T cell	T
+Universal fibroblast	Non-pulp stroma	Fibro-stroma
+Unswitched memory B cell	Memory B cell	B
+Valve lymphatic endothelial cell CD24+	Lymphatic endothelial cell	Endothelium
+Vascular smooth muscle cell	Vascular smooth muscle	Mural
+Venous endothelial cell	Venous endothelial cell	Endothelium
+Venous endothelial cell COL15A1+	Venous endothelial cell	Endothelium
+Venous endothelial cell DKK3+	Venous endothelial cell	Endothelium
+Venous endothelial cell IL6+	Venous endothelial cell	Endothelium
+cDC1	Dendritic cell	Myeloid
+cDC2	Dendritic cell	Myeloid
+pDC	Dendritic cell	Myeloid

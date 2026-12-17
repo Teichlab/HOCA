@@ -1,0 +1,32 @@
+{
+  "cells": 674235,
+  "genes": 33570,
+  "native_ordered_cell_sha256_no_final_newline": "2faf7bf01533b914fe798eb33ee1c8524eb8e43a7fe62a0f1a599af4bef1cf13",
+  "current_Level3_sha256_no_final_newline": "8b3fc4edf64f6119e60c52e42e38754c1c1e0dc0a369c8ca855e5b1c38408352",
+  "ordered_gene_symbols_sha256_no_final_newline": "f9e02829862701d888120e5d7cc8836fac38a4ced90b77abcd05b16a9544af04",
+  "raw_components": [
+    {
+      "component": "data",
+      "elements": 1459495986,
+      "dtype": "float32",
+      "current_SHA256": "d2d2a8f9004cffca9fa8acb3a0b75e43737ff4678e9366a36d0b6709d35488eb",
+      "frozen_SHA256": "d2d2a8f9004cffca9fa8acb3a0b75e43737ff4678e9366a36d0b6709d35488eb"
+    },
+    {
+      "component": "indices",
+      "elements": 1459495986,
+      "dtype": "int32",
+      "current_SHA256": "53c74a82492320a4588a72417bf01775c8e66b018720b7fed20d4736142be746",
+      "frozen_SHA256": "53c74a82492320a4588a72417bf01775c8e66b018720b7fed20d4736142be746"
+    },
+    {
+      "component": "indptr",
+      "elements": 674236,
+      "dtype": "int32",
+      "current_SHA256": "da53670196380c4eb2946dc5e783e8dccf95ac0bba0dedbba402f4328c825006",
+      "frozen_SHA256": "da53670196380c4eb2946dc5e783e8dccf95ac0bba0dedbba402f4328c825006"
+    }
+  ],
+  "registered_input_sha256": "37e7722583052580268cadd29227bfda853d2eb6c0aeca53875155997992caee",
+  "covariate_float64_sha256": "ba94df487720bb165af87875aed56f3338339ee14c9ce4b4aeb6f1f50e9877d1"
+}

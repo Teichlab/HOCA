@@ -1,0 +1,132 @@
+celltype_level1	celltype_level2	celltype_level3	celltype_level4	l2_position	l3_position	previous_position	colour	display_label	retained_specific_cells	n_cells	log10_cell_count_plus1
+Non-immune	Muscle	Skeletal muscle	Skeletal muscle satellite cell	0	1	1.0	#8c564b	Skeletal muscle satellite cell	488	488	2.6893088591236203
+Non-immune	Muscle	Skeletal muscle	Fast skeletal muscle cell	0	1	2.0	#8c564b	Fast skeletal muscle cell	415	415	2.6190933306267428
+Non-immune	Muscle	Skeletal muscle	Slow skeletal muscle cell	0	1	3.0	#8c564b	Slow skeletal muscle cell	226	226	2.3560258571931225
+Non-immune	Neural	Melanocyte	Melanocyte	1	2	4.0	#5e4a8a	Melanocyte	472	472	2.6748611407378116
+Non-immune	Neural	Schwann cell	Non-myelinating Schwann cell	1	3	5.0	#b9a6cf	Non-myelinating Schwann cell	5916	5916	3.772101569277012
+Non-immune	Neural	Schwann cell	Myelinating Schwann cell	1	3	6.0	#b9a6cf	Myelinating Schwann cell	4624	4624	3.6651117370750512
+Non-immune	Endothelium	Arterial endothelial cell	Arterial endothelial cell	2	4	7.0	#7f1d1d	Arterial endothelial cell	10051	10051	4.002252479920538
+Non-immune	Endothelium	Venous endothelial cell	Venous endothelial cell IL6+	2	5	8.0	#a33a3a	Venous endothelial cell IL6+	773	773	2.8887409606828927
+Non-immune	Endothelium	Venous endothelial cell	Venous endothelial cell	2	5	9.0	#a33a3a	Venous endothelial cell	26980	26980	4.431058041942025
+Non-immune	Endothelium	Venous endothelial cell	Venous endothelial cell DKK3+	2	5	10.0	#a33a3a	Venous endothelial cell DKK3+	1633	1633	3.2132520521963968
+Non-immune	Endothelium	Venous endothelial cell	Venous endothelial cell COL15A1+	2	5	11.0	#a33a3a	Venous endothelial cell COL15A1+	3553	3553	3.550717423469283
+Non-immune	Endothelium	Lymphatic endothelial cell	Collecting lymphatic endothelial cell NTS+	2	6	12.0	#c75d5d	Collecting LEC NTS+	203	203	2.3096301674258988
+Non-immune	Endothelium	Lymphatic endothelial cell	Valve lymphatic endothelial cell CD24+	2	6	13.0	#c75d5d	Valve LEC CD24+	87	87	1.9444826721501687
+Non-immune	Endothelium	Lymphatic endothelial cell	Downstream-valve lymphatic endothelial cell GJA4+	2	6	14.0	#c75d5d	Downstream-valve LEC GJA4+	303	303	2.482873583608754
+Non-immune	Endothelium	Lymphatic endothelial cell	Capillary lymphatic endothelial cell CCL21+	2	6	15.0	#c75d5d	Capillary LEC CCL21+	4710	4710	3.673113104238234
+Non-immune	Endothelium	Capillary endothelial cell	Capillary endothelial cell PDGFD+	2	7	16.0	#de8a8a	Capillary endothelial cell PDGFD+	13497	13497	4.1302694238053705
+Non-immune	Endothelium	Capillary endothelial cell	Capillary endothelial cell GPIHBP1+	2	7	17.0	#de8a8a	Capillary endothelial cell GPIHBP1+	1332	1332	3.1248301494138593
+Non-immune	Endothelium	Capillary endothelial cell	Capillary endothelial cell CD36+	2	7	18.0	#de8a8a	Capillary endothelial cell CD36+	833	833	2.921166050637739
+Non-immune	Mural	Pericyte	Pericyte CCL19/TM4SF1+	3	8	19.0	#525252	Pericyte CCL19/TM4SF1+	774	774	2.88930170250631
+Non-immune	Mural	Pericyte	Pericyte SPARC+	3	8	20.0	#525252	Pericyte SPARC+	266	266	2.4265112613645754
+Non-immune	Mural	Pericyte	Pericyte	3	8	21.0	#525252	Pericyte	9182	9182	3.962984584316997
+Non-immune	Mural	Vascular smooth muscle	Vascular smooth muscle cell	3	9	22.0	#bdbdbd	Vascular smooth muscle cell	16783	16783	4.224895470849483
+Non-immune	Epithelial	Ductal epithelium	Basal duct cell	4	10	23.0	#1b7837	Basal duct cell	2279	2279	3.357934847000454
+Non-immune	Epithelial	Ductal epithelium	Ductal epithelial cell ERBB4+	4	10	24.0	#1b7837	Ductal epithelial cell ERBB4+	1386	1386	3.1420764610732848
+Non-immune	Epithelial	Ductal epithelium	Intercalated duct cell	4	10	25.0	#1b7837	Intercalated duct cell	5935	5935	3.7734938922709707
+Non-immune	Epithelial	Ductal epithelium	Striated duct cell	4	10	26.0	#1b7837	Striated duct cell	840	840	2.924795995797912
+Non-immune	Epithelial	Ductal epithelium	Luminal excretory duct cell	4	10	27.0	#1b7837	Luminal excretory duct cell	1851	1851	3.2676409823459154
+Non-immune	Epithelial	Ductal epithelium	Ductal epithelial cell MHC-II+	4	10	28.0	#1b7837	Ductal epithelial cell MHC-II+	188	188	2.2764618041732443
+Non-immune	Epithelial	Ductal epithelium	Ionocyte	4	10	29.0	#1b7837	Ionocyte	628	628	2.798650645445269
+Non-immune	Epithelial	Acinar epithelium	Serous acinar cell HTN1/HTN3-high	4	11	30.0	#2f8f46	Serous acinar cell HTN1/HTN3-high	7694	7694	3.8862086241674976
+Non-immune	Epithelial	Acinar epithelium	Acinar cell MEIS2-high	4	11	31.0	#2f8f46	Acinar cell MEIS2-high	3355	3355	3.5258219521566625
+Non-immune	Epithelial	Acinar epithelium	Seromucous acinar cell	4	11	32.0	#2f8f46	Seromucous acinar cell	12494	12494	4.096736260462468
+Non-immune	Epithelial	Acinar epithelium	Mucous acinar cell MUC5B+ TFF3-high	4	11	33.0	#2f8f46	Mucous acinar cell MUC5B+ TFF3-high	8278	8278	3.917977882592908
+Non-immune	Epithelial	Acinar epithelium	Mucous acinar cell MUC5B+ TFF3-low	4	11	34.0	#2f8f46	Mucous acinar cell MUC5B+ TFF3-low	3018	3018	3.479863113023098
+Non-immune	Epithelial	Myoepithelium	Myoepithelial cell	4	12	35.0	#4f9f5a	Myoepithelial cell	1824	1824	3.2612628687924934
+Non-immune	Epithelial	Basal epithelium	Basal keratinocyte MHC-II+	4	13	36.0	#79b96f	Basal keratinocyte MHC-II+	663	663	2.8221680793680175
+Non-immune	Epithelial	Basal epithelium	Basal keratinocyte	4	13	37.0	#79b96f	Basal keratinocyte	5311	5311	3.7252580663599613
+Non-immune	Epithelial	Basal epithelium	Basal keratinocyte WIF1+ KRT23+	4	13	38.0	#79b96f	Basal keratinocyte WIF1+ KRT23+	1384	1384	3.1414497734004674
+Non-immune	Epithelial	Basal epithelium	Basal keratinocyte CCL2+	4	13	39.0	#79b96f	Basal keratinocyte CCL2+	3781	3781	3.577721524509021
+Non-immune	Epithelial	Specialized epithelium	Ciliated epithelial cell	4	14	40.0	#a0c96d	Ciliated epithelial cell	1681	1681	3.2258259914618934
+Non-immune	Epithelial	Specialized epithelium	Keratinocyte CCL20+	4	14	41.0	#a0c96d	Keratinocyte CCL20+	422	422	2.6263403673750423
+Non-immune	Epithelial	Specialized epithelium	Merkel cell	4	14	42.0	#a0c96d	Merkel cell	66	66	1.8260748027008264
+Non-immune	Epithelial	Specialized epithelium	Epithelium SCGB3A1+	4	14	43.0	#a0c96d	Epithelium SCGB3A1+	150	150	2.1789769472931693
+Non-immune	Epithelial	Suprabasal epithelium	Parabasal keratinocyte	4	15	44.0	#c5d982	Parabasal keratinocyte	14579	14579	4.163757523981956
+Non-immune	Epithelial	Suprabasal epithelium	Suprabasal keratinocyte	4	15	45.0	#c5d982	Suprabasal keratinocyte	3283	3283	3.516403148447403
+Non-immune	Epithelial	Suprabasal epithelium	Suprabasal keratinocyte TJP1+	4	15	46.0	#c5d982	Suprabasal keratinocyte TJP1+	716	716	2.8555191556678
+Non-immune	Epithelial	Suprabasal epithelium	Keratinocyte KRT36+	4	15	47.0	#c5d982	Keratinocyte KRT36+	254	254	2.406540180433955
+Non-immune	Epithelial	Suprabasal epithelium	Differentiating keratinocyte	4	15	48.0	#c5d982	Differentiating keratinocyte	6161	6161	3.7897216939809217
+Non-immune	Epithelial	Suprabasal epithelium	Keratinocyte KRT78+	4	15	49.0	#c5d982	Keratinocyte KRT78+	1232	1232	3.0909630765957314
+Non-immune	Epithelial	Junctional epithelium	Basal junctional keratinocyte FDCSP+	4	16	50.0	#e1e6a3	Basal junctional keratinocyte FDCSP+	970	970	2.9872192299080047
+Non-immune	Epithelial	Junctional epithelium	Junctional keratinocyte ODAM+	4	16	51.0	#e1e6a3	Junctional keratinocyte ODAM+	303	303	2.482873583608754
+Non-immune	Fibro-stroma	Pulp stroma	Odontoblast	5	17	52.0	#7f7a34	Odontoblast	683	683	2.835056101720116
+Non-immune	Fibro-stroma	Pulp stroma	ECM-producing stromal cell IBSP+	5	17	53.0	#7f7a34	ECM-producing stromal cell IBSP+	180	180	2.2576785748691846
+Non-immune	Fibro-stroma	Pulp stroma	Pulp stromal cell SPARCL1+	5	17	54.0	#7f7a34	Pulp stromal cell SPARCL1+	1778	1778	3.250175948083925
+Non-immune	Fibro-stroma	Pulp stroma	Apical papilla-like cell GPC6+	5	17	55.0	#7f7a34	Apical papilla-like cell GPC6+	9163	9163	3.96208508051736
+Non-immune	Fibro-stroma	Pulp stroma	Pulp stromal cell RSPO2+	5	17	56.0	#7f7a34	Pulp stromal cell RSPO2+	24226	24226	4.384299639308384
+Non-immune	Fibro-stroma	Pulp stroma	Pulp stromal cell NGF+	5	17	999.0	#7f7a34	Pulp stromal cell NGF+	17085	17085	4.232640402026943
+Non-immune	Fibro-stroma	Non-pulp stroma	Peri-epithelial fibroblast GREM2+	5	18	58.0	#c7bf63	Peri-epithelial fibroblast GREM2+	13332	13332	4.124927879110533
+Non-immune	Fibro-stroma	Non-pulp stroma	Universal fibroblast	5	18	59.0	#c7bf63	Universal fibroblast	5904	5904	3.7712199019495336
+Non-immune	Fibro-stroma	Non-pulp stroma	Stress-responsive fibroblast	5	18	60.0	#c7bf63	Stress-responsive fibroblast	11142	11142	4.047002130518505
+Non-immune	Fibro-stroma	Non-pulp stroma	Fibroblast WNT16+	5	18	61.0	#c7bf63	Fibroblast WNT16+	753	753	2.877371345869774
+Non-immune	Fibro-stroma	Non-pulp stroma	Fibroblast CXCL13/CXCL6+	5	18	62.0	#c7bf63	Fibroblast CXCL13/CXCL6+	4334	4334	3.636989101812229
+Non-immune	Fibro-stroma	Non-pulp stroma	Perivascular fibroblast	5	18	63.0	#c7bf63	Perivascular fibroblast	12786	12786	4.106768665176806
+Non-immune	Fibro-stroma	Non-pulp stroma	Inflammatory fibroblast	5	18	64.0	#c7bf63	Inflammatory fibroblast	7705	7705	3.886829004676982
+Non-immune	Fibro-stroma	Non-pulp stroma	Perineural fibroblast	5	18	65.0	#c7bf63	Perineural fibroblast	264	264	2.423245873936808
+Non-immune	Fibro-stroma	Non-pulp stroma	Peri-epithelial fibroblast TNFRSF11B+	5	18	66.0	#c7bf63	Peri-epithelial fibroblast TNFRSF11B+	624	624	2.7958800173440754
+Non-immune	Fibro-stroma	Non-pulp stroma	Fibroblast PRSS35+	5	18	67.0	#c7bf63	Fibroblast PRSS35+	1312	1312	3.118264726089479
+Non-immune	Fibro-stroma	Non-pulp stroma	FRC-like fibroblast CXCL13/CCL19+	5	18	68.0	#c7bf63	FRC-like fibroblast CXCL13/CCL19+	283	283	2.4533183400470375
+Non-immune	Fibro-stroma	Non-pulp stroma	Peri-epithelial fibroblast ASIP+	5	18	69.0	#c7bf63	Peri-epithelial fibroblast ASIP+	416	416	2.6201360549737576
+Non-immune	Fibro-stroma	Non-pulp stroma	Antigen-presenting fibroblast	5	18	70.0	#c7bf63	Antigen-presenting fibroblast	108	108	2.037426497940624
+Immune	Myeloid	Macrophage	Macrophage C3+	6	19	71.0	#9c5a1a	Macrophage C3+	2401	2401	3.3805730030668872
+Immune	Myeloid	Macrophage	Macrophage SPP1+	6	19	72.0	#9c5a1a	Macrophage SPP1+	298	298	2.4756711883244296
+Immune	Myeloid	Macrophage	Resident macrophage FOLR2+	6	19	73.0	#9c5a1a	Resident macrophage FOLR2+	5200	5200	3.716086853774832
+Immune	Myeloid	Macrophage	Macrophage CXCL9+	6	19	74.0	#9c5a1a	Macrophage CXCL9+	1234	1234	3.0916669575956846
+Immune	Myeloid	Dendritic cell	pDC	6	20	75.0	#c2742d	pDC	1144	1144	3.0588054866759067
+Immune	Myeloid	Dendritic cell	CDC2A IL22RA2+	6	20	76.0	#c2742d	CDC2A IL22RA2+	162	162	2.2121876044039577
+Immune	Myeloid	Dendritic cell	cDC2	6	20	77.0	#c2742d	cDC2	5586	5586	3.7471786713601642
+Immune	Myeloid	Dendritic cell	cDC1	6	20	78.0	#c2742d	cDC1	1031	1031	3.0136796972911926
+Immune	Myeloid	Dendritic cell	Langerhans cell CD207+	6	20	79.0	#c2742d	Langerhans cell CD207+	416	416	2.6201360549737576
+Immune	Myeloid	Dendritic cell	Migratory DC LAMP3+	6	20	80.0	#c2742d	Migratory DC LAMP3+	433	433	2.637489729512511
+Immune	Myeloid	Dendritic cell	DC3	6	20	81.0	#c2742d	DC3	601	601	2.7795964912578244
+Immune	Myeloid	Dendritic cell	DC AXL+ SIGLEC6+	6	20	82.0	#c2742d	DC AXL+ SIGLEC6+	216	216	2.3364597338485296
+Immune	Myeloid	Dendritic cell	DC CLEC4A+ LAMP3+	6	20	83.0	#c2742d	DC CLEC4A+ LAMP3+	99	99	2.0
+Immune	Myeloid	Monocyte	Classical monocyte S100A8+	6	21	84.0	#dc944c	Classical monocyte S100A8+	4137	4137	3.616790486329716
+Immune	Myeloid	Monocyte	Non-classical monocyte FCGR3A+	6	21	85.0	#dc944c	Non-classical monocyte FCGR3A+	549	549	2.7403626894942437
+Immune	Myeloid	Mast cell	Mast cell	6	22	86.0	#e8b27a	Mast cell	3721	3721	3.570776368794748
+Immune	Myeloid	Granulocyte	Basophil	6	23	87.0	#f0cda5	Basophil	36	36	1.568201724066995
+Immune	Myeloid	Granulocyte	Neutrophil	6	23	88.0	#f0cda5	Neutrophil	7009	7009	3.8457180179666586
+Immune	Myeloid	Osteoclast	Osteoclast	6	24	89.0	#b37b3b	Osteoclast	53	53	1.7323937598229686
+Immune	T	CD4 T cell	Central-memory non-Tfh CD4 T cell	7	25	90.0	#084081	Central-memory non-Tfh CD4 T cell	14086	14086	4.148818514602018
+Immune	T	CD4 T cell	Memory CD4 T cell KLRB1+	7	25	91.0	#084081	Memory CD4 T cell KLRB1+	9730	9730	3.988157472556753
+Immune	T	CD4 T cell	Effector-memory CD4 T cell	7	25	92.0	#084081	Effector-memory CD4 T cell	3476	3476	3.5412046906832586
+Immune	T	CD4 T cell	Naive CD4 T cell	7	25	93.0	#084081	Naive CD4 T cell	26482	26482	4.422967180527763
+Immune	T	CD4 T cell	T cell IL17A+ CSF2+	7	25	99.0	#084081	T cell IL17A+ CSF2+	3364	3364	3.5269850685599957
+Immune	T	CD8 T cell	Central-memory CD8 T cell	7	26	94.0	#0868ac	Central-memory CD8 T cell	1643	1643	3.215901813204032
+Immune	T	CD8 T cell	Effector-memory CD8 T cell	7	26	95.0	#0868ac	Effector-memory CD8 T cell	28895	28895	4.460837728633412
+Immune	T	CD8 T cell	Naive CD8 T cell	7	26	96.0	#0868ac	Naive CD8 T cell	4240	4240	3.62746827245971
+Immune	T	CD8 T cell	Effector cytotoxic CD8 T cell	7	26	97.0	#0868ac	Effector cytotoxic CD8 T cell	1657	1657	3.2195845262142546
+Immune	T	CD8 T cell	Tissue-resident CD8 T cell	7	26	98.0	#0868ac	Tissue-resident CD8 T cell	17343	17343	4.239149264858293
+Immune	T	Follicular helper T cell	Tfr-like CD4 T cell	7	27	100.0	#2b8cbe	Tfr-like CD4 T cell	1992	1992	3.2995072987004876
+Immune	T	Follicular helper T cell	Tfh-like CD4 T cell CXCL13+	7	27	101.0	#2b8cbe	Tfh-like CD4 T cell CXCL13+	397	397	2.5998830720736876
+Immune	T	Follicular helper T cell	Central-memory pre-Tfh	7	27	102.0	#2b8cbe	Central-memory pre-Tfh	22586	22586	4.353858551860327
+Immune	T	Follicular helper T cell	Tfh IL21+	7	27	103.0	#2b8cbe	Tfh IL21+	1446	1446	3.1604685311190375
+Immune	T	Follicular helper T cell	GC Tfh	7	27	104.0	#2b8cbe	GC Tfh	6939	6939	3.841359470454855
+Immune	T	MAIT cell	MAIT cell	7	28	105.0	#74a9cf	MAIT cell	1587	1587	3.2008504980910772
+Immune	T	Gamma-delta T cell	Gamma-delta T cell	7	29	106.0	#5595bc	Gamma-delta T cell	964	964	2.9845273133437926
+Immune	T	Regulatory T cell	Effector Treg	7	30	107.0	#d0d1e6	Effector Treg	6563	6563	3.8171685723810556
+Immune	T	Regulatory T cell	Resting Treg	7	30	108.0	#d0d1e6	Resting Treg	4533	4533	3.6564815157904986
+Immune	T	Regulatory T cell	Activated Treg KLRB1+	7	30	109.0	#d0d1e6	Activated Treg KLRB1+	3754	3754	3.5746099413401873
+Immune	NK/ILC	NK cell	NK cell CD16+ CD56dim	8	31	110.0	#c77dbb	NK cell CD16+ CD56dim	2948	2948	3.469674772551798
+Immune	NK/ILC	NK cell	NK cell CD56+	8	31	111.0	#c77dbb	NK cell CD56+	1755	1755	3.244524511570084
+Immune	NK/ILC	Innate lymphoid cell	Innate lymphoid cell	8	32	112.0	#d49acb	Innate lymphoid cell	1842	1842	3.2655253352190736
+Immune	B	Memory B cell	Class-switched memory B cell	9	33	113.0	#1b6f73	Class-switched memory B cell	23041	23041	4.3625201722887965
+Immune	B	Memory B cell	Unswitched memory B cell	9	33	114.0	#1b6f73	Unswitched memory B cell	17419	17419	4.241048150671644
+Immune	B	Memory B cell	Atypical memory B cell	9	33	115.0	#3B8C90	Atypical memory B cell	7981	7981	3.9021117234480043
+Immune	B	Naive B cell	Naive B cell	9	34	117.0	#4fa7aa	Naive B cell	41253	41253	4.61546606424852
+Immune	B	Naive B cell	Naive B cell CCND2+	9	34	118.0	#4fa7aa	Naive B cell CCND2+	10575	10575	4.024321442141565
+Immune	B	Naive B cell	Pre-B-like cell	9	34	119.0	#4fa7aa	Pre-B-like cell	27	27	1.4471580313422192
+Immune	B	GC B cell	Cycling GC B cell	9	35	120.0	#9bd2d0	Cycling GC B cell	3165	3165	3.5005109105263372
+Immune	B	GC B cell	Dark-zone GC B cell	9	35	120.1	#9bd2d0	Dark-zone GC B cell	1717	1717	3.2350231594952237
+Immune	B	GC B cell	Intermediate GC B cell	9	35	120.2	#9bd2d0	Intermediate GC B cell	1961	1961	3.29269900304393
+Immune	B	GC B cell	Light-zone GC B cell	9	35	120.3	#9bd2d0	Light-zone GC B cell	2170	2170	3.3366598234544202
+Immune	B	GC B cell	Recycling centrocytes	9	35	120.4	#9bd2d0	Recycling centrocytes	749	749	2.8750612633917
+Immune	B	GC B cell	Plasma cell-committed B cell	9	35	120.5	#9bd2d0	Plasma cell-committed B cell	115	115	2.0644579892269186
+Immune	B	Mature B cell	Activated B cell	9	36	126.0	#36898b	Activated B cell	3691	3691	3.5672616923538745
+Immune	B	Mature B cell	Activated B cell CD83+	9	36	127.0	#36898b	Activated B cell CD83+	1200	1200	3.079543007402906
+Immune	B	Mature B cell	IFN-responsive B cell	9	36	128.0	#36898b	IFN-responsive B cell	346	346	2.5403294747908736
+Immune	Plasma	Plasma cell	IgA plasma cell	10	37	129.0	#c7a6cf	IgA plasma cell	8485	8485	3.928703027430597
+Immune	Plasma	Plasma cell	IgG plasma cell	10	37	130.0	#c7a6cf	IgG plasma cell	3091	3091	3.4902394852462875
+Immune	Plasma	Plasma cell	Plasmablast-like	10	37	132.0	#c7a6cf	Plasmablast-like	641	641	2.807535028068853
+Immune	Plasma	Plasma cell	Cycling plasma cell	10	37	999.0	#c7a6cf	Cycling plasma cell	158	158	2.2013971243204513

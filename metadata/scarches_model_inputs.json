@@ -1,0 +1,165 @@
+{
+  "D01": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "404152f587f4c9db1e74f0ff86de52b88c8c2bb75589aa8419e56b5e46e35aea",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "169819e88664fb8eb7279f8dd44e2e37cb3fafae94311a216e198782ed2039c4",
+      "ordered_cells_sha256": "9f75b21f2f2dde99422d2404d2ae9defe766ca798b16159579a8684a263788a5",
+      "ordered_genes_sha256": "77b0bda84f50d0b879e35f2902fc9b24bd551736e2a1248595334251505d7c82",
+      "batch_sha256": "94f182884f8eb9e9a882b4ff2448ff18065d4f57bdc96a09d1d80448c17db5c6",
+      "continuous_covariates_sha256": "3a47796f26381bdc6599496d8b1d3ea73f616037157bd3157ecb34dc4557da51",
+      "matmul_precision": "highest"
+    }
+  },
+  "D02": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "6ecb9fdaadf0ec204f4681599714c2b0d001c29a2c9f19e795059f8b5b35cb7c",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "4ae2a35fd04594055c3a635df0df8f621b6b920c4044e61be003cafdc84cb6d5",
+      "ordered_cells_sha256": "b2c0c1f01831e6d19ddaf37f35d07575ffa2a790027acbeaf3b15a919ca1cb4f",
+      "ordered_genes_sha256": "fce3bcdedcdbfa784c835eed8ef024aedcae46d1c1454a100cd0b0f7b6a38df9",
+      "batch_sha256": "d0e38d4faa38ba634325edc2f009ab71e58a69ddb257df8d64a82afffd371b41",
+      "continuous_covariates_sha256": "f87eea382187b15bb92546c47ffce93ab1d3147aa79ae8b3bcc4f630ec341fc8"
+    }
+  },
+  "D03": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "040d425af8080d6d2d57507144f0775b619661d49f219b724905c5e9db133c29",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "356b06572135a6ffca02e55a78bb34bd4a9a3a8604efee8d7271413fbc5aea5a",
+      "ordered_cells_sha256": "cdfdbe4880fc093bdd91dcbd69630c8672b446977a50724ba08abfd410424484",
+      "ordered_genes_sha256": "addd96c3285cb165b989859a14f530e6502a081c1e1bc08100d7555c1374cb0b",
+      "batch_sha256": "d5f671d94041c43434e2b10055b4374b3e193c140b9f94b54b179dd08ea25263",
+      "continuous_covariates_sha256": "9133a813f277879a8cc6fc017f9a2e3f3c9d863a5a7ba37b5454b085edad041c",
+      "matmul_precision": "highest"
+    }
+  },
+  "D04": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "50b7508b741a0ed312be129917b93753ff64cf2bfa4e8c732e69493abf2bb991",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "3b1d14a26ba7d365bc3eb4823ae7a3fa5294909c720844305bb7c32f5803fab6",
+      "ordered_cells_sha256": "9184f516a8d768eca4be0d09e8ba13941c9e8d2a480f98abcef9b2fc46644e71",
+      "ordered_genes_sha256": "8aa12069dcf926a0b9a4ee56536bccb11b66e6bcb7f5fd3a4d63c85bff53c07d",
+      "batch_sha256": "98de7542fa6d73c0f423712f91077b726f830eae39c8b1e38ecc47135133aa20",
+      "continuous_covariates_sha256": "0ea1fe39b9f69dbea8a593d91d61ae99f55e248ddacbde7b1443b0d653a14431"
+    }
+  },
+  "D05": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "4cc644b6bcf4a8ad665357bd7a20005f79667421f1ff8c356a3bf7b1789b1a8e",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "c1bbeef3acbe674538838210f4adc8caf070b9a2cc62b21519a0abd9a616b48d",
+      "ordered_cells_sha256": "652b2f801ae4f1eefff5b815418eb39ab30ea2937ae07a0bd195f4bbde8246a6",
+      "ordered_genes_sha256": "5930b1536aecf0875b64bd7cd18d8e02b901ea61a9786150b57aae88ad2803e4",
+      "batch_sha256": "1ec6f8faa0ae23569c7890180532d2f20ef4240589c177ae643102538899f6ec",
+      "continuous_covariates_sha256": "bfa5a4cfde27a1ce309c4ee8b2cc82ed8bfa26cd6f0ef9bee668f54ec528c5c7"
+    }
+  },
+  "D06": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "ad698512e86f965a6c179858d2a4229bfea7b222da0daa2043a62b1ad5d9f4c5",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "30dc00fc37800d31119499245217f1d864dc4f522726661e81692bc3ad536dff",
+      "ordered_cells_sha256": "fbf125f0973af164a4c636282f038f102f274402f2d2ea7854484ea6e6865eda",
+      "ordered_genes_sha256": "5a1247bdc49f412ec2d4794f6bb8a34d9ba15370cb99b4db3834285bc5aaf382",
+      "batch_sha256": "516311f773fd8a94ce8726edeb49c33f833610057a0642b004f06622be0510cc",
+      "continuous_covariates_sha256": "114b16e0d8c1721ecc6be52e9ab50b5cda0c6b396fc829b1b9bd318b30993361"
+    }
+  },
+  "D07": {
+    "epochs": 200,
+    "matmul_precision": "high",
+    "query_model_sha256": "76c6c60c32f317a1ad18787f78fc47c8ffaab9fed9f8714cbe164bee5c10fd2c",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "85bb6a5c5fefc34d9aa08437bd6689ea45357e3ee437f8ab7ecdb54e34f22039",
+      "ordered_cells_sha256": "9577b73806c70ce5bba7607bf4576b811f78b9343204f6011d63aa42b5122a3a",
+      "ordered_genes_sha256": "6e4470d454ab2b2eed44d2b41217aca2507c4a7ff7ecbe14f63d661ad651b862",
+      "batch_sha256": "1d4e467dee2bc4897d010f5cf22dd376880c68be760c7dd82d8a9da3395f4f82",
+      "continuous_covariates_sha256": "120927eea33edaeea882605efa4ec13d58f864aee6266b5ce54807134191713b",
+      "matmul_precision": "high"
+    }
+  },
+  "D08": {
+    "epochs": 200,
+    "matmul_precision": "high",
+    "query_model_sha256": "50357055165faaeceeae5b7af64996899b64091684a59a1057748b3f28c6ef67",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "88a11cbe5d8847f4e0fb33f2e7cae8269189b1beeacdeed8b7522547d7e9bdaa",
+      "ordered_cells_sha256": "8677b78819383517c25b7cd2cfa1c7c04a57f1fdcb48df29298649d1f54792d6",
+      "ordered_genes_sha256": "379899db98ba2e03e28e148f1a2b1bb5f36deefbc70d7fc1bd3014d1124f2308",
+      "batch_sha256": "0302673073a9393cae7f728f08083abb88ae027bae50bc4a3002f4379078389e",
+      "continuous_covariates_sha256": "43981e96dd5faebe6f934c472d373d0d5d10031e9d61330e77a23975531589f6",
+      "matmul_precision": "high"
+    }
+  },
+  "D09": {
+    "epochs": 200,
+    "matmul_precision": "high",
+    "query_model_sha256": "54742972098543ea504dd42d767cc9b6c2dd3415ae3b0b9ab00222aeb235c131",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "6b72056662c8081b049ec990b7e593cafbc3bf4c4c3c6e1bb8542f9450a7ea62",
+      "ordered_cells_sha256": "e337f80629363e8597880c8f17efd62db2c3cfaf9a3922c0877e9406b1cd06ec",
+      "ordered_genes_sha256": "74a501391cc436d7b385280a756f0cf6b07db96f1ced9ae2b19a5baca0126313",
+      "batch_sha256": "148aceeb48e2de36ff52c03fbf2eec8ea99dc377bd64d5920e294a52153873ed",
+      "continuous_covariates_sha256": "487d4ace3d8c9cd44c55483ae206ddb01a6e829543491340826acf76bb35ac46",
+      "matmul_precision": "high"
+    }
+  },
+  "D10": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "c8bfee72e97207df7e6a6c3b1e858ca27574455d97c266d117c295d0de2944a6",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "b4d77c63f904977c28fce747f9b13925ab5ffe75fd7d17196446fc8a166b78bb",
+      "ordered_cells_sha256": "26540e2428afedd493fb88704e5a7782b03f438e3419c7b44030d9435d0ea144",
+      "ordered_genes_sha256": "ae862b0b0e27a9edd11c4c5801831257fcafb62546f8eb288fa5975bed0920ea",
+      "batch_sha256": "560017400cb70f7c8fe166db3acd607e3fb23ad78237fe250190c8d2e7fdd4fe",
+      "continuous_covariates_sha256": "210753c8bea3f60dd4bb1cb39c9ebd965af17d390b7ca33c33e644712f30a694"
+    }
+  },
+  "D11": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "51052e0d62300b3aad2c2d720960ca99642068bd7e06fd016bf9800d3e4159f2",
+    "fingerprints": {
+      "seed": 100,
+      "reference_model_sha256": "837fdc8080b810e460c4d5c6800d31af1aa2dbf4a00735fd6a667e392814bc79",
+      "ordered_cells_sha256": "8d89771c0c4b9b4cdb5586f8d42f8b101a960fc7f0eb69bebc243527fe4d0fad",
+      "ordered_genes_sha256": "5e03d7fb6a08213ce267f6d428912a85d9af3bb38c858518b3058d702246945b",
+      "batch_sha256": "550eef014750f43b8e760eb5944bb6b86faedace103f9bb36a2e25de4ba49005",
+      "continuous_covariates_sha256": "82e4b2ea2dbe236f43a96fb5601e44240c272b237f7cba9a2c42736053790742"
+    }
+  },
+  "atlas": {
+    "epochs": 200,
+    "matmul_precision": "highest",
+    "query_model_sha256": "21ea6f0e0a09774ade0031bf11512ea964e030efe77be9482d55ac419adb400e",
+    "fingerprints": {
+      "random_seed": 100,
+      "reference_model_sha256": "a4555fc6605b8e603f02d8fd24477958437a3c1e8dc90e3f23a3fe2cf01b3c44",
+      "ordered_model_gene_sha256": "29a6eb066908f68dfea096114192e03640ba152a7712df1395c9ba7c6e61adb5",
+      "query_cell_sha256": "e566de5c22a710ede84a1d76fd353054270ddd78b8a9b043b976ccf0aa47be1f",
+      "query_batch_sha256": "bd871ee3eb6024aef526b080f91e9eb99ef225207a3db3a1d77c307c4663eb2c",
+      "S_score_sha256": "49022ddbcb2821cdc788e9e87a2b835fc00fc47551b7d3febaec1080e62962e1",
+      "G2M_score_sha256": "ae0cd9e4ece2d19b0dd625882240d0e056ee9e2292d4194162b13f8b50174b05"
+    },
+    "reference_cell_sha256": "2faf7bf01533b914fe798eb33ee1c8524eb8e43a7fe62a0f1a599af4bef1cf13"
+  }
+}

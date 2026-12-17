@@ -1,0 +1,34 @@
+{
+  "status": "COMPLETE",
+  "source_metadata_SHA256": "2a1045251490bf8bd81199320ae78d5715b8a0cd0b82a92738b760862f260925",
+  "source_counts_SHA256": "cbca23258354576ef192ac3e46faa212fd938711aa47c444327c8a636f09eee2",
+  "source_regional_cohorts_SHA256": "53a77bed3619c80cf1033567b10c11d7bc950d00da51962b2a6fa0ac76d8f5c7",
+  "source_counts": "${HOCA_DATA}/analyses/disease_remodelling/current_H5AD_cell_hierarchy_counts.tsv.gz",
+  "H5AD_count_receipt": "${HOCA_DATA}/analyses/disease_remodelling/INPUT_VALIDATION.json",
+  "current_native_Level4_labels": 154,
+  "analysis_Level4_states": 139,
+  "disease_groups": 18,
+  "minimum_parent_cells_per_library": 20,
+  "denominator": "corresponding current Level3 parent",
+  "point_estimate": "equal eligible-library mean proportion in disease minus healthy, times 100 pp",
+  "test_routing": "Design-prespecified CRV1 source-donor clustered OLS when each arm has >=3 source-donor groups and total>=6; otherwise exact source-donor rank permutation for independent units or exact sign-flip for fully paired units. Non-estimable partial-pair small designs remain missing.",
+  "seed": 100,
+  "software": {
+    "scipy": "1.17.1",
+    "statsmodels": "0.14.6"
+  },
+  "total_endpoints": 2502,
+  "tested_endpoints": 1572,
+  "displayed_states": 40,
+  "selected_increased": 20,
+  "selected_decreased": 20,
+  "fold_change_pseudoproportion": 1e-05,
+  "ranking": "Increased then decreased blocks, with disease-restricted states ordered first and descending maximum qualifying same-direction absolute pp within each block.",
+  "source_effect_table_SHA256": "6bc7909d7e0b9d2700dd889c888be72ba32eb5e3ed27522131e1719f8b81c082",
+  "disease_restricted_displayed": [
+    "Basal keratinocyte FSCN1+",
+    "Exhausted CD8 T cell",
+    "Myofibroblast CTHRC1/ADAMTS12+",
+    "Tph-like CD4 T cell CXCL13+"
+  ]
+}

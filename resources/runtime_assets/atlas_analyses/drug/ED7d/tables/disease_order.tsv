@@ -1,0 +1,19 @@
+disease	original_display_name	row_order	color
+Apical Periodontitis	Apical periodontitis	0	#66C7DD
+Gingivitis	Gingivitis	1	#4DBBAE
+Periodontitis	Periodontitis	2	#3CB878
+Caries	Caries	3	#E7BA52
+Pulpitis	Pulpitis	4	#D6616B
+Leukoplakia	Oral leukoplakia	5	#F2B94D
+OLP	Oral lichen planus	6	#6750A4
+OSF	Oral submucosal fibrosis	7	#A23A83
+Pemphigus	Pemphigus	8	#AF6476
+Pemphigoid	Pemphigoid	9	#D48E75
+OSCC	OSCC	10	#F04C50
+LPSCC	LPSCC	11	#A55194
+ACC	ACC	12	#8C6D31
+Chronic Sialadenitis	Chronic sialadenitis	13	#7F7F7F
+Pleomorphic Adenoma	Pleomorphic adenoma	14	#9C9EDE
+Sicca	Sicca syndrome	15	#637939
+Sjögren's Disease	Sjogren's disease	16	#8CA252
+Tonsillitis	Tonsillitis	17	#BD9E39

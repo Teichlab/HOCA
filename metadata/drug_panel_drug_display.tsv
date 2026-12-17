@@ -1,0 +1,22 @@
+drug	group	drug_order	group_label	colour	display
+Avacopan	Complement	0	Complement	#3B6EA5	Avacopan
+Iptacopan	Complement	1	Complement	#3B6EA5	Iptacopan
+Danicopan	Complement	2	Complement	#3B6EA5	Danicopan
+Pegcetacoplan	Complement	3	Complement	#3B6EA5	Pegcetacoplan
+Sutimlimab	Complement	4	Complement	#3B6EA5	Sutimlimab
+Axatilimab	Myeloid-cytokine/JAK	5	"Myeloid-
+cytokine/JAK"	#A83E3E	Axatilimab
+Siltuximab	Myeloid-cytokine/JAK	6	"Myeloid-
+cytokine/JAK"	#A83E3E	Siltuximab
+Peficitinib	Myeloid-cytokine/JAK	7	"Myeloid-
+cytokine/JAK"	#A83E3E	Peficitinib
+Omaveloxolone	Nrf2/stress	8	"Nrf2/
+stress"	#3E8E41	Omaveloxolone
+Etrasimod	S1P immune trafficking	9	"S1P immune
+trafficking"	#79B473	Etrasimod
+Icatibant	Vascular permeability/adhesion	10	"Vascular perm./
+adhesion"	#D98A3D	Icatibant
+Crizanlizumab	Vascular permeability/adhesion	11	"Vascular perm./
+adhesion"	#D98A3D	Crizanlizumab
+Pranlukast	Leukotriene axis	12	"Leukotriene
+axis"	#8A5FA8	Pranlukast

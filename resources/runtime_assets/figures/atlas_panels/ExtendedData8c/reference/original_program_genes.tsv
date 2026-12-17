@@ -1,0 +1,63 @@
+gene	module	module_color	function_short	module_basis	module_order	within_module_order
+GZMB	Cytotoxic/effector	#F7E6E6	granzyme B cytotoxicity	predefined canonical CD8 cytotoxic/effector marker genes	0	0
+PRF1	Cytotoxic/effector	#F7E6E6	perforin cytolysis	predefined canonical CD8 cytotoxic/effector marker genes	1	1
+GNLY	Cytotoxic/effector	#F7E6E6	cytolytic granule	predefined canonical CD8 cytotoxic/effector marker genes	2	2
+NKG7	Cytotoxic/effector	#F7E6E6	NK/T cytotoxic granule	predefined canonical CD8 cytotoxic/effector marker genes	3	3
+GZMA	Cytotoxic/effector	#F7E6E6	granzyme A cytotoxicity	predefined canonical CD8 cytotoxic/effector marker genes	4	4
+CST7	Cytotoxic/effector	#F7E6E6	cytotoxic granule regulation	predefined canonical CD8 cytotoxic/effector marker genes	5	5
+CTSW	Cytotoxic/effector	#F7E6E6	cytotoxic protease	predefined canonical CD8 cytotoxic/effector marker genes	6	6
+IFNG	Cytotoxic/effector	#F7E6E6	type II IFN effector cytokine	predefined canonical CD8 cytotoxic/effector marker genes	7	7
+ISG15	IFN-stimulated	#EAF1FB	ISGylation / antiviral	predefined canonical interferon-stimulated antiviral response genes	8	0
+IFIT1	IFN-stimulated	#EAF1FB	interferon-stimulated antiviral	predefined canonical interferon-stimulated antiviral response genes	9	1
+IFIT3	IFN-stimulated	#EAF1FB	interferon-stimulated antiviral	predefined canonical interferon-stimulated antiviral response genes	10	2
+IFI6	IFN-stimulated	#EAF1FB	interferon-stimulated antiviral	predefined canonical interferon-stimulated antiviral response genes	11	3
+IFI44L	IFN-stimulated	#EAF1FB	interferon-stimulated antiviral	predefined canonical interferon-stimulated antiviral response genes	12	4
+MX1	IFN-stimulated	#EAF1FB	interferon-induced antiviral	predefined canonical interferon-stimulated antiviral response genes	13	5
+OAS1	IFN-stimulated	#EAF1FB	interferon-stimulated antiviral	predefined canonical interferon-stimulated antiviral response genes	14	6
+OASL	IFN-stimulated	#EAF1FB	interferon-stimulated antiviral	predefined canonical interferon-stimulated antiviral response genes	15	7
+STAT1	IFN-stimulated	#EAF1FB	IFN signal transduction	predefined canonical interferon-stimulated antiviral response genes	16	8
+IRF7	IFN-stimulated	#EAF1FB	IFN transcriptional regulator	predefined canonical interferon-stimulated antiviral response genes	17	9
+ENTPD1	Exhaustion/checkpoint	#EFE8F7	CD39 exhaustion/activation	canonical exhaustion/checkpoint-associated CD8 T-cell genes	18	0
+HAVCR2	Exhaustion/checkpoint	#EFE8F7	TIM-3 checkpoint	canonical exhaustion/checkpoint-associated CD8 T-cell genes	19	1
+PDCD1	Exhaustion/checkpoint	#EFE8F7	PD-1 checkpoint	canonical exhaustion/checkpoint-associated CD8 T-cell genes	20	2
+LAG3	Exhaustion/checkpoint	#EFE8F7	checkpoint / exhaustion	canonical exhaustion/checkpoint-associated CD8 T-cell genes	21	3
+TIGIT	Exhaustion/checkpoint	#EFE8F7	checkpoint / inhibitory receptor	canonical exhaustion/checkpoint-associated CD8 T-cell genes	22	4
+TOX	Exhaustion/checkpoint	#EFE8F7	exhaustion-associated transcription factor	canonical exhaustion/checkpoint-associated CD8 T-cell genes	23	5
+CTLA4	Exhaustion/checkpoint	#EFE8F7	checkpoint / inhibitory receptor	canonical exhaustion/checkpoint-associated CD8 T-cell genes	24	6
+CD69	Resident/retention	#E7F3EE	tissue retention / activation	canonical tissue-resident and retention-associated CD8 T-cell genes	25	0
+ZNF683	Resident/retention	#E7F3EE	Hobit tissue residency	canonical tissue-resident and retention-associated CD8 T-cell genes	26	1
+ITGAE	Resident/retention	#E7F3EE	CD103 tissue residency	canonical tissue-resident and retention-associated CD8 T-cell genes	27	2
+CXCR6	Resident/retention	#E7F3EE	tissue-homing receptor	canonical tissue-resident and retention-associated CD8 T-cell genes	28	3
+ITGA1	Resident/retention	#E7F3EE	CD49a tissue retention	canonical tissue-resident and retention-associated CD8 T-cell genes	29	4
+CD101	Resident/retention	#E7F3EE	resident CD8 subset marker	canonical tissue-resident and retention-associated CD8 T-cell genes	30	5
+RUNX3	Resident/retention	#E7F3EE	tissue-resident CD8 transcriptional regulator	canonical tissue-resident and retention-associated CD8 T-cell genes	31	6
+CXCR3	Trafficking receptors	#E8F4F7	inflammatory chemotaxis	chemokine receptor genes, not chemokine ligands	32	0
+CCR5	Trafficking receptors	#E8F4F7	inflammatory chemotaxis	chemokine receptor genes, not chemokine ligands	33	1
+CXCR4	Trafficking receptors	#E8F4F7	homing receptor	chemokine receptor genes, not chemokine ligands	34	2
+CXCR5	Trafficking receptors	#E8F4F7	follicular-like trafficking	chemokine receptor genes, not chemokine ligands	35	3
+CCR6	Trafficking receptors	#E8F4F7	mucosal/Th17-associated chemotaxis	chemokine receptor genes, not chemokine ligands	36	4
+MKI67	Proliferation	#FFF3D9	cell-cycle entry	cell-cycle and DNA synthesis genes	37	0
+TOP2A	Proliferation	#FFF3D9	DNA replication / mitosis	cell-cycle and DNA synthesis genes	38	1
+PCNA	Proliferation	#FFF3D9	DNA replication	cell-cycle and DNA synthesis genes	39	2
+PCLAF	Proliferation	#FFF3D9	proliferating-cell nuclear factor	cell-cycle and DNA synthesis genes	40	3
+RRM2	Proliferation	#FFF3D9	DNA synthesis	cell-cycle and DNA synthesis genes	41	4
+TYMS	Proliferation	#FFF3D9	thymidylate synthesis	cell-cycle and DNA synthesis genes	42	5
+HMGB2	Proliferation	#FFF3D9	proliferating T-cell chromatin factor	cell-cycle and DNA synthesis genes	43	6
+SELL	Naive/CM-memory	#F1F1E7	L-selectin naive/central memory	naive/central-memory maintenance and quiescence-associated T-cell genes	44	0
+TCF7	Naive/CM-memory	#F1F1E7	stem-like memory program	naive/central-memory maintenance and quiescence-associated T-cell genes	45	1
+IL7R	Naive/CM-memory	#F1F1E7	survival / memory maintenance	naive/central-memory maintenance and quiescence-associated T-cell genes	46	2
+LEF1	Naive/CM-memory	#F1F1E7	naive-memory transcription factor	naive/central-memory maintenance and quiescence-associated T-cell genes	47	3
+BACH2	Naive/CM-memory	#F1F1E7	quiescence / memory restraint	naive/central-memory maintenance and quiescence-associated T-cell genes	48	4
+KLF2	Naive/CM-memory	#F1F1E7	recirculation / quiescence	naive/central-memory maintenance and quiescence-associated T-cell genes	49	5
+FOXO1	Naive/CM-memory	#F1F1E7	naive-memory maintenance	naive/central-memory maintenance and quiescence-associated T-cell genes	50	6
+CCR7	Naive/CM-memory	#F1F1E7	central-memory homing receptor	naive/central-memory maintenance and quiescence-associated T-cell genes	51	7
+CD3D	TCR/co-stimulation	#EEF0F7	TCR complex	TCR complex, proximal signaling, and co-stimulation genes	52	0
+CD3G	TCR/co-stimulation	#EEF0F7	TCR complex	TCR complex, proximal signaling, and co-stimulation genes	53	1
+CD247	TCR/co-stimulation	#EEF0F7	TCR zeta chain	TCR complex, proximal signaling, and co-stimulation genes	54	2
+LCK	TCR/co-stimulation	#EEF0F7	proximal TCR kinase	TCR complex, proximal signaling, and co-stimulation genes	55	3
+LAT	TCR/co-stimulation	#EEF0F7	TCR adaptor	TCR complex, proximal signaling, and co-stimulation genes	56	4
+THEMIS	TCR/co-stimulation	#EEF0F7	TCR signaling threshold	TCR complex, proximal signaling, and co-stimulation genes	57	5
+CD28	TCR/co-stimulation	#EEF0F7	costimulation	TCR complex, proximal signaling, and co-stimulation genes	58	6
+ICOS	TCR/co-stimulation	#EEF0F7	costimulation	TCR complex, proximal signaling, and co-stimulation genes	59	7
+CD226	TCR/co-stimulation	#EEF0F7	DNAM-1 costimulation	TCR complex, proximal signaling, and co-stimulation genes	60	8
+TNFRSF9	TCR/co-stimulation	#EEF0F7	4-1BB costimulation	TCR complex, proximal signaling, and co-stimulation genes	61	9

@@ -1,0 +1,54 @@
+{
+  "canvas_pt": [
+    259.27599999999995,
+    836.712
+  ],
+  "crop_pt": [
+    336.0,
+    28.0,
+    595.276,
+    864.712
+  ],
+  "original_leaves": 165,
+  "current_leaves": 154,
+  "original_L3": 36,
+  "current_L3": 39,
+  "original_conditions": 19,
+  "current_display_conditions": 20,
+  "current_native_conditions": 24,
+  "body_top_pt": 11.493677780166673,
+  "body_height_pt": 780,
+  "node_x_centres_pt": [
+    17.21,
+    31.89,
+    51.4665,
+    80.83
+  ],
+  "node_widths_pt": [
+    5.67,
+    3.263,
+    3.263,
+    3.263
+  ],
+  "leaf_label_x_pt": 86.315,
+  "count_x_pt": 160,
+  "count_width_pt": 21.043,
+  "entropy_x_pt": 187.5,
+  "entropy_width_pt": 3.273,
+  "heatmap_x_pt": 191.0,
+  "heatmap_width_pt": 66.9,
+  "original_leaf_font_pt": 4.0339,
+  "leaf_font_pt": 4.1,
+  "heading_font_pt": 6,
+  "condition_font_pt": 3.2,
+  "heatmap_vmin": 0,
+  "heatmap_vmax": 60,
+  "heatmap_cmap": "Reds",
+  "entropy_cmap": "YlOrBr",
+  "flow_alpha": 0.74,
+  "bar_alpha": 1.0,
+  "white_background": false,
+  "background_grid": false,
+  "ribbon_width_meaning": "number of descendant labels; not number of cells",
+  "star_rule": "Positive target-specific permutation effect and panel-wide BH q<.05;NE has no P/q/star"
+}

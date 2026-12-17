@@ -1,0 +1,10 @@
+label	frozen_source_label	on_data_name	color	cells
+Arterial endothelial cell	Arterial endothelial cell	Arterial	#AD3E48	409
+Capillary endothelial cell PDGFD+	PDGFD+ capillary endothelial cell	"Capillary
+PDGFD+"	#277F89	460
+Capillary endothelial cell GPIHBP1+	GPIHBP1+ capillary endothelial cell	"Capillary
+GPIHBP1+"	#69A34D	145
+Venous endothelial cell COL15A1+	COL15A1+ venous endothelial cell	"Venous
+COL15A1+"	#535EA3	1198
+Venous endothelial cell IL6+	IL6+ venous endothelial cell	Venous IL6+	#9A5EAA	179
+Venous endothelial cell	Venous endothelial cell	Venous	#8A768F	82

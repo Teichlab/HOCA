@@ -1,0 +1,59 @@
+gene	module	module_colour	original_gene_order	historical_function_context	role
+GZMB	Cytotoxic effector	#F7E6E6	0	granzyme B cytotoxicity	original functional context;not subtype-exclusive identity evidence
+PRF1	Cytotoxic effector	#F7E6E6	1	perforin cytolysis	original functional context;not subtype-exclusive identity evidence
+GNLY	Cytotoxic effector	#F7E6E6	2	cytolytic granule	original functional context;not subtype-exclusive identity evidence
+NKG7	Cytotoxic effector	#F7E6E6	3	NK/T cytotoxic granule	original functional context;not subtype-exclusive identity evidence
+IFNG	Cytotoxic effector	#F7E6E6	4	type II IFN effector	original functional context;not subtype-exclusive identity evidence
+CTSW	Cytotoxic effector	#F7E6E6	5	cytotoxic protease	original functional context;not subtype-exclusive identity evidence
+OASL	IFN/antiviral	#EAF1FB	6	interferon-stimulated antiviral	original functional context;not subtype-exclusive identity evidence
+OAS1	IFN/antiviral	#EAF1FB	7	interferon-stimulated antiviral	original functional context;not subtype-exclusive identity evidence
+MX1	IFN/antiviral	#EAF1FB	8	interferon-induced antiviral	original functional context;not subtype-exclusive identity evidence
+STAT1	IFN/antiviral	#EAF1FB	9	IFN signal transduction	original functional context;not subtype-exclusive identity evidence
+IRF7	IFN/antiviral	#EAF1FB	10	IFN transcriptional regulator	original functional context;not subtype-exclusive identity evidence
+ISG15	IFN/antiviral	#EAF1FB	11	ISGylation / antiviral	original functional context;not subtype-exclusive identity evidence
+IFIT1	IFN/antiviral	#EAF1FB	12	interferon-stimulated antiviral	original functional context;not subtype-exclusive identity evidence
+IFIT3	IFN/antiviral	#EAF1FB	13	interferon-stimulated antiviral	original functional context;not subtype-exclusive identity evidence
+ENTPD1	Exhaustion/checkpoint	#EFE8F7	14	CD39 exhaustion/activation	original functional context;not subtype-exclusive identity evidence
+HAVCR2	Exhaustion/checkpoint	#EFE8F7	15	TIM-3 checkpoint	original functional context;not subtype-exclusive identity evidence
+PDCD1	Exhaustion/checkpoint	#EFE8F7	16	PD-1 checkpoint	original functional context;not subtype-exclusive identity evidence
+LAG3	Exhaustion/checkpoint	#EFE8F7	17	checkpoint / exhaustion	original functional context;not subtype-exclusive identity evidence
+TIGIT	Exhaustion/checkpoint	#EFE8F7	18	checkpoint / inhibitory receptor	original functional context;not subtype-exclusive identity evidence
+TOX	Exhaustion/checkpoint	#EFE8F7	19	exhaustion-associated transcription factor	original functional context;not subtype-exclusive identity evidence
+CTLA4	Exhaustion/checkpoint	#EFE8F7	20	checkpoint / inhibitory receptor	original functional context;not subtype-exclusive identity evidence
+CD69	Resident	#E7F3EE	21	tissue retention / activation	original functional context;not subtype-exclusive identity evidence
+ZNF683	Resident	#E7F3EE	22	Hobit tissue residency	original functional context;not subtype-exclusive identity evidence
+ITGAE	Resident	#E7F3EE	23	CD103 tissue residency	original functional context;not subtype-exclusive identity evidence
+CXCR6	Resident	#E7F3EE	24	tissue-homing receptor	original functional context;not subtype-exclusive identity evidence
+ITGA1	Resident	#E7F3EE	25	CD49a tissue retention	original functional context;not subtype-exclusive identity evidence
+CD101	Resident	#E7F3EE	26	resident CD8 subset marker	original functional context;not subtype-exclusive identity evidence
+CRTAM	Resident	#E7F3EE	27	epithelial retention / activation	original functional context;not subtype-exclusive identity evidence
+CCR7	Chemokine receptor	#E8F4F7	28	central-memory homing receptor	original functional context;not subtype-exclusive identity evidence
+CXCR3	Chemokine receptor	#E8F4F7	29	inflammatory chemotaxis	original functional context;not subtype-exclusive identity evidence
+CCR5	Chemokine receptor	#E8F4F7	30	inflammatory chemotaxis	original functional context;not subtype-exclusive identity evidence
+CXCR4	Chemokine receptor	#E8F4F7	31	homing receptor	original functional context;not subtype-exclusive identity evidence
+CXCR5	Chemokine receptor	#E8F4F7	32	follicular-like trafficking	original functional context;not subtype-exclusive identity evidence
+CCR6	Chemokine receptor	#E8F4F7	33	mucosal/Th17-associated chemotaxis	original functional context;not subtype-exclusive identity evidence
+MKI67	Proliferation	#FFF3D9	34	cell-cycle entry	original functional context;not subtype-exclusive identity evidence
+TOP2A	Proliferation	#FFF3D9	35	DNA replication / mitosis	original functional context;not subtype-exclusive identity evidence
+PCLAF	Proliferation	#FFF3D9	36	proliferating-cell nuclear factor	original functional context;not subtype-exclusive identity evidence
+RRM2	Proliferation	#FFF3D9	37	DNA synthesis	original functional context;not subtype-exclusive identity evidence
+TYMS	Proliferation	#FFF3D9	38	thymidylate synthesis	original functional context;not subtype-exclusive identity evidence
+DHFR	Proliferation	#FFF3D9	39	folate / DNA synthesis	original functional context;not subtype-exclusive identity evidence
+SELL	Memory	#F1F1E7	40	L-selectin naive/central memory	original functional context;not subtype-exclusive identity evidence
+TCF7	Memory	#F1F1E7	41	stem-like memory program	original functional context;not subtype-exclusive identity evidence
+IL7R	Memory	#F1F1E7	42	survival / memory maintenance	original functional context;not subtype-exclusive identity evidence
+LEF1	Memory	#F1F1E7	43	naive-memory transcription factor	original functional context;not subtype-exclusive identity evidence
+BACH2	Memory	#F1F1E7	44	quiescence / memory restraint	original functional context;not subtype-exclusive identity evidence
+KLF2	Memory	#F1F1E7	45	recirculation / quiescence	original functional context;not subtype-exclusive identity evidence
+FOXO1	Memory	#F1F1E7	46	naive-memory maintenance	original functional context;not subtype-exclusive identity evidence
+CD3D	TCR/co-stim	#EEF0F7	47	TCR complex	original functional context;not subtype-exclusive identity evidence
+CD3G	TCR/co-stim	#EEF0F7	48	TCR complex	original functional context;not subtype-exclusive identity evidence
+CD247	TCR/co-stim	#EEF0F7	49	TCR zeta chain	original functional context;not subtype-exclusive identity evidence
+LCK	TCR/co-stim	#EEF0F7	50	proximal TCR kinase	original functional context;not subtype-exclusive identity evidence
+LAT	TCR/co-stim	#EEF0F7	51	TCR adaptor	original functional context;not subtype-exclusive identity evidence
+THEMIS	TCR/co-stim	#EEF0F7	52	TCR signaling threshold	original functional context;not subtype-exclusive identity evidence
+CD28	TCR/co-stim	#EEF0F7	53	costimulation	original functional context;not subtype-exclusive identity evidence
+ICOS	TCR/co-stim	#EEF0F7	54	costimulation	original functional context;not subtype-exclusive identity evidence
+CD226	TCR/co-stim	#EEF0F7	55	DNAM-1 costimulation	original functional context;not subtype-exclusive identity evidence
+TNFRSF9	TCR/co-stim	#EEF0F7	56	4-1BB costimulation	original functional context;not subtype-exclusive identity evidence
+PPP3CA	TCR/co-stim	#EEF0F7	57	calcineurin/NFAT signaling	original functional context;not subtype-exclusive identity evidence

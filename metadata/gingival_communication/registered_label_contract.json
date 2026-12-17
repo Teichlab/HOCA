@@ -1,0 +1,16 @@
+{
+  "Healthy": {
+    "file": "registered_Healthy_cell_labels.tsv.gz",
+    "sha256": "a897c0692f147ecfb7029ebbc2e550f15c74acfb4e5b25be10ae789f853b806a",
+    "cells": 60638,
+    "ordered_cell_sha256": "45d9795d88807bc8c0a4ccc4ef3c1b307b5fbd8b59700f72704f5a7db5a82f76",
+    "samples": 16
+  },
+  "Periodontitis": {
+    "file": "registered_Periodontitis_cell_labels.tsv.gz",
+    "sha256": "f09b506fb78f619bc90467fec6aad7119a64a099b610d4afca49973dbc420623",
+    "cells": 98461,
+    "ordered_cell_sha256": "959c9426670d5fd4807d9a3fb82b80e3d5200e739bfb74f5c8881ee864ed9485",
+    "samples": 21
+  }
+}

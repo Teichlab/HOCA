@@ -1,0 +1,20 @@
+{
+  "object_id": "Healthy_Atlas",
+  "bytes": 3259557341,
+  "ordered_cell_sha256": "a440dc69b0d4b620066f521bd1437030b1d28780f673d61bb88f2bc54399e563",
+  "ordered_ensembl_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+  "ordered_var_index_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+  "ordered_actual_ensembl_id_sha256": "1bc234c901ef2a94c147de59f8d939f5b3a8e69559e00aee9657f0767f8306b1",
+  "var_index_kind": "gene_symbol",
+  "celltype_level4_sha256": "e97a09c3aa44ebe3e426ba5dab7eb654fdd5131422ef5f0aa70ab81f484ca470",
+  "hierarchy_hashes_json": "{\"celltype_level1\": \"1abaafa8b3f4b78e353ab31e18771c37f83cb5787ff067164652df5bbe247d00\", \"celltype_level2\": \"59cb27ff7137641ea7271b68b9962a8abcfc4d7e7e30e412d8f9fbb3cd4996f7\", \"celltype_level3\": \"ff7453717b94e2f8644918571dbdaf583cd25f825f180ac8ddb1affd115504d6\", \"sample_id\": \"f5471a0fdd5182a787947bf2eb296f7a73dbb637f9f740ff96f8ede65796168e\", \"tier_3\": \"5d1ef40894ad8c2a8a821002b5da524c28569b674feb2842dee6eeb8073d2109\", \"tier_5\": \"f7f21d553dc433a10c74d5c89739efea67df91f94d378364d613870fc0445ffe\"}",
+  "X_umap_sha256": "392d497e329b27413a4bb5e13d02496ec1451d41332e01ba42fb7507f4ab8576",
+  "cells": "674235",
+  "genes": "33570",
+  "samples": "141",
+  "observed_Level4": "131",
+  "registered_fullfile_sha256": "65bd575c8b35072ec5043f443e84b6e4f7273fd93d41dd02dabbe644c0b44a10",
+  "fullfile_hash_verification": "upstream_record_not_rehashed_this_run;current ordered axes/labels read and hashed",
+  "role": "local_public_path",
+  "path": "${HOCA_DATA}/atlas/HOCA_Healthy.h5ad"
+}

@@ -1,0 +1,19 @@
+{
+  "cells": 2235254,
+  "genes": 33570,
+  "registered_target_genes": 120,
+  "ordered_cell_sha256": "511473893fe0d296e3fce5b56db4f05987e0e899533d87b3c2f50d05c06a2084",
+  "ordered_gene_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+  "current_field_sha256": {
+    "sample_id": "7c233def639b5a9c11b0d80b02d9cb8a9ec3f2742e72cae47af775601b57a522",
+    "integration_source": "f41963721c1596e08e7ef884b7e536591d7b93e86480d51e107c4eca09d6f79c",
+    "celltype_level4": "188b70666d577db36f1cbed19a41269d28f53add38c61874d87323b27f0bb720",
+    "tier_5": "8942d294f38624e19ace3e50f49502dfec41fb93da6ef845854f1b21f2c4ddaa"
+  },
+  "raw_CSR_data_sha256": "bc68b1fc3c9f572af8753fe866c708e43bfb4eb8ef43553b3b95dc29e0ee87ab",
+  "raw_CSR_indices_sha256": "bfa874954b3db824bb2f0f5f86e91d74dcfe838b4ce9ddd88cecad509faae8c9",
+  "raw_CSR_indptr_sha256": "a24d7d712c06b6114034b178e2f4df3f56ca1a8fbad952e4e813c7b0001f0599",
+  "raw_target_count_file_sha256": "0b0b3b7c7cb117a0aefec82d8653ded933f2f57a30ec2ca72f229c048829682a",
+  "raw_library_total_file_sha256": "691176fbd731e85107bf18d4d8550cc2fa7793d1d13c8011ff5e233fc62eeb88",
+  "target_gene_order_sha256": "cc1a99dc685c0f04453f5b189a3c133504c7d2c13079ec8835464a55cb4ba451"
+}

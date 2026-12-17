@@ -1,0 +1,22 @@
+{
+  "project": "HOCA",
+  "cells": 2235254,
+  "Level3": 39,
+  "Level4": 154,
+  "samples": 438,
+  "ordered_cell_sha256": "511473893fe0d296e3fce5b56db4f05987e0e899533d87b3c2f50d05c06a2084",
+  "X_umap_sha256": "88769a1507bb4948efe296a1e669667734a38c54fce69d2087e3498cbceaf2db",
+  "column_sha256": {
+    "celltype_level1": "0cc19b8563a69432b6ebbae4280c7cdf67bd7cd72031da73eb903d52752dad98",
+    "celltype_level2": "e56c8a7c7e00fc531799d155db833ad89667768e0298e29792f63b05ade7d467",
+    "celltype_level3": "f35568297f9eda89648a9c6a9ffc1ca252119ceaf8feac2c061f717db56dde35",
+    "celltype_level4": "188b70666d577db36f1cbed19a41269d28f53add38c61874d87323b27f0bb720",
+    "integration_source": "f41963721c1596e08e7ef884b7e536591d7b93e86480d51e107c4eca09d6f79c",
+    "sample_id": "7c233def639b5a9c11b0d80b02d9cb8a9ec3f2742e72cae47af775601b57a522",
+    "tier_5": "8942d294f38624e19ace3e50f49502dfec41fb93da6ef845854f1b21f2c4ddaa"
+  },
+  "identity_codes_sha256": "627418d75a616abaa83eb253cce1adb3e1193ed374576df0962ad6a08cf917f3",
+  "sample_registry_sha256": "dff14fc170954c4e37ef0ea88be69f5898f71528c4e3ec80bfe14cef10fced6d",
+  "coordinates_fitted": false,
+  "annotations_modified": false
+}

@@ -1,0 +1,9 @@
+{
+  "path": "${HOCA_DATA}/atlas/embedding/HOCA_Joint_embedding.h5ad",
+  "bytes": 15109470960,
+  "mtime_ns": 1795459121092717385,
+  "ordered_cell_sha256": "511473893fe0d296e3fce5b56db4f05987e0e899533d87b3c2f50d05c06a2084",
+  "X_umap_sha256": "88769a1507bb4948efe296a1e669667734a38c54fce69d2087e3498cbceaf2db",
+  "method": "current global Joint scVI frozen embedding;exact-ID join to current annotation atlas",
+  "coordinate_refit": false
+}

@@ -1,0 +1,28 @@
+{
+  "project": "HOCA",
+  "audit_UTC": "2026-11-22T04:01:35.157340+00:00",
+  "status": "PASS",
+  "current_source": {
+    "path": "atlas/h5ad/Atlas/HOCA_Healthy_atlas_all_11_lineages_all_genes.h5ad",
+    "bytes": 3259557341,
+    "sha256": "fed1fac0cbfc570b29c8e95ea2e93d4896630e2d5171e38603868f1290d6dd9e"
+  },
+  "gland_cell_ids_exact": true,
+  "gland_Level4_labels_exact": true,
+  "RCTD_reference_compatible": true,
+  "gland_cells": 55203,
+  "reference_cells": 45399,
+  "reference_Level3_exact": true,
+  "reference_Level4_naming_only_changes": 11,
+  "reference_samples_studies_Tier5_exact": true,
+  "all_reference_genes": 33570,
+  "all_reference_raw_CSR_values_exact_to_frozen_counts": true,
+  "raw_entries_compared": 80561442,
+  "current_profiles_recomputed": true,
+  "current_profile_shape": [
+    22185,
+    26
+  ],
+  "profile_max_absolute_difference_to_executed_RCTD": 0.0,
+  "scientific_models_refitted_in_audit": false
+}

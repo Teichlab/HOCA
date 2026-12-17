@@ -1,0 +1,10 @@
+{
+  "cells": 2235254,
+  "genes": 33570,
+  "additional_genes": 4,
+  "ordered_cell_sha256": "511473893fe0d296e3fce5b56db4f05987e0e899533d87b3c2f50d05c06a2084",
+  "ordered_gene_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+  "target_gene_order_sha256": "75c31d067eafbed7d029825df629a9f7f8ce66b7e03b4a67f071223378ff7812",
+  "raw_count_file_sha256": "3b92fd764cb504f9c54be63a77f936c5d838415c1d01c18a6fff471ddc8ffc39",
+  "raw_library_total_file_sha256": "691176fbd731e85107bf18d4d8550cc2fa7793d1d13c8011ff5e233fc62eeb88"
+}

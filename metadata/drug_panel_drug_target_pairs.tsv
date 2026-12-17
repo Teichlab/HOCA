@@ -1,0 +1,19 @@
+drug	target_gene	mapping_role	interpretation
+Avacopan	C5AR1	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Iptacopan	CFB	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Danicopan	CFD	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Pegcetacoplan	C3	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Sutimlimab	C1S	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Axatilimab	CSF1R	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Siltuximab	IL6	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Peficitinib	JAK1	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Peficitinib	JAK2	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Peficitinib	JAK3	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Peficitinib	TYK2	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Omaveloxolone	NFE2L2	Nrf2_axis_associated_gene	Nrf2 mechanism-associated RNA; not asserted direct drug-binding target
+Etrasimod	S1PR1	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Etrasimod	S1PR4	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Etrasimod	S1PR5	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Icatibant	BDKRB2	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Crizanlizumab	SELP	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy
+Pranlukast	CYSLTR1	registered_target_gene	RNA associated with a registered molecular target; not drug efficacy

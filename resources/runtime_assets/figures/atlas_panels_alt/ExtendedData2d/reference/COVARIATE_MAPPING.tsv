@@ -1,0 +1,30 @@
+original_order	covariate	current_source	encoding	transformation	limitation
+1	harmonizing_disease_name	native:diagnosis	categorical	exact current native diagnosis; all Normal	healthy tissue scope; does not imply every donor has no other diagnosis
+2	tier_1	native:tier_1	categorical	exact current native category	unknown values retained; no historical or marker-based filling
+3	tier_2	native:tier_2	categorical	exact current native category	unknown values retained; no historical or marker-based filling
+4	tier_3	native:tier_3	categorical	exact current native category	unknown values retained; no historical or marker-based filling
+5	tier_4	native:tier_4	categorical	exact current native category	unknown values retained; no historical or marker-based filling
+6	tier_5	native:tier_5	categorical	exact current native category	unknown values retained; no historical or marker-based filling
+7	tier_6	current native unavailable	categorical	all categorical NA	do not restore old microanatomy or infer from Tier5/tissue
+8	assay_ontology_term_id	T01:assay_ontology_term_id	categorical	current sample-registry ontology category; native streamlined H5AD does not store this column	protocol variants within assay category remain unresolved
+9	batch_condition	T01:legacy_source_batch_condition	categorical	reported category; unknown retained	all current values absent; not an identified batch condition
+10	cell_enrichment	T01:legacy_source_cell_enrichment	categorical	source-reported ontology/label category	raw source coverage differs from updated enrichment review; unknown does not imply unenriched
+11	cell_number_loaded	T01:legacy_source_cell_number_loaded	categorical	categorical reported text; no numeric conversion	not a continuous loading-effect estimate; no imputation from retained cells
+12	cell_viability_percentage	T01:legacy_source_cell_viability_percentage	categorical	categorical reported text; Not measured retained	not a continuous viability effect; unmeasured distinct from reported numeric text
+13	age_group	T01:age_*_current	categorical	exact or entire range in one original bin; no midpoint	age exact-availability gate does not exclude safely binned ranges; pool/cross-bin/adult unknown
+14	donor_id	T01:donor_key_current	categorical	registered source-qualified keys; pooled unknown	unknown factor is not a real individual; no donor pseudoreplication claim
+15	library_id	native:sample_id	categorical	exact current library/sample ID	current identifiers replace old duplicate/ambiguous source library_id text
+16	library_sequencing_run_perstudy	native:study + T01:legacy_source_library_sequencing_run	categorical	study__reported value; blank suffix unknown	source-qualified unknown represents source/missingness, not known sequencing run
+17	library_preparation_batch_perstudy	native:study + T01:legacy_source_library_preparation_batch	categorical	study__reported value; blank suffix unknown	source-qualified unknown represents source/missingness, not known preparation batch
+18	sample_collection_method	T01:legacy_source_sample_collection_method	categorical	reported categorical text	not substituted with newer acquisition-context summaries
+19	sample_collection_relative_time_point	T01:legacy_source_sample_collection_relative_time_point	categorical	reported categorical text	unknown is not elapsed time zero
+20	sample_collection_site	T01:sample_collection_site	categorical	registered reported site category	labels may be source-specific or unreported
+21	sample_batch	native:sample_id	categorical	exact current sample/library ID	identical to library_id by declared modern ID contract
+22	sample_source	native:sample_source	categorical	exact current reported source category	source label not detailed acquisition or postmortem verification
+23	sample_preservation_method	T01:legacy_source_sample_preservation_method	categorical	reported category	does not replace combined or ambiguous labels with fresh/frozen guesses
+24	sampled_site_condition	native:sampled_site_condition	categorical	exact native category; registry discrepancy separate	GSM6722289 native healthy retained; T01 not_reported is not contradictory evidence
+25	self_reported_ethnicity_ontology_term_id	T01:legacy_source_self_reported_ethnicity_ontology_term_id	categorical	reported ontology category	unknown not inferred from location or genetic ancestry
+26	sex_ontology_term	native:Sex; T01:Sex; canonical authority	categorical	Current unified Female/Male/Mix/Unknown; unknown retained	Registered expression/source assignment; no new sex inference or independent clinical verification
+27	study_id_raw	native:dataset_name	categorical	exact current repository/source partition	28 dataset categories and26 study author categories distinct; no alias merging
+28	suspension_type	T01:legacy_source_suspension_type	categorical	reported categorical text	all cell in current source
+29	wave	T01:legacy_source_wave	categorical	reported source integration wave category	historical processing-wave association can also reflect source composition

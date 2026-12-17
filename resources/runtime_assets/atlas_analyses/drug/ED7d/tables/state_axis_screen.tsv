@@ -1,0 +1,318 @@
+celltype_level4	mechanism	axis_score	column	rank_in_state	selected_top3
+Antigen-presenting fibroblast	PDGFR blockade	1.3124137589657903	6	1	True
+Antigen-presenting fibroblast	JAK inhibitor	0.9260796350414484	0	2	True
+Antigen-presenting fibroblast	PDGFR/KIT inhibitor	0.8574714558587773	3	3	True
+Antigen-presenting fibroblast	SRC/ABL inhibitor	0.34228840566924507	8	4	False
+Antigen-presenting fibroblast	VEGF/angiogenic axis	0.28407283447249	4	5	False
+Antigen-presenting fibroblast	FGFR axis	0.2693411735033604	5	6	False
+Antigen-presenting fibroblast	AXL/FLT3 immune kinase axis	0.09998551119654271	9	7	False
+Antigen-presenting fibroblast	CSF1R inhibitor	0.07550515021393048	7	8	False
+Antigen-presenting fibroblast	cytokine blockade	0.04442581119567614	11	9	False
+Antigen-presenting fibroblast	uPA axis	0.006534124158360191	10	10	False
+Basal keratinocyte CCL2+	EGFR blockade	0.9176356739115815	1	1	True
+Basal keratinocyte CCL2+	EGFR/ERBB axis	0.42974699411296025	2	2	True
+Basal keratinocyte CCL2+	VEGF/angiogenic axis	0.12232123198402345	4	3	True
+Basal keratinocyte CCL2+	FGFR axis	0.11444757928030987	5	4	False
+Basal keratinocyte CCL2+	uPA axis	0.011236602460096294	10	5	False
+Basal keratinocyte CCL2+	IL6R blockade	0.007750664627719422	12	6	False
+Basal keratinocyte FSCN1+	EGFR blockade	1.354731075282863	1	1	True
+Basal keratinocyte FSCN1+	uPA axis	1.1252366537597491	10	2	True
+Basal keratinocyte FSCN1+	VEGF/angiogenic axis	0.18017682888048758	4	3	True
+Basal keratinocyte FSCN1+	EGFR/ERBB axis	0.11927823431869009	2	4	False
+Basal keratinocyte FSCN1+	IL4R blockade	0.07467726269360221	13	5	False
+Basal keratinocyte FSCN1+	SRC/ABL inhibitor	0.06787602335090537	8	6	False
+Basal keratinocyte FSCN1+	JAK inhibitor	0.0029498418025849	0	7	False
+Basal keratinocyte MHC-II+	EGFR blockade	0.9731034301936957	1	1	True
+Basal keratinocyte MHC-II+	FGFR axis	0.3367143456545975	5	2	True
+Basal keratinocyte MHC-II+	EGFR/ERBB axis	0.30963530163727887	2	3	True
+Basal keratinocyte MHC-II+	uPA axis	0.18878294288123187	10	4	False
+Basal keratinocyte MHC-II+	VEGF/angiogenic axis	0.05633784315720414	4	5	False
+Basal keratinocyte MHC-II+	SRC/ABL inhibitor	0.009310383120934428	8	6	False
+Basal-like keratinocyte	EGFR blockade	0.7461945265914987	1	1	True
+Basal-like keratinocyte	EGFR/ERBB axis	0.22530293807117133	2	2	True
+Basal-like keratinocyte	uPA axis	0.1562124502321684	10	3	True
+Basal-like keratinocyte	JAK inhibitor	0.03785839420929085	0	4	False
+Basal-like keratinocyte	FGFR axis	0.03494516052561098	5	5	False
+Basal-like keratinocyte	VEGF/angiogenic axis	0.01712093642586081	4	6	False
+Basal-like keratinocyte	PDGFR/KIT inhibitor	0.002727280212425491	3	7	False
+Basal-like keratinocyte AKR1C1+	EGFR blockade	0.490884892507685	1	1	True
+Basal-like keratinocyte AKR1C1+	uPA axis	0.2657596079560541	10	2	True
+Basal-like keratinocyte AKR1C1+	VEGF/angiogenic axis	0.19301597482498653	4	3	True
+Basal-like keratinocyte AKR1C1+	FGFR axis	0.1219217449464125	5	4	False
+Basal-like keratinocyte AKR1C1+	EGFR/ERBB axis	0.10658336134117874	2	5	False
+Basal-like keratinocyte GPNMB+	EGFR blockade	1.8089001044746589	1	1	True
+Basal-like keratinocyte GPNMB+	EGFR/ERBB axis	1.464129746031587	2	2	True
+Basal-like keratinocyte GPNMB+	uPA axis	0.8426665258157667	10	3	True
+Basal-like keratinocyte GPNMB+	FGFR axis	0.41536418097088407	5	4	False
+Basal-like keratinocyte GPNMB+	VEGF/angiogenic axis	0.18207684656481665	4	5	False
+Basal-like keratinocyte GPNMB+	JAK inhibitor	0.15417142528870098	0	6	False
+Basal-like keratinocyte GPNMB+	SRC/ABL inhibitor	0.021719492334458426	8	7	False
+Basal-like keratinocyte VEGFA+	VEGF/angiogenic axis	4.398019460539585	4	1	True
+Basal-like keratinocyte VEGFA+	EGFR blockade	0.8688268696160532	1	2	True
+Basal-like keratinocyte VEGFA+	EGFR/ERBB axis	0.37994842112154115	2	3	True
+Basal-like keratinocyte VEGFA+	SRC/ABL inhibitor	0.018497926848316845	8	4	False
+Classical monocyte S100A8+	SRC/ABL inhibitor	1.3500463085001664	8	1	True
+Classical monocyte S100A8+	IL6R blockade	1.0191402389828714	12	2	True
+Classical monocyte S100A8+	VEGF/angiogenic axis	0.9688257635508042	4	3	True
+Classical monocyte S100A8+	JAK inhibitor	0.9218845873852782	0	4	False
+Classical monocyte S100A8+	IL4R blockade	0.27051737977987916	13	5	False
+Classical monocyte S100A8+	CSF1R inhibitor	0.11073657192102351	7	6	False
+Classical monocyte S100A8+	cytokine blockade	0.10352959645873581	11	7	False
+Classical monocyte S100A8+	CXCR4 antagonist	0.05763232261095393	14	8	False
+Classical monocyte S100A8+	PDGFR/KIT inhibitor	0.027191259225448607	3	9	False
+DC CLEC4A+ LAMP3+	SRC/ABL inhibitor	3.078966152632255	8	1	True
+DC CLEC4A+ LAMP3+	JAK inhibitor	2.598267068994608	0	2	True
+DC CLEC4A+ LAMP3+	VEGF/angiogenic axis	2.0972929789993384	4	3	True
+DC CLEC4A+ LAMP3+	CSF1R inhibitor	1.6017157828274942	7	4	False
+DC CLEC4A+ LAMP3+	AXL/FLT3 immune kinase axis	1.5212689478928716	9	5	False
+DC CLEC4A+ LAMP3+	PDGFR/KIT inhibitor	1.4237327394918704	3	6	False
+DC CLEC4A+ LAMP3+	IL4R blockade	0.43962602964210407	13	7	False
+DC CLEC4A+ LAMP3+	anti-LAG3	0.24565814020939428	15	8	False
+DC CLEC4A+ LAMP3+	IL6R blockade	0.14608342387792378	12	9	False
+DC CLEC4A+ LAMP3+	CXCR4 antagonist	0.02324932272806312	14	10	False
+Ductal epithelial cell MHC-II+	EGFR blockade	3.070565838827208	1	1	True
+Ductal epithelial cell MHC-II+	EGFR/ERBB axis	0.532285725724387	2	2	True
+Ductal epithelial cell MHC-II+	SRC/ABL inhibitor	0.22619166069025257	8	3	True
+Ductal epithelial cell MHC-II+	PDGFR/KIT inhibitor	0.04063587991557573	3	4	False
+Ductal epithelial cell MHC-II+	FGFR axis	0.02040861506323003	5	5	False
+Ductal epithelial cell MHC-II+	VEGF/angiogenic axis	0.005948520424618217	4	6	False
+Effector cytotoxic CD8 T cell	CXCR4 antagonist	2.4614649268935813	14	1	True
+Effector cytotoxic CD8 T cell	JAK inhibitor	0.7064092293124351	0	2	True
+Effector cytotoxic CD8 T cell	CSF1R inhibitor	0.327834144585073	7	3	True
+Effector cytotoxic CD8 T cell	anti-LAG3	0.0891414706553091	15	4	False
+Effector cytotoxic CD8 T cell	SRC/ABL inhibitor	0.020264890656837457	8	5	False
+Effector cytotoxic CD8 T cell	IL4R blockade	0.015867101405611338	13	6	False
+Effector cytotoxic CD8 T cell	PDGFR/KIT inhibitor	0.015627725391017946	3	7	False
+Effector cytotoxic CD8 T cell	anti-PD-1	0.0005892837530421421	17	8	False
+Epithelial cell POU2F3+	EGFR/ERBB axis	0.5964516933237227	2	1	True
+Epithelial cell POU2F3+	PDGFR/KIT inhibitor	0.08007446036543131	3	2	True
+Epithelial cell POU2F3+	VEGF/angiogenic axis	0.07182759833506015	4	3	True
+Epithelial cell POU2F3+	CSF1R inhibitor	0.023668235997665158	7	4	False
+Exhausted CD8 T cell	anti-LAG3	3.086589645857702	15	1	True
+Exhausted CD8 T cell	CXCR4 antagonist	2.4726363951342076	14	2	True
+Exhausted CD8 T cell	anti-CTLA4	0.9862275814589339	16	3	True
+Exhausted CD8 T cell	JAK inhibitor	0.8960089274644397	0	4	False
+Exhausted CD8 T cell	CSF1R inhibitor	0.7153182343380449	7	5	False
+Exhausted CD8 T cell	anti-PD-1	0.5771222635278361	17	6	False
+Exhausted CD8 T cell	IL4R blockade	0.09546365795737521	13	7	False
+Exhausted CD8 T cell	SRC/ABL inhibitor	0.019795931712861665	8	8	False
+Exhausted CD8 T cell	PDGFR/KIT inhibitor	0.008133903988548238	3	9	False
+FRC-like fibroblast CXCL13/CCL19+	JAK inhibitor	0.8562666787261106	0	1	True
+FRC-like fibroblast CXCL13/CCL19+	FGFR axis	0.4565667403774596	5	2	True
+FRC-like fibroblast CXCL13/CCL19+	PDGFR blockade	0.42328998902288134	6	3	True
+FRC-like fibroblast CXCL13/CCL19+	PDGFR/KIT inhibitor	0.4186847003412408	3	4	False
+FRC-like fibroblast CXCL13/CCL19+	VEGF/angiogenic axis	0.4052827910703068	4	5	False
+FRC-like fibroblast CXCL13/CCL19+	CSF1R inhibitor	0.12664910565102752	7	6	False
+FRC-like fibroblast CXCL13/CCL19+	EGFR blockade	0.08740176205675046	1	7	False
+FRC-like fibroblast CXCL13/CCL19+	SRC/ABL inhibitor	0.010095597567526383	8	8	False
+FRC-like fibroblast CXCL13/CCL19+	cytokine blockade	0.002176217327760583	11	9	False
+Fibroblast CXCL13/CXCL6+	PDGFR blockade	2.1941043830883644	6	1	True
+Fibroblast CXCL13/CXCL6+	PDGFR/KIT inhibitor	1.2720479227555976	3	2	True
+Fibroblast CXCL13/CXCL6+	SRC/ABL inhibitor	0.6633844619625937	8	3	True
+Fibroblast CXCL13/CXCL6+	JAK inhibitor	0.6415041199747621	0	4	False
+Fibroblast CXCL13/CXCL6+	cytokine blockade	0.3340218673874037	11	5	False
+Fibroblast CXCL13/CXCL6+	AXL/FLT3 immune kinase axis	0.3214773206183372	9	6	False
+Fibroblast CXCL13/CXCL6+	FGFR axis	0.30811556491388864	5	7	False
+Fibroblast CXCL13/CXCL6+	uPA axis	0.1702736682623576	10	8	False
+Fibroblast CXCL13/CXCL6+	CSF1R inhibitor	0.10369648476664081	7	9	False
+Fibroblast CXCL13/CXCL6+	VEGF/angiogenic axis	0.02616806113134816	4	10	False
+Fibroblast CXCL13/CXCL6+	EGFR blockade	0.015355802791699753	1	11	False
+Fibroblast CXCL13/CXCL6+	IL4R blockade	0.005899774682200954	13	12	False
+IFN-responsive B cell	CXCR4 antagonist	1.5234621513513709	14	1	True
+IFN-responsive B cell	JAK inhibitor	0.7318263299812152	0	2	True
+IFN-responsive B cell	SRC/ABL inhibitor	0.24732453540895366	8	3	True
+IFN-responsive basal epithelium	EGFR/ERBB axis	0.14006862519220162	2	1	True
+IFN-responsive basal epithelium	EGFR blockade	0.07582933153062867	1	2	True
+Inflammatory fibroblast	cytokine blockade	2.5213738968647177	11	1	True
+Inflammatory fibroblast	PDGFR blockade	1.2053920992376927	6	2	True
+Inflammatory fibroblast	FGFR axis	0.8186673093757982	5	3	True
+Inflammatory fibroblast	PDGFR/KIT inhibitor	0.6289624252113788	3	4	False
+Inflammatory fibroblast	JAK inhibitor	0.45879432081243887	0	5	False
+Inflammatory fibroblast	SRC/ABL inhibitor	0.3924217146536132	8	6	False
+Inflammatory fibroblast	EGFR blockade	0.37476028463627803	1	7	False
+Inflammatory fibroblast	CSF1R inhibitor	0.32246734914104913	7	8	False
+Inflammatory fibroblast	uPA axis	0.2692933677577453	10	9	False
+Inflammatory fibroblast	VEGF/angiogenic axis	0.20185672624408146	4	10	False
+Inflammatory fibroblast	EGFR/ERBB axis	0.17708260293335945	2	11	False
+Inflammatory fibroblast	AXL/FLT3 immune kinase axis	0.15074019523520552	9	12	False
+Inflammatory fibroblast	IL6R blockade	0.10730753792317697	12	13	False
+Keratinocyte CCL20+	EGFR/ERBB axis	0.8151454497159218	2	1	True
+Keratinocyte CCL20+	EGFR blockade	0.6228995125805858	1	2	True
+Keratinocyte CCL20+	VEGF/angiogenic axis	0.16491941815325306	4	3	True
+Keratinocyte CCL20+	IL4R blockade	0.08634435463142386	13	4	False
+Keratinocyte CCL20+	PDGFR/KIT inhibitor	0.050196033126413915	3	5	False
+Keratinocyte CCL20+	FGFR axis	0.014872400007142642	5	6	False
+Keratinocyte CCL20+	JAK inhibitor	0.009366142679769901	0	7	False
+Keratinocyte CCL20+	uPA axis	0.009342346603015486	10	8	False
+Keratinocyte MUC1+	PDGFR/KIT inhibitor	0.5496539300350269	3	1	True
+Keratinocyte MUC1+	IL4R blockade	0.2889071077903523	13	2	True
+Keratinocyte MUC1+	SRC/ABL inhibitor	0.2774436755219076	8	3	True
+Keratinocyte MUC1+	uPA axis	0.24990195705130885	10	4	False
+Keratinocyte MUC1+	VEGF/angiogenic axis	0.14557225334354362	4	5	False
+Keratinocyte MUC1+	EGFR blockade	0.07348016905122651	1	6	False
+Keratinocyte MUC1+	EGFR/ERBB axis	0.04600764751031402	2	7	False
+Keratinocyte MUC1+ KRT78+	SRC/ABL inhibitor	1.4564753433366382	8	1	True
+Keratinocyte MUC1+ KRT78+	EGFR/ERBB axis	0.6495278387109272	2	2	True
+Keratinocyte MUC1+ KRT78+	PDGFR/KIT inhibitor	0.6300318469797367	3	3	True
+Keratinocyte PI3+	EGFR blockade	0.9973921873497584	1	1	True
+Keratinocyte PI3+	EGFR/ERBB axis	0.5900268597263403	2	2	True
+Keratinocyte PI3+	IL4R blockade	0.30546876525009214	13	3	True
+Keratinocyte PI3+	VEGF/angiogenic axis	0.06441954131589679	4	4	False
+Keratinocyte PI3+	uPA axis	0.023996386759241962	10	5	False
+Keratinocyte PI3+	JAK inhibitor	0.012266271014385469	0	6	False
+Macrophage C3+	CSF1R inhibitor	2.711025567528189	7	1	True
+Macrophage C3+	CXCR4 antagonist	1.7601846483986678	14	2	True
+Macrophage C3+	SRC/ABL inhibitor	0.4991239952722823	8	3	True
+Macrophage C3+	AXL/FLT3 immune kinase axis	0.3296789934966833	9	4	False
+Macrophage C3+	VEGF/angiogenic axis	0.2774045356195105	4	5	False
+Macrophage C3+	JAK inhibitor	0.24447342423644627	0	6	False
+Macrophage C3+	uPA axis	0.1962296702354097	10	7	False
+Macrophage C3+	PDGFR/KIT inhibitor	0.14815484900471054	3	8	False
+Macrophage C3+	IL6R blockade	0.03381175148935875	12	9	False
+Macrophage C3+	IL4R blockade	0.0029398542903512222	13	10	False
+Macrophage CXCL9+	CSF1R inhibitor	2.9553235972520286	7	1	True
+Macrophage CXCL9+	SRC/ABL inhibitor	1.3529093013151616	8	2	True
+Macrophage CXCL9+	uPA axis	0.8746220325055761	10	3	True
+Macrophage CXCL9+	AXL/FLT3 immune kinase axis	0.5860468152894267	9	4	False
+Macrophage CXCL9+	IL6R blockade	0.5796820176043034	12	5	False
+Macrophage CXCL9+	cytokine blockade	0.34002213814816534	11	6	False
+Macrophage CXCL9+	IL4R blockade	0.25485641092009875	13	7	False
+Macrophage CXCL9+	JAK inhibitor	0.2386993071076918	0	8	False
+Macrophage CXCL9+	VEGF/angiogenic axis	0.23522942975123737	4	9	False
+Macrophage CXCL9+	CXCR4 antagonist	0.16497918512452736	14	10	False
+Macrophage CXCL9+	PDGFR/KIT inhibitor	0.1484608208499872	3	11	False
+Macrophage CXCL9+	anti-LAG3	0.06060698648018278	15	12	False
+Macrophage SPP1+	SRC/ABL inhibitor	1.14498437576733	8	1	True
+Macrophage SPP1+	CSF1R inhibitor	1.012558880624541	7	2	True
+Macrophage SPP1+	IL6R blockade	0.7612260018081255	12	3	True
+Macrophage SPP1+	JAK inhibitor	0.5206762189325005	0	4	False
+Macrophage SPP1+	VEGF/angiogenic axis	0.2959944958441053	4	5	False
+Macrophage SPP1+	IL4R blockade	0.14026235261807043	13	6	False
+Macrophage SPP1+	CXCR4 antagonist	0.11440678514746744	14	7	False
+Macrophage SPP1+	cytokine blockade	0.09984734965943817	11	8	False
+Macrophage SPP1+	uPA axis	0.07917637391388513	10	9	False
+Macrophage SPP1+	PDGFR/KIT inhibitor	0.06591681185001742	3	10	False
+Macrophage SPP1+	AXL/FLT3 immune kinase axis	0.009918036371398976	9	11	False
+Migratory DC LAMP3+	JAK inhibitor	3.072883217917146	0	1	True
+Migratory DC LAMP3+	CXCR4 antagonist	1.477736385426378	14	2	True
+Migratory DC LAMP3+	SRC/ABL inhibitor	0.7742428308183262	8	3	True
+Migratory DC LAMP3+	AXL/FLT3 immune kinase axis	0.7357553996657785	9	4	False
+Migratory DC LAMP3+	VEGF/angiogenic axis	0.6339371952223104	4	5	False
+Migratory DC LAMP3+	IL6R blockade	0.46771961405644874	12	6	False
+Migratory DC LAMP3+	PDGFR/KIT inhibitor	0.43406878481745165	3	7	False
+Migratory DC LAMP3+	CSF1R inhibitor	0.3784487492110301	7	8	False
+Migratory DC LAMP3+	IL4R blockade	0.2134037528103225	13	9	False
+Myofibroblast CTHRC1/ADAMTS12+	PDGFR blockade	0.8480913083433268	6	1	True
+Myofibroblast CTHRC1/ADAMTS12+	PDGFR/KIT inhibitor	0.7867187831624509	3	2	True
+Myofibroblast CTHRC1/ADAMTS12+	SRC/ABL inhibitor	0.31694972437214625	8	3	True
+Myofibroblast CTHRC1/ADAMTS12+	uPA axis	0.2463577131618981	10	4	False
+Myofibroblast CTHRC1/ADAMTS12+	JAK inhibitor	0.1994536249862894	0	5	False
+Myofibroblast CTHRC1/ADAMTS12+	AXL/FLT3 immune kinase axis	0.19617667516074036	9	6	False
+Myofibroblast CTHRC1/ADAMTS12+	FGFR axis	0.14509661890164677	5	7	False
+Myofibroblast CTHRC1/ADAMTS12+	CSF1R inhibitor	0.031496621497799145	7	8	False
+Myofibroblast CTHRC1/ADAMTS12+	EGFR/ERBB axis	0.011344023927673596	2	9	False
+Myofibroblast CTHRC1/ADAMTS12+	cytokine blockade	0.00030004753423229274	11	10	False
+Neutrophil	SRC/ABL inhibitor	1.9897297507543867	8	1	True
+Neutrophil	uPA axis	0.5977120866801006	10	2	True
+Neutrophil	IL6R blockade	0.427255442087558	12	3	True
+Neutrophil	PDGFR/KIT inhibitor	0.18698403696592925	3	4	False
+Neutrophil	IL4R blockade	0.1717206334360565	13	5	False
+Neutrophil	CXCR4 antagonist	0.07650364487130719	14	6	False
+Neutrophil	VEGF/angiogenic axis	0.03326698869828615	4	7	False
+Neutrophil	JAK inhibitor	0.007534227746808282	0	8	False
+Osteoclast	CSF1R inhibitor	2.5527588791817073	7	1	True
+Osteoclast	PDGFR/KIT inhibitor	0.11034720775572558	3	2	True
+Osteoclast	SRC/ABL inhibitor	0.0778520285349121	8	3	True
+Osteoclast	IL6R blockade	0.04667866258084665	12	4	False
+Osteoclast	uPA axis	0.005394869478672949	10	5	False
+Osteoclast	anti-LAG3	0.0010611217499147169	15	6	False
+Pericyte SPARC+	PDGFR/KIT inhibitor	2.758018174624154	3	1	True
+Pericyte SPARC+	VEGF/angiogenic axis	1.347271526383811	4	2	True
+Pericyte SPARC+	JAK inhibitor	0.7640232430877975	0	3	True
+Pericyte SPARC+	AXL/FLT3 immune kinase axis	0.3828652375087443	9	4	False
+Pericyte SPARC+	SRC/ABL inhibitor	0.14205422301819345	8	5	False
+Pericyte SPARC+	cytokine blockade	0.019921517024001485	11	6	False
+Pericyte SPARC+	CSF1R inhibitor	0.0014705985119265203	7	7	False
+Salivary epithelial cell ALOX15B/MUCL1+	EGFR/ERBB axis	1.2772623386528703	2	1	True
+Salivary epithelial cell ALOX15B/MUCL1+	EGFR blockade	0.5700030428563712	1	2	True
+Salivary epithelial cell ALOX15B/MUCL1+	SRC/ABL inhibitor	0.020148341744624054	8	3	True
+Salivary epithelial cell BMPR1B/COL9A2+	EGFR blockade	4.185638993322332	1	1	True
+Salivary epithelial cell BMPR1B/COL9A2+	EGFR/ERBB axis	2.596730208617541	2	2	True
+Salivary epithelial cell BMPR1B/COL9A2+	FGFR axis	2.529378873958526	5	3	True
+Salivary epithelial cell BMPR1B/COL9A2+	JAK inhibitor	0.7407148704423	0	4	False
+Salivary epithelial cell BMPR1B/COL9A2+	CSF1R inhibitor	0.5195397074769301	7	5	False
+Salivary epithelial cell BMPR1B/COL9A2+	PDGFR/KIT inhibitor	0.30992279054550453	3	6	False
+Salivary epithelial cell BMPR1B/COL9A2+	SRC/ABL inhibitor	0.28452837341536497	8	7	False
+Salivary epithelial cell BMPR1B/COL9A2+	AXL/FLT3 immune kinase axis	0.12551739956848168	9	8	False
+Salivary epithelial cell BMPR1B/COL9A2+	PDGFR blockade	0.026839185145814213	6	9	False
+Salivary epithelial cell EN1+	EGFR/ERBB axis	1.6362418014349625	2	1	True
+Salivary epithelial cell EN1+	FGFR axis	0.5245822306282253	5	2	True
+Salivary epithelial cell EN1+	PDGFR/KIT inhibitor	0.13691593637441446	3	3	True
+Salivary epithelial cell EN1+	EGFR blockade	0.06594323887981526	1	4	False
+Salivary epithelial cell EN1+	SRC/ABL inhibitor	0.029264747177177593	8	5	False
+Salivary epithelial cell EN1+	PDGFR blockade	0.020150352240968242	6	6	False
+Salivary epithelial cell EN1+	VEGF/angiogenic axis	0.019032975968784158	4	7	False
+Salivary epithelial cell EN1+	CSF1R inhibitor	0.014783263925828651	7	8	False
+Salivary epithelial cell KIT/EN1+	EGFR/ERBB axis	1.3508969760532543	2	1	True
+Salivary epithelial cell KIT/EN1+	FGFR axis	0.9040216836697557	5	2	True
+Salivary epithelial cell KIT/EN1+	SRC/ABL inhibitor	0.4822284677823972	8	3	True
+Salivary epithelial cell KIT/EN1+	PDGFR/KIT inhibitor	0.44851961272803054	3	4	False
+Salivary epithelial cell KIT/EN1+	VEGF/angiogenic axis	0.3267511256316515	4	5	False
+Salivary epithelial cell KIT/EN1+	EGFR blockade	0.22845657591528287	1	6	False
+Salivary epithelial cell KIT/EN1+	CSF1R inhibitor	0.16980873545269864	7	7	False
+Salivary epithelial cell KIT/EN1+	JAK inhibitor	0.13620563238796074	0	8	False
+Salivary epithelial cell KIT/EN1+	cytokine blockade	0.006521457132362375	11	9	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	EGFR/ERBB axis	1.9509378778097157	2	1	True
+Salivary epithelial cell KRT14/ACTA2/EN1+	EGFR blockade	1.5568069461961482	1	2	True
+Salivary epithelial cell KRT14/ACTA2/EN1+	FGFR axis	0.9563319152645364	5	3	True
+Salivary epithelial cell KRT14/ACTA2/EN1+	SRC/ABL inhibitor	0.7892007596213748	8	4	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	VEGF/angiogenic axis	0.4700808756535973	4	5	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	AXL/FLT3 immune kinase axis	0.4258666882758534	9	6	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	CSF1R inhibitor	0.18121621970170895	7	7	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	PDGFR/KIT inhibitor	0.1672756517071015	3	8	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	JAK inhibitor	0.1363394263870942	0	9	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	PDGFR blockade	0.04333713483564725	6	10	False
+Salivary epithelial cell KRT14/ACTA2/EN1+	IL6R blockade	0.0067480131373153455	12	11	False
+Salivary epithelial cell KRT14/NTRK2+	FGFR axis	2.0757866631533983	5	1	True
+Salivary epithelial cell KRT14/NTRK2+	EGFR/ERBB axis	0.33975240565177095	2	2	True
+Salivary epithelial cell KRT14/NTRK2+	EGFR blockade	0.12509874132706172	1	3	True
+Salivary epithelial cell KRT14/NTRK2+	AXL/FLT3 immune kinase axis	0.03977165109631775	9	4	False
+Salivary epithelial cell KRT14/NTRK2+	SRC/ABL inhibitor	0.011140867026824387	8	5	False
+Salivary epithelial cell KRT14/NTRK2+	VEGF/angiogenic axis	0.0028872786036195966	4	6	False
+Salivary epithelial cell KRT15/SPINK5+	EGFR blockade	0.7226128765473996	1	1	True
+Salivary epithelial cell KRT15/SPINK5+	EGFR/ERBB axis	0.6641444733440101	2	2	True
+Salivary epithelial cell KRT15/SPINK5+	VEGF/angiogenic axis	0.06177986083551799	4	3	True
+Salivary epithelial cell KRT15/SPINK5+	FGFR axis	0.01581367443956777	5	4	False
+Stress-responsive fibroblast	PDGFR blockade	1.2342302463308237	6	1	True
+Stress-responsive fibroblast	PDGFR/KIT inhibitor	0.653964748270898	3	2	True
+Stress-responsive fibroblast	FGFR axis	0.19760574027899322	5	3	True
+Stress-responsive fibroblast	SRC/ABL inhibitor	0.17678168635428504	8	4	False
+Stress-responsive fibroblast	JAK inhibitor	0.14317742629959349	0	5	False
+Stress-responsive fibroblast	EGFR blockade	0.11337088339096178	1	6	False
+Stress-responsive fibroblast	CSF1R inhibitor	0.060316960274407735	7	7	False
+Stress-responsive fibroblast	cytokine blockade	0.04460066449668679	11	8	False
+Stress-responsive fibroblast	AXL/FLT3 immune kinase axis	0.03900730524002985	9	9	False
+Stress-responsive fibroblast	VEGF/angiogenic axis	0.02042014953372294	4	10	False
+Tfh-like CD4 T cell CXCL13+	CXCR4 antagonist	3.0676520419989166	14	1	True
+Tfh-like CD4 T cell CXCL13+	anti-CTLA4	0.8421652321868117	16	2	True
+Tfh-like CD4 T cell CXCL13+	CSF1R inhibitor	0.661573489772105	7	3	True
+Tfh-like CD4 T cell CXCL13+	JAK inhibitor	0.6316871242978909	0	4	False
+Tfh-like CD4 T cell CXCL13+	anti-PD-1	0.3419972634384401	17	5	False
+Tfh-like CD4 T cell CXCL13+	IL4R blockade	0.09821492821351918	13	6	False
+Tfh-like CD4 T cell CXCL13+	IL6R blockade	0.01880502456942043	12	7	False
+Tph-like CD4 T cell CXCL13+	anti-CTLA4	3.5559554503063717	16	1	True
+Tph-like CD4 T cell CXCL13+	anti-PD-1	2.159087812320049	17	2	True
+Tph-like CD4 T cell CXCL13+	CXCR4 antagonist	1.872088122307153	14	3	True
+Tph-like CD4 T cell CXCL13+	anti-LAG3	1.259558142900548	15	4	False
+Tph-like CD4 T cell CXCL13+	JAK inhibitor	0.9152012647456995	0	5	False
+Tph-like CD4 T cell CXCL13+	CSF1R inhibitor	0.7739299995291593	7	6	False
+Tph-like CD4 T cell CXCL13+	IL4R blockade	0.16465190135026386	13	7	False
+Tph-like CD4 T cell CXCL13+	PDGFR/KIT inhibitor	0.02596454940334905	3	8	False
+Tph-like CD4 T cell CXCL13+	SRC/ABL inhibitor	0.002317235560596817	8	9	False
+Venous endothelial cell IL6+	JAK inhibitor	1.9723003948690645	0	1	True
+Venous endothelial cell IL6+	VEGF/angiogenic axis	1.3955568099774776	4	2	True
+Venous endothelial cell IL6+	cytokine blockade	0.8717124924098806	11	3	True
+Venous endothelial cell IL6+	PDGFR/KIT inhibitor	0.4582950790911716	3	4	False
+Venous endothelial cell IL6+	IL4R blockade	0.35424782440570846	13	5	False
+Venous endothelial cell IL6+	EGFR/ERBB axis	0.2116407898962707	2	6	False
+Venous endothelial cell IL6+	SRC/ABL inhibitor	0.028165245816819805	8	7	False

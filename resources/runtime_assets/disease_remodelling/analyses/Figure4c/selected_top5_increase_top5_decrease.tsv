@@ -1,0 +1,11 @@
+celltype	mean_delta_pp	median_delta_pp	n_diseases	increase_rank	decrease_rank	direction	row_position
+Plasma cell	4.258705851014485	1.3912627893869136	18	1	37	Increase	9
+CD8 T cell	2.8119386348350655	2.1494760691303276	18	2	36	Increase	8
+Macrophage	2.8012300246567428	-0.1639272057941321	18	3	35	Increase	7
+Regulatory T cell	2.5839846581068167	1.1396869160523007	18	4	34	Increase	6
+Basal epithelium	1.7771139110375869	0.0	18	5	33	Increase	5
+Venous endothelial cell	-4.47898571199881	-1.9370434750545873	18	37	1	Decrease	4
+Non-pulp stroma	-3.7589702198015207	-3.1241588548804833	18	36	2	Decrease	3
+Acinar epithelium	-3.7437928089126578	0.0	18	35	3	Decrease	2
+Pulp stroma	-2.271479300418813	0.0	18	34	4	Decrease	1
+Capillary endothelial cell	-1.7125013015016872	-2.0714681976021816	18	33	5	Decrease	0

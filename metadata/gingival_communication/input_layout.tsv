@@ -1,0 +1,22 @@
+data_relative_path	role	requirement
+atlas/h5ad/Atlas/HOCA_Healthy_atlas_all_11_lineages_all_genes.h5ad	Healthy all-gene raw counts and annotation	required
+atlas/h5ad/Atlas/HOCA_Joint_atlas_all_11_lineages_all_genes.h5ad	Joint all-gene raw counts and annotation	required
+analyses/metadata/sample_metadata/current_sample_metadata.tsv	Library design metadata	required
+gingival/cellchat/inputs/genes.tsv	Ordered signalling-gene registry	required
+gingival/cellchat/resources/CellChatDB.human.rds	Registered human ligand-receptor database	required
+gingival/cellchat/inputs/Pooled_Healthy/cell_metadata.tsv	Registered signalling expression and cell order	required
+gingival/cellchat/inputs/Pooled_Healthy/normalized_signaling_genes_by_cells.mtx.gz	Registered signalling expression and cell order	required
+gingival/cellchat/inputs/Pooled_Periodontitis/cell_metadata.tsv	Registered signalling expression and cell order	required
+gingival/cellchat/inputs/Pooled_Periodontitis/normalized_signaling_genes_by_cells.mtx.gz	Registered signalling expression and cell order	required
+gingival/cellchat/models/NI6_Healthy/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/AXL_Healthy/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/CXCL9+ macrophage_Healthy/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/Mast cell_Healthy/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/Neutrophil_Healthy/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/same_L2_Healthy/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/NI6_Periodontitis/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/AXL_Periodontitis/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/CXCL9+ macrophage_Periodontitis/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/Mast cell_Periodontitis/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/Neutrophil_Periodontitis/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode
+gingival/cellchat/models/same_L2_PD/CellChat_object.rds	Compatible CellChat cache; optional when explicit refitting is requested	cached mode

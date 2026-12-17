@@ -1,0 +1,96 @@
+{
+  "project": "HOCA",
+  "panels": [
+    "ExtendedData9a",
+    "ExtendedData9b"
+  ],
+  "status": "FROZEN_BEFORE_CURRENT_EFFECTS",
+  "seed": 100,
+  "source_audit_final_seal_sha256": "cd17d5032edbce7333ef5d98058468a2419111cdbe069a802ddc9ace80565da8",
+  "current_atlas_cells": 2235254,
+  "current_libraries": 438,
+  "native_L3": 39,
+  "native_L4": 156,
+  "RNA_input": "readonly shared current Figure4j all 438 native raw target input; no new raw scan",
+  "RNA_applicable_libraries": 217,
+  "RNA_population": "exact accepted Figure4j fixed current clinical/Tier5 population; all applicable enriched libraries retained",
+  "RNA_cell_states": "fixed11_current_states.tsv, full exact current native memberships",
+  "RNA_targets": [
+    "PDGFRA",
+    "PDGFRB",
+    "FGFR1",
+    "FGFR2",
+    "FGFR3",
+    "FGFR4",
+    "FLT1",
+    "KDR",
+    "FLT4"
+  ],
+  "RNA_normalization": "log1p(10000*rawtarget/all33570gene row sum)",
+  "RNA_weight": "equal captured cells per state; nine targets equally weighted; no sample or donor means",
+  "RNA_zscore": "population ddof0 across same fixed11 states, no positive clipping for scatter y",
+  "dot_area": "46+420*sqrt(mean nine-target raw-detection fraction), original physical style scaling recorded",
+  "abundance_unit": "sample_id equal weights",
+  "original_abundance_unit": "dataset_name||donor_id, one-to-one with sample only in historical OSF cohort",
+  "abundance_case": "Disease OSF, exact Tier5 Buccal Mucosa",
+  "abundance_control": "Healthy Normal, exact Tier5 Buccal Mucosa, across studies",
+  "abundance_case_libraries_before_parent_gate": 9,
+  "abundance_healthy_libraries_before_parent_gate": 16,
+  "abundance_protocol_gate": "current4c full_gate & base_eligible; current metadata-supported selective enrichment exclusions retained",
+  "horizontal_primary": "100*(mean_sample L4/nativeL3 among eligible OSF - mean_sample L4/nativeL3 among eligibleHealthy)",
+  "native_parent": "current exact native L3, no historical union",
+  "parent_min_cells": 20,
+  "minimum_libraries_per_arm": 3,
+  "positive_state_min_disease_cells": 30,
+  "zero_state_with_valid_parent": "include zero numerator",
+  "absent_or_parent_below20": "not a zero proportion",
+  "primary_low_support_display": "separate nonnumeric NE rail; actual RNA y/area and captured count; no numerical x placement",
+  "ungated_descriptive_delta": "saved separately with eligibility flags; companion explicitly ungated and not primary",
+  "FSCN1_rule": "retain exact current state; same gates as all other states; no rank forcing",
+  "network_states": "fixed6_network_states.tsv; actual original6 fibrovascular states",
+  "network_target_detection_min": 0.02,
+  "network_weak_target_detection": 0.12,
+  "network_target_edge_width": "0.14 if fraction<.12 else .18+2.15*fraction",
+  "network_cell_edge_and_size": "primary eligible positive pp only; widths .28+3.05*delta/maxdelta; area125+520*delta/maxdelta; NE not assigned fake delta",
+  "original_unique_producer_proven": false,
+  "canvas_source": "individual submitted PDF dimensions, actual assembled page verified separately",
+  "canvas_geometry": {
+    "a": {
+      "individual_submitted_PDF_canvas_pt": [
+        370.2966613769531,
+        272.74737548828125
+      ],
+      "actual_assembled_page_region_reviewed": true,
+      "candidate_script_unique_exact_producer_proven": false,
+      "assembled_data_affine": {
+        "delta_pp_within_parent": {
+          "scale": 6.312193049679915,
+          "intercept": 30.463597016055846,
+          "max_abs_residual_pt": 0.00043356219654810957
+        },
+        "drug_score_z_across_focus_states": {
+          "scale": -52.02413358170287,
+          "intercept": 155.09022799405187,
+          "max_abs_residual_pt": 0.00032334794155985946
+        }
+      }
+    },
+    "b": {
+      "individual_submitted_PDF_canvas_pt": [
+        339.6187744140625,
+        320.6619567871094
+      ],
+      "actual_assembled_page_region_reviewed": true,
+      "candidate_script_unique_exact_producer_proven": false,
+      "network_states": 6,
+      "targets": 9
+    }
+  },
+  "font": "pinned full Arial regular; actual glyph outlines must be nonempty",
+  "all_backgrounds": "transparent",
+  "background_grids": false,
+  "dashed_outlines": false,
+  "new_inferential_tests": false,
+  "no_model_fits_or_subsampling": true,
+  "analysis_started": false
+}

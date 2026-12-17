@@ -1,0 +1,37 @@
+study	n_libraries	disease_category	n_categories	mean_documentation_percent	annotation_rank	row_color
+Cillo et al. 2020	26	Cancer	1	88.14102564102564	0	#1F77B4
+Mair et al. 2022	16	Cancer	2	79.42708333333333	0	#1F77B4
+Jenkins et al. 2025	12	Cancer	1	75.34722222222221	0	#1F77B4
+Zenga et al. 2025	4	Cancer	1	72.39583333333333	0	#1F77B4
+Chung et al. 2023	3	Cancer	1	72.22222222222221	0	#1F77B4
+Choi et al. 2023	10	Cancer	1	71.45833333333333	0	#1F77B4
+Puram et al. 2023	12	Cancer	1	71.00694444444444	0	#1F77B4
+Chu et al. 2023	17	Cancer	1	68.87254901960785	0	#1F77B4
+Hu et al. 2022	16	Cancer	2	68.75	0	#1F77B4
+Cha et al. 2025	26	Cancer	1	67.1474358974359	0	#1F77B4
+Chen et al. 2023	3	Cancer	1	66.66666666666667	0	#1F77B4
+Li et al. 2025	4	Cancer	1	66.66666666666667	0	#1F77B4
+Zhou et al. 2023	1	Cancer	1	66.66666666666667	0	#1F77B4
+Feng et al. 2023	1	Cancer	1	64.58333333333333	0	#1F77B4
+Peng et al. 2021	6	Cancer	1	64.58333333333333	0	#1F77B4
+Nayar et al. 2025	13	Autoimmune	2	66.66666666666667	1	#AEC7E8
+Duan et al. 2024	2	Autoimmune	1	64.58333333333333	1	#AEC7E8
+Kuang et al. 2025	4	Autoimmune	1	64.58333333333333	1	#AEC7E8
+Qing et al. 2023	5	Autoimmune	1	64.58333333333333	1	#AEC7E8
+Matuck et al. 2026	10	Autoimmune	1	60.41666666666666	1	#AEC7E8
+Opasawatchai et al. 2022	3	Infectious Disease	1	77.08333333333333	2	#FF7F0E
+King et al. 2021	10	Infectious Disease	1	75.0	2	#FF7F0E
+Massoni-Badosa et al. 2024	27	Infectious Disease	1	75.0	2	#FF7F0E
+Balic et al. 2023	5	Infectious Disease	1	72.91666666666667	2	#FF7F0E
+Lin et al. 2021	3	Infectious Disease	1	64.58333333333333	2	#FF7F0E
+Lv et al. 2024	2	Infectious Disease	1	64.58333333333333	2	#FF7F0E
+Wu et al. 2025	3	Infectious Disease	1	64.58333333333333	2	#FF7F0E
+Zhu et al. 2023	3	Infectious Disease	1	64.58333333333333	2	#FF7F0E
+Huang et al. 2021	9	Chronic Inflammatory Disease	1	74.53703703703702	3	#FFBB78
+Li et al. 2023	4	Chronic Inflammatory Disease	1	70.83333333333333	3	#FFBB78
+Williams et al. 2021	8	Chronic Inflammatory Disease	1	70.83333333333333	3	#FFBB78
+Caetano et al. 2021	2	Chronic Inflammatory Disease	1	68.75	3	#FFBB78
+Milne	15	Other	2	68.75	4	#2CA02C
+Dong et al. 2024	8	Other	1	66.66666666666667	4	#2CA02C
+Wang et al. 2024	1	Other	1	66.66666666666667	4	#2CA02C
+Xu et al. 2025	3	Other	1	66.66666666666667	4	#2CA02C

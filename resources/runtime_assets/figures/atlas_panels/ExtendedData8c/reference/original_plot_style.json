@@ -1,0 +1,99 @@
+{
+  "HEALTHY_LABEL": "Healthy filtered old n=113",
+  "DISEASE_ORDER": [
+    "Healthy filtered old n=113",
+    "Leukoplakia",
+    "OLP",
+    "OSF",
+    "OSCC",
+    "OPSCC",
+    "Pemphigoid",
+    "Pemphigus",
+    "Gingivitis",
+    "Periodontitis",
+    "Apical perio."
+  ],
+  "PALETTE": {
+    "Healthy filtered old n=113": "#3B3B3B",
+    "Leukoplakia": "#D7A22A",
+    "OLP": "#5B4BA8",
+    "OSF": "#B85C38",
+    "OSCC": "#E64B35",
+    "OPSCC": "#8B1E5A",
+    "Pemphigoid": "#2B8CBE",
+    "Pemphigus": "#E377C2",
+    "Gingivitis": "#1B9E77",
+    "Periodontitis": "#66A61E",
+    "Apical perio.": "#56B4E9"
+  },
+  "SHORT": {
+    "Healthy filtered old n=113": "Healthy",
+    "Leukoplakia": "Leuko",
+    "Periodontitis": "PD",
+    "Apical perio.": "Apical PD",
+    "Pemphigoid": "Pemphig"
+  },
+  "LABEL_DATA_OFFSETS": {
+    "Leukoplakia": [
+      -0.012,
+      0.01
+    ],
+    "OLP": [
+      -0.012,
+      0.012
+    ],
+    "OSF": [
+      -0.012,
+      0.006
+    ],
+    "OSCC": [
+      0.01,
+      -0.012
+    ],
+    "OPSCC": [
+      -0.013,
+      0.013
+    ],
+    "Pemphigoid": [
+      0.011,
+      -0.011
+    ],
+    "Pemphigus": [
+      0.009,
+      0.011
+    ],
+    "Gingivitis": [
+      0.01,
+      0.005
+    ],
+    "Periodontitis": [
+      -0.012,
+      -0.011
+    ],
+    "Apical perio.": [
+      0.008,
+      -0.013
+    ],
+    "Healthy filtered old n=113": [
+      -0.01,
+      -0.01
+    ]
+  },
+  "submitted_canvas_pt": [
+    384.3160095214844,
+    348.3240051269531
+  ],
+  "source_canvas_inches": [
+    5.65,
+    5.15
+  ],
+  "submitted_axes_bounds_pt": [
+    38.41,
+    15.284698486328125,
+    382.156,
+    315.6326904296875
+  ],
+  "submitted_quadrant_annotations": false,
+  "current_healthy_label": "Healthy",
+  "current_display_policy": "Exact original sample IDs; native CD8 parent; original sorted-inclusive cohort; old healthy roster retained without replacement."
+}

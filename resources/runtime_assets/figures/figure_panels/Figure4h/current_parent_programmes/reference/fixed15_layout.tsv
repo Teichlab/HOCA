@@ -1,0 +1,16 @@
+gene_order	gene	historical_direction_group	row_class	function_short	original_y_pt
+1	SPARC	Up	Vascular regulation	matricellular activation	18.76000928878784
+2	SERPINE1	Up	Vascular regulation	PAI-1 / TGF-beta axis	43.709991455078125
+3	COL18A1	Up	Vascular regulation	endostatin precursor	68.67001342773438
+4	COL1A1	Up	ECM remodeling	fibrillar collagen	93.62499237060548
+5	COL3A1	Up	ECM remodeling	fibrillar collagen	118.57998657226562
+6	POSTN	Up	ECM remodeling	profibrotic matrix	143.53499603271484
+7	LOXL2	Up	ECM remodeling	collagen cross-linking	168.49000549316406
+8	PXDN	Up	ECM remodeling	matrix cross-linking	193.4499969482422
+9	NID2	Up	ECM remodeling	basement membrane	218.3999938964844
+10	IGFBP5	Down	Homeostatic/trophic loss	IGF / ECM signaling	249.5
+11	CXCL12	Down	Homeostatic/trophic loss	perivascular chemokine	274.45001220703125
+12	TIMP3	Down	Homeostatic/trophic loss	MMP restraint	299.4100036621094
+13	FGF7	Down	Homeostatic/trophic loss	epithelial trophic support	324.364990234375
+14	ITIH5	Down	Homeostatic/trophic loss	matrix stabilization	349.32000732421875
+15	PDK4	Down	Homeostatic/trophic loss	metabolic adaptation	374.2799987792969

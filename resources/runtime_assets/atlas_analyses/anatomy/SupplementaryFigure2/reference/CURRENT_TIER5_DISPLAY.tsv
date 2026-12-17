@@ -1,0 +1,32 @@
+tier_5	original_tissue	short_display	current_site_order	color	mapping_basis	display_order	display_label
+Gingival Mucosa	Gingival Mucosa	Gingival mucosa	0	#9E5C52	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	0	Gingival Mucosa
+Periodontal Ligament (PDL)	Periodontium	Periodontal ligament	1	#B7845A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	1	"Periodontal Ligament
+(PDL)"
+Buccal Mucosa	Buccal Mucosa	Buccal mucosa	2	#C8846A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	2	Buccal Mucosa
+Labial Mucosa	Labial Mucosa	Labial mucosa	3	#D49A7A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	3	Labial Mucosa
+Lateral Tongue Mucosa	Tongue	Lateral tongue	4	#9B7A4A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	4	"Lateral Tongue
+Mucosa"
+Posterior Tongue Mucosa	Tongue	Posterior tongue	5	#9B7A4A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	5	"Posterior Tongue
+Mucosa"
+Circumvallate Papillae	Papillae	Circumvallate papillae	6	#B9A05A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	6	"Circumvallate
+Papillae"
+Filiform Papillae	Papillae	Filiform papillae	7	#B9A05A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	7	Filiform Papillae
+Hard Palatal Mucosa	Hard Palate	Hard palate	8	#8B9E62	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	8	"Hard Palatal
+Mucosa"
+Soft Palatal Mucosa	Soft Palate	Soft palate	9	#A8B978	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	9	"Soft Palatal
+Mucosa"
+Oropharyngeal Mucosa	Oropharynx	Oropharynx	10	#6D8FA8	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	10	"Oropharyngeal
+Mucosa"
+Lower Laryngopharyngeal Mucosa	Hypopharynx	Lower laryngopharynx	11	#56788F	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	11	"Lower Laryngopharyngeal
+Mucosa"
+Palatine Tonsil	Tonsil	Tonsil	12	#6B68A8	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	12	Palatine Tonsil
+Dental Pulp	Dental Pulp	Dental pulp	13	#50A4A5	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	13	Dental Pulp
+Apical Papilla	Apical Papilla	Apical Papilla	14	#6BAF8A	Exact current Tier5 matches original submitted anatomical slot	14	Apical Papilla
+Dental Follicle	Dental Follicle	Dental Follicle	15	#8BBF68	Exact current Tier5 matches original submitted anatomical slot	15	Dental Follicle
+Parotid Gland	Parotid Gland	Parotid gland	14	#5A8F5C	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	16	Parotid Gland
+Submandibular Gland	Submandibular Gland	Submandibular gland	15	#7AA75C	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	17	"Submandibular
+Gland"
+Sublingual Gland	Submandibular Gland	Sublingual gland	16	#639B6D	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	18	"Sublingual
+Gland"
+Labial Minor SGs	Labial Minor Salivary Gland	Labial minor salivary	16	#9BBE71	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	19	Labial Minor SGs
+Lingual Minor SGs	Lingual Minor Salivary Gland	Lingual minor salivary	17	#AFA45A	explicit anatomical name correspondence; current Tier5 and native cell labels retained separately	20	Lingual Minor SGs

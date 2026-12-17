@@ -1,0 +1,106 @@
+{
+  "project": "HOCA",
+  "query_cells": 39393,
+  "sample_libraries": 8,
+  "manual_coarse_labels": 14,
+  "manual_fine_labels": 63,
+  "unmerged_manual_LEC_cells": 10,
+  "prediction_LEC_cells": 12,
+  "representations": "ORACLE CLS512, six fixed embedding baselines and native BBKNN graph",
+  "normalization": "L2 before cosine evaluation distances",
+  "evaluation_graph": {
+    "n_neighbors": 15,
+    "metric": "cosine",
+    "CPU": "Scanpy PyNNDescent",
+    "BBKNN": "original native graph retained"
+  },
+  "display_parameters": {
+    "n_neighbors": 30,
+    "min_dist": 1.0,
+    "spread": 1.0,
+    "init_pos": "spectral",
+    "maxiter": 200,
+    "metric": "euclidean",
+    "normalization": "none",
+    "random_state": 100,
+    "transformer": "pynndescent"
+  },
+  "LISI": {
+    "graph_shortest_path_neighbors": 90,
+    "perplexity": 30,
+    "scale": "(1/Simpson-1)/7",
+    "summary": "median on common reachable cells",
+    "backend": "scIB graph paths; scib_metrics.compute_simpson_index float64"
+  },
+  "graph_purity": "Within-row affinity-weighted same-CellTypist-Level4-label proportion; equal mean across eight libraries",
+  "label_preservation": "Within-library exact cosine kNN15/kNN50 and eligible-label silhouette; CellTypist Level3/Level4 held fixed",
+  "paired_tests": "Seven verified donors; exact signed-rank sign enumeration; BH over six main tests or 36 supplementary comparisons",
+  "style": {
+    "colors": {
+      "PCA_HVG": "#9e9e9e",
+      "Harmony_PCA": "#74a9cf",
+      "Scanorama": "#9ecae1",
+      "Seurat_RPCA": "#bcbddc",
+      "scVI": "#fdae6b",
+      "public_scGPT": "#9c9ede",
+      "BBKNN_graph": "#74c476",
+      "ORACLE": "#393b79"
+    },
+    "font": "Arial",
+    "transparent": true,
+    "grid": false
+  },
+  "display_names": {
+    "PCA_HVG": "PCA",
+    "Harmony_PCA": "Harmony",
+    "Scanorama": "Scanorama",
+    "Seurat_RPCA": "Seurat RPCA",
+    "scVI": "scVI",
+    "public_scGPT": "scGPT",
+    "BBKNN_graph": "BBKNN",
+    "ORACLE": "ORACLE"
+  },
+  "canvas_pt": [
+    328.7037353515625,
+    296.3921203613281
+  ],
+  "method_sources": [
+    "https://scib.readthedocs.io/en/v1.1.7/api/scib.metrics.ilisi_graph.html",
+    "https://github.com/theislab/scib/tree/v1.1.7/scib/knn_graph",
+    "https://scib-metrics.readthedocs.io/en/stable/generated/scib_metrics.utils.compute_simpson_index.html"
+  ],
+  "seed": 100,
+  "identity_label_source": "Frozen CellTypist expression-derived assignments, shared across every representation",
+  "identity_label_columns": [
+    "CellTypist_celltype_level3",
+    "CellTypist_celltype_level4"
+  ],
+  "identity_types_observed": {
+    "Level3": 36,
+    "Level4": 110
+  },
+  "identity_labels_sha256": "86c9ad8a0daef0172c44dff1d54eb289e493c8f2d7e085327592a591a916a386",
+  "display_does_not_define_evaluation_metrics": true,
+  "BBKNN_display": {
+    "input": "original PCA50",
+    "batch_key": "sample_id",
+    "libraries": 8,
+    "neighbors_within_batch": 4,
+    "candidate_neighbors": 32,
+    "metric": "euclidean",
+    "normalization": "none",
+    "evaluation_graph": "frozen original native BBKNN graph"
+  },
+  "display_normalization": "without additional normalization of the registered representation",
+  "endothelial_main_viewport": {
+    "scope": "original manual vascular endothelial identities and all original manual lymphatic endothelial identities",
+    "vascular_coordinate_quantiles": [
+      0.005,
+      0.995
+    ],
+    "include_all_original_lymphatic_cells": true,
+    "square_padding_fraction": 0.08,
+    "global_inset": "all PI cells and all predicted endothelial cells",
+    "cropping_role": "display limits only; all cells remain in the analysis"
+  }
+}

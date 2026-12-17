@@ -1,0 +1,21 @@
+parent_level3	colour_hex	label_colour_hex	policy
+NK cell	#6b6ecf	#424480	historical semantic colour unchanged
+Suprabasal epithelium	#ad494a	#6b2d2e	historical semantic colour unchanged
+Macrophage	#d6616b	#853c42	historical semantic colour unchanged
+Pericyte	#637939	#3d4b23	historical semantic colour unchanged
+Venous endothelial cell	#5254a3	#333465	historical semantic colour unchanged
+Plasma cell	#8ca252	#576433	historical semantic colour unchanged
+Regulatory T cell	#7b4173	#4c2847	historical semantic colour unchanged
+Non-pulp stroma	#b5cf6b	#708042	historical semantic colour unchanged
+CD4 T cell	#a55194	#66325c	historical semantic colour unchanged
+Follicular helper T cell	#843c39	#522523	historical semantic colour unchanged
+Junctional epithelium	#b59a72	#705f47	small related palette extension for current native parent
+Basal epithelium	#8c6d31	#57441e	historical semantic colour unchanged
+Dendritic cell	#e7ba52	#8f7333	historical semantic colour unchanged
+CD8 T cell	#393b79	#23254b	historical semantic colour unchanged
+Mature B cell	#8c6d9c	#574461	small related palette extension for current native parent
+Acinar epithelium	#BD9E39	#756223	small related epithelial palette extension
+Ductal epithelium	#CEB26E	#806E44	small related epithelial palette extension
+Memory B cell	#CE6DBD	#804475	small related B-cell palette extension
+GC B cell	#DE9ED6	#8A6285	small related B-cell palette extension
+Naive B cell	#B59AC4	#705F79	Small extension of the existing B-cell purple family for a newly selected native parent

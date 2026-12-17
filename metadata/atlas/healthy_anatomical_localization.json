@@ -1,0 +1,24 @@
+{
+  "source_bytes": 3259307921,
+  "source_sha256": "2c6c1d3f9b3420120b3ef90f583c2c91617c1ee91617ec3c2d122526fcd8a440",
+  "neighbour_cache_sha256": "557a23f989f26dac4e22b237ec2013d28d7ea9a244bcda7812dda4417699def9",
+  "protected_logical_hashes": {
+    "sample_id": "f5471a0fdd5182a787947bf2eb296f7a73dbb637f9f740ff96f8ede65796168e",
+    "study": "016946ad5c44ffbb6d5f119bb1e3fac3007744bbb88ee213266fae34ba88c396",
+    "dataset_name": "50b1f7d0e0098ec13e2eb5f9ebf651c69487e4b782ea56ac9e12a2e22f640bba",
+    "celltype_level1": "1abaafa8b3f4b78e353ab31e18771c37f83cb5787ff067164652df5bbe247d00",
+    "celltype_level2": "59cb27ff7137641ea7271b68b9962a8abcfc4d7e7e30e412d8f9fbb3cd4996f7",
+    "celltype_level3": "ff7453717b94e2f8644918571dbdaf583cd25f825f180ac8ddb1affd115504d6",
+    "celltype_level4": "e97a09c3aa44ebe3e426ba5dab7eb654fdd5131422ef5f0aa70ab81f484ca470",
+    "tier_1": "1cbdac36dcc474a7360e92988277383d739e77e3c0be5f004156a24a9cf9eefa",
+    "tier_2": "47a82c1d33455b67b70271757f203d6aced591008b7d7a9ec7a8cce380117c7e",
+    "tier_3": "5d1ef40894ad8c2a8a821002b5da524c28569b674feb2842dee6eeb8073d2109",
+    "tier_4": "e46adf5778f42dd205af23476d5ba69bb7732e2e50bb260e6a862da534484acb",
+    "tier_5": "f42c6d958ef0ffdd700613a6cfddf269680f7974bd7d0c2491f0f52c0a1f007a",
+    "cell_id": "a440dc69b0d4b620066f521bd1437030b1d28780f673d61bb88f2bc54399e563",
+    "X_umap": "392d497e329b27413a4bb5e13d02496ec1451d41332e01ba42fb7507f4ab8576"
+  },
+  "missing_token_normalization": {
+    "Not reported": "not_reported"
+  }
+}

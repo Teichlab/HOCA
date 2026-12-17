@@ -1,0 +1,916 @@
+sample_id	celltype_level4	cells
+481TC	Pericyte	72
+481TC	Pericyte CCL19/TM4SF1+	6
+481TC	Pericyte SPARC+	83
+481TC	Vascular smooth muscle cell	33
+482NC	Pericyte	54
+482NC	Pericyte CCL19/TM4SF1+	2
+482NC	Pericyte SPARC+	8
+482NC	Vascular smooth muscle cell	50
+482TC	Pericyte	8
+482TC	Pericyte CCL19/TM4SF1+	1
+482TC	Pericyte SPARC+	8
+482TC	Vascular smooth muscle cell	1
+483NC	Pericyte	22
+483NC	Pericyte CCL19/TM4SF1+	3
+483NC	Pericyte SPARC+	3
+483NC	Vascular smooth muscle cell	15
+483TC	Pericyte	14
+483TC	Pericyte SPARC+	9
+483TC	Vascular smooth muscle cell	3
+485T	Pericyte	58
+485T	Pericyte CCL19/TM4SF1+	4
+485T	Pericyte SPARC+	31
+485T	Vascular smooth muscle cell	39
+487TC	Pericyte	14
+487TC	Pericyte SPARC+	67
+487TC	Vascular smooth muscle cell	4
+488N	Pericyte	71
+488N	Pericyte CCL19/TM4SF1+	3
+488N	Pericyte SPARC+	6
+488N	Vascular smooth muscle cell	29
+488T	Pericyte	22
+488T	Pericyte CCL19/TM4SF1+	3
+488T	Pericyte SPARC+	2
+488T	Vascular smooth muscle cell	3
+489N	Pericyte	82
+489N	Pericyte CCL19/TM4SF1+	6
+489N	Pericyte SPARC+	2
+489N	Vascular smooth muscle cell	68
+489T	Pericyte	13
+489T	Pericyte SPARC+	67
+489T	Vascular smooth muscle cell	5
+490N	Pericyte	67
+490N	Pericyte CCL19/TM4SF1+	2
+490N	Pericyte SPARC+	14
+490N	Vascular smooth muscle cell	72
+490T	Pericyte	5
+490T	Pericyte SPARC+	8
+490T	Vascular smooth muscle cell	2
+492N	Pericyte	16
+492N	Pericyte SPARC+	2
+492N	Vascular smooth muscle cell	10
+492T	Pericyte	18
+492T	Pericyte CCL19/TM4SF1+	1
+492T	Pericyte SPARC+	22
+492T	Vascular smooth muscle cell	2
+494N	Pericyte	11
+494N	Pericyte CCL19/TM4SF1+	1
+494N	Pericyte SPARC+	3
+494N	Vascular smooth muscle cell	21
+494T	Pericyte	7
+494T	Pericyte SPARC+	33
+494T	Vascular smooth muscle cell	1
+ATL_01	Pericyte	1
+ATL_01	Pericyte SPARC+	1
+ATL_01	Vascular smooth muscle cell	1
+ATL_02	Vascular smooth muscle cell	13
+ATL_03	Vascular smooth muscle cell	7
+ERS6955089	Pericyte	413
+ERS6955089	Pericyte CCL19/TM4SF1+	4
+ERS6955089	Pericyte SPARC+	3
+ERS6955089	Vascular smooth muscle cell	579
+ERS6955090	Pericyte	347
+ERS6955090	Pericyte SPARC+	1
+ERS6955090	Vascular smooth muscle cell	637
+GSM4365601	Pericyte	28
+GSM4365601	Pericyte SPARC+	2
+GSM4365601	Vascular smooth muscle cell	12
+GSM4365602	Pericyte	183
+GSM4365602	Pericyte SPARC+	1
+GSM4365602	Vascular smooth muscle cell	306
+GSM4365603	Pericyte	48
+GSM4365603	Vascular smooth muscle cell	30
+GSM4365607	Pericyte	299
+GSM4365607	Pericyte CCL19/TM4SF1+	2
+GSM4365607	Vascular smooth muscle cell	260
+GSM4365608	Pericyte	347
+GSM4365608	Vascular smooth muscle cell	526
+GSM4365609	Pericyte	991
+GSM4365609	Pericyte CCL19/TM4SF1+	11
+GSM4365609	Pericyte SPARC+	5
+GSM4365609	Vascular smooth muscle cell	1027
+GSM4365610	Pericyte	446
+GSM4365610	Pericyte CCL19/TM4SF1+	1
+GSM4365610	Pericyte SPARC+	1
+GSM4365610	Vascular smooth muscle cell	405
+GSM4600896	Pericyte	15
+GSM4600896	Pericyte SPARC+	4
+GSM4600896	Vascular smooth muscle cell	9
+GSM4600897	Pericyte	92
+GSM4600897	Pericyte CCL19/TM4SF1+	1
+GSM4600897	Pericyte SPARC+	6
+GSM4600897	Vascular smooth muscle cell	264
+GSM4600898	Pericyte	28
+GSM4600898	Pericyte CCL19/TM4SF1+	1
+GSM4600898	Pericyte SPARC+	11
+GSM4600898	Vascular smooth muscle cell	12
+GSM4600899	Pericyte	4
+GSM4600899	Pericyte SPARC+	3
+GSM4904134	Pericyte	34
+GSM4904134	Pericyte CCL19/TM4SF1+	1
+GSM4904134	Pericyte SPARC+	16
+GSM4904134	Vascular smooth muscle cell	51
+GSM4904135	Pericyte	36
+GSM4904135	Pericyte CCL19/TM4SF1+	1
+GSM4904135	Pericyte SPARC+	2
+GSM4904135	Vascular smooth muscle cell	45
+GSM4904136	Pericyte	103
+GSM4904136	Pericyte CCL19/TM4SF1+	1
+GSM4904136	Vascular smooth muscle cell	79
+GSM4904137	Pericyte	50
+GSM4904137	Pericyte SPARC+	43
+GSM4904137	Vascular smooth muscle cell	55
+GSM4904138	Pericyte	59
+GSM4904138	Pericyte CCL19/TM4SF1+	1
+GSM4904138	Vascular smooth muscle cell	32
+GSM4998457	Pericyte	482
+GSM4998457	Pericyte CCL19/TM4SF1+	4
+GSM4998457	Vascular smooth muscle cell	469
+GSM4998458	Pericyte	747
+GSM4998458	Pericyte CCL19/TM4SF1+	7
+GSM4998458	Vascular smooth muscle cell	827
+GSM4998459	Pericyte	438
+GSM4998459	Pericyte CCL19/TM4SF1+	3
+GSM4998459	Pericyte SPARC+	1
+GSM4998459	Vascular smooth muscle cell	686
+GSM4998460	Pericyte	117
+GSM4998460	Vascular smooth muscle cell	34
+GSM4998461	Pericyte	145
+GSM4998461	Pericyte CCL19/TM4SF1+	1
+GSM4998461	Vascular smooth muscle cell	93
+GSM5005043	Pericyte	10
+GSM5005043	Pericyte CCL19/TM4SF1+	3
+GSM5005043	Vascular smooth muscle cell	65
+GSM5005044	Pericyte	7
+GSM5005044	Vascular smooth muscle cell	72
+GSM5005045	Pericyte	15
+GSM5005045	Pericyte CCL19/TM4SF1+	1
+GSM5005045	Pericyte SPARC+	1
+GSM5005045	Vascular smooth muscle cell	107
+GSM5005046	Pericyte	102
+GSM5005046	Pericyte CCL19/TM4SF1+	37
+GSM5005046	Pericyte SPARC+	2
+GSM5005046	Vascular smooth muscle cell	749
+GSM5005047	Pericyte	15
+GSM5005047	Pericyte CCL19/TM4SF1+	12
+GSM5005047	Vascular smooth muscle cell	114
+GSM5005048	Pericyte	42
+GSM5005048	Pericyte SPARC+	7
+GSM5005048	Vascular smooth muscle cell	71
+GSM5005049	Pericyte	20
+GSM5005049	Pericyte SPARC+	6
+GSM5005049	Vascular smooth muscle cell	115
+GSM5005050	Pericyte	36
+GSM5005050	Pericyte CCL19/TM4SF1+	1
+GSM5005050	Pericyte SPARC+	8
+GSM5005050	Vascular smooth muscle cell	99
+GSM5005051	Pericyte	21
+GSM5005051	Pericyte SPARC+	2
+GSM5005051	Vascular smooth muscle cell	50
+GSM5005052	Pericyte	147
+GSM5005052	Pericyte CCL19/TM4SF1+	2
+GSM5005052	Pericyte SPARC+	52
+GSM5005052	Vascular smooth muscle cell	206
+GSM5005053	Pericyte	109
+GSM5005053	Pericyte CCL19/TM4SF1+	5
+GSM5005053	Pericyte SPARC+	8
+GSM5005053	Vascular smooth muscle cell	149
+GSM5005054	Pericyte	75
+GSM5005054	Pericyte CCL19/TM4SF1+	11
+GSM5005054	Pericyte SPARC+	1
+GSM5005054	Vascular smooth muscle cell	106
+GSM5005055	Pericyte	92
+GSM5005055	Pericyte CCL19/TM4SF1+	1
+GSM5005055	Pericyte SPARC+	8
+GSM5005055	Vascular smooth muscle cell	345
+GSM5005056	Pericyte	75
+GSM5005056	Pericyte CCL19/TM4SF1+	3
+GSM5005056	Pericyte SPARC+	9
+GSM5005056	Vascular smooth muscle cell	191
+GSM5005057	Pericyte	130
+GSM5005057	Pericyte SPARC+	4
+GSM5005057	Vascular smooth muscle cell	189
+GSM5005058	Pericyte	24
+GSM5005058	Pericyte SPARC+	34
+GSM5005058	Vascular smooth muscle cell	34
+GSM5005059	Pericyte	53
+GSM5005059	Pericyte CCL19/TM4SF1+	4
+GSM5005059	Pericyte SPARC+	95
+GSM5005059	Vascular smooth muscle cell	37
+GSM5005060	Pericyte	10
+GSM5005060	Pericyte CCL19/TM4SF1+	1
+GSM5005060	Pericyte SPARC+	17
+GSM5005060	Vascular smooth muscle cell	9
+GSM5005061	Pericyte	120
+GSM5005061	Pericyte CCL19/TM4SF1+	4
+GSM5005061	Pericyte SPARC+	156
+GSM5005061	Vascular smooth muscle cell	130
+GSM5005062	Pericyte	80
+GSM5005062	Pericyte CCL19/TM4SF1+	2
+GSM5005062	Pericyte SPARC+	85
+GSM5005062	Vascular smooth muscle cell	54
+GSM5177036	Vascular smooth muscle cell	95
+GSM5177037	Pericyte	106
+GSM5177037	Pericyte CCL19/TM4SF1+	46
+GSM5177037	Pericyte SPARC+	1
+GSM5177037	Vascular smooth muscle cell	505
+GSM5177038	Pericyte	43
+GSM5177038	Pericyte CCL19/TM4SF1+	151
+GSM5177038	Vascular smooth muscle cell	407
+GSM5177039	Pericyte	78
+GSM5177039	Pericyte SPARC+	3
+GSM5177039	Vascular smooth muscle cell	540
+GSM5177040	Pericyte	23
+GSM5177040	Pericyte CCL19/TM4SF1+	2
+GSM5177040	Vascular smooth muscle cell	154
+GSM5177041	Pericyte	24
+GSM5177041	Pericyte CCL19/TM4SF1+	2
+GSM5177041	Pericyte SPARC+	2
+GSM5177041	Vascular smooth muscle cell	50
+GSM5177042	Pericyte	49
+GSM5177042	Pericyte SPARC+	51
+GSM5177042	Vascular smooth muscle cell	54
+GSM5177043	Pericyte	39
+GSM5177043	Pericyte CCL19/TM4SF1+	1
+GSM5177043	Pericyte SPARC+	18
+GSM5177043	Vascular smooth muscle cell	132
+GSM5177044	Pericyte	98
+GSM5177044	Pericyte CCL19/TM4SF1+	3
+GSM5177044	Pericyte SPARC+	200
+GSM5177044	Vascular smooth muscle cell	65
+GSM5258386	Pericyte	9
+GSM5258386	Pericyte SPARC+	11
+GSM5258386	Vascular smooth muscle cell	37
+GSM5258387	Pericyte	1
+GSM5258387	Pericyte SPARC+	8
+GSM5258387	Vascular smooth muscle cell	21
+GSM5258388	Pericyte	2
+GSM5258388	Pericyte SPARC+	4
+GSM5258388	Vascular smooth muscle cell	11
+GSM5258389	Pericyte	5
+GSM5258389	Pericyte SPARC+	23
+GSM5258389	Vascular smooth muscle cell	23
+GSM5258390	Pericyte	6
+GSM5258390	Pericyte SPARC+	65
+GSM5258390	Vascular smooth muscle cell	231
+GSM5268284	Pericyte	11
+GSM5268284	Pericyte CCL19/TM4SF1+	20
+GSM5268284	Pericyte SPARC+	6
+GSM5268284	Vascular smooth muscle cell	14
+GSM5268285	Pericyte	4
+GSM5268285	Pericyte CCL19/TM4SF1+	1
+GSM5268285	Vascular smooth muscle cell	2
+GSM5268286	Pericyte	4
+GSM5268286	Vascular smooth muscle cell	12
+GSM5268287	Pericyte	9
+GSM5268287	Pericyte SPARC+	10
+GSM5268287	Vascular smooth muscle cell	8
+GSM5268288	Pericyte	12
+GSM5268288	Pericyte SPARC+	20
+GSM5268288	Vascular smooth muscle cell	14
+GSM5268289	Pericyte	7
+GSM5268289	Pericyte CCL19/TM4SF1+	1
+GSM5268289	Pericyte SPARC+	9
+GSM5268289	Vascular smooth muscle cell	2
+GSM5268290	Pericyte	6
+GSM5268290	Pericyte SPARC+	26
+GSM5268290	Vascular smooth muscle cell	7
+GSM5268292	Pericyte	7
+GSM5268292	Pericyte CCL19/TM4SF1+	4
+GSM5268292	Pericyte SPARC+	20
+GSM5268292	Vascular smooth muscle cell	3
+GSM5268293	Pericyte	7
+GSM5268293	Pericyte CCL19/TM4SF1+	1
+GSM5268293	Pericyte SPARC+	13
+GSM5268293	Vascular smooth muscle cell	3
+GSM5268294	Pericyte	7
+GSM5268294	Pericyte SPARC+	9
+GSM5268294	Vascular smooth muscle cell	7
+GSM5268295	Pericyte	6
+GSM5268295	Pericyte SPARC+	67
+GSM5268295	Vascular smooth muscle cell	3
+GSM5268297	Pericyte	9
+GSM5268297	Pericyte SPARC+	33
+GSM5268297	Vascular smooth muscle cell	2
+GSM5268298	Pericyte	4
+GSM5268298	Pericyte CCL19/TM4SF1+	1
+GSM5268298	Pericyte SPARC+	17
+GSM5268298	Vascular smooth muscle cell	2
+GSM5268299	Pericyte	9
+GSM5268299	Pericyte CCL19/TM4SF1+	1
+GSM5268299	Pericyte SPARC+	19
+GSM5268299	Vascular smooth muscle cell	7
+GSM5268300	Pericyte	5
+GSM5268300	Pericyte SPARC+	7
+GSM5268300	Vascular smooth muscle cell	8
+GSM5268301	Pericyte	1
+GSM5268301	Pericyte CCL19/TM4SF1+	3
+GSM5268301	Pericyte SPARC+	3
+GSM5268301	Vascular smooth muscle cell	8
+GSM5464615	Pericyte	124
+GSM5464615	Pericyte CCL19/TM4SF1+	23
+GSM5464615	Vascular smooth muscle cell	114
+GSM5464616	Pericyte	19
+GSM5464616	Pericyte CCL19/TM4SF1+	3
+GSM5464616	Vascular smooth muscle cell	57
+GSM5464617	Pericyte	53
+GSM5464617	Pericyte CCL19/TM4SF1+	19
+GSM5464617	Vascular smooth muscle cell	74
+GSM5464618	Pericyte	26
+GSM5464618	Pericyte CCL19/TM4SF1+	7
+GSM5464618	Vascular smooth muscle cell	82
+GSM5509264	Pericyte	614
+GSM5509264	Pericyte CCL19/TM4SF1+	34
+GSM5509264	Pericyte SPARC+	331
+GSM5509264	Vascular smooth muscle cell	411
+GSM5509265	Pericyte	112
+GSM5509265	Pericyte CCL19/TM4SF1+	11
+GSM5509265	Pericyte SPARC+	74
+GSM5509265	Vascular smooth muscle cell	68
+GSM5509266	Pericyte	117
+GSM5509266	Pericyte CCL19/TM4SF1+	14
+GSM5509266	Pericyte SPARC+	69
+GSM5509266	Vascular smooth muscle cell	67
+GSM5514355	Pericyte	2
+GSM5514355	Pericyte SPARC+	1
+GSM5514359	Pericyte	1
+GSM5514359	Pericyte SPARC+	1
+GSM5514360	Pericyte CCL19/TM4SF1+	1
+GSM5514360	Pericyte SPARC+	1
+GSM5514360	Vascular smooth muscle cell	2
+GSM5514361	Pericyte	1
+GSM5514361	Pericyte SPARC+	1
+GSM5514363	Pericyte	3
+GSM5514363	Pericyte SPARC+	8
+GSM5514363	Vascular smooth muscle cell	1
+GSM5514367	Pericyte SPARC+	1
+GSM5514369	Pericyte	1
+GSM5514370	Pericyte	1
+GSM5514375	Pericyte	14
+GSM5514375	Pericyte CCL19/TM4SF1+	10
+GSM5514375	Vascular smooth muscle cell	25
+GSM5514376	Pericyte	5
+GSM5514376	Vascular smooth muscle cell	47
+GSM5514377	Pericyte	8
+GSM5514377	Vascular smooth muscle cell	12
+GSM5514378	Pericyte	20
+GSM5514378	Vascular smooth muscle cell	3
+GSM5514379	Pericyte SPARC+	1
+GSM5514379	Vascular smooth muscle cell	182
+GSM5514381	Pericyte	2
+GSM5514381	Pericyte CCL19/TM4SF1+	1
+GSM5514381	Vascular smooth muscle cell	17
+GSM5514382	Pericyte	5
+GSM5514382	Pericyte CCL19/TM4SF1+	4
+GSM5514382	Vascular smooth muscle cell	4
+GSM5514383	Pericyte	2
+GSM5514383	Pericyte CCL19/TM4SF1+	1
+GSM5514383	Vascular smooth muscle cell	2
+GSM5525391	Pericyte	2
+GSM5525391	Pericyte SPARC+	9
+GSM5525391	Vascular smooth muscle cell	9
+GSM5525394	Pericyte	4
+GSM5525394	Pericyte SPARC+	12
+GSM5525394	Vascular smooth muscle cell	8
+GSM5525397	Pericyte	38
+GSM5525397	Pericyte CCL19/TM4SF1+	9
+GSM5525397	Pericyte SPARC+	61
+GSM5525397	Vascular smooth muscle cell	96
+GSM5525398	Pericyte	182
+GSM5525398	Pericyte CCL19/TM4SF1+	21
+GSM5525398	Pericyte SPARC+	372
+GSM5525398	Vascular smooth muscle cell	115
+GSM5525399	Pericyte	1
+GSM5525399	Pericyte SPARC+	2
+GSM5525399	Vascular smooth muscle cell	1
+GSM5525402	Pericyte	74
+GSM5525402	Pericyte CCL19/TM4SF1+	1
+GSM5525402	Pericyte SPARC+	57
+GSM5525402	Vascular smooth muscle cell	229
+GSM5525403	Pericyte	51
+GSM5525403	Pericyte CCL19/TM4SF1+	1
+GSM5525403	Pericyte SPARC+	81
+GSM5525403	Vascular smooth muscle cell	79
+GSM5525404	Pericyte	184
+GSM5525404	Pericyte CCL19/TM4SF1+	8
+GSM5525404	Pericyte SPARC+	270
+GSM5525404	Vascular smooth muscle cell	386
+GSM5525405	Pericyte	128
+GSM5525405	Pericyte CCL19/TM4SF1+	13
+GSM5525405	Pericyte SPARC+	102
+GSM5525405	Vascular smooth muscle cell	123
+GSM5525406	Pericyte	10
+GSM5525406	Pericyte CCL19/TM4SF1+	1
+GSM5525406	Pericyte SPARC+	14
+GSM5525406	Vascular smooth muscle cell	59
+GSM5525407	Pericyte	53
+GSM5525407	Pericyte CCL19/TM4SF1+	15
+GSM5525407	Pericyte SPARC+	6
+GSM5525407	Vascular smooth muscle cell	119
+GSM5525408	Pericyte	11
+GSM5525408	Pericyte CCL19/TM4SF1+	1
+GSM5525408	Pericyte SPARC+	44
+GSM5525408	Vascular smooth muscle cell	17
+GSM5525409	Pericyte	5
+GSM5525409	Pericyte CCL19/TM4SF1+	3
+GSM5525409	Pericyte SPARC+	2
+GSM5525409	Vascular smooth muscle cell	15
+GSM5525410	Pericyte	107
+GSM5525410	Pericyte CCL19/TM4SF1+	2
+GSM5525410	Pericyte SPARC+	144
+GSM5525410	Vascular smooth muscle cell	72
+GSM5608427	Pericyte	21
+GSM5608427	Vascular smooth muscle cell	32
+GSM5608428	Pericyte	18
+GSM5608428	Pericyte CCL19/TM4SF1+	4
+GSM5608428	Pericyte SPARC+	5
+GSM5608428	Vascular smooth muscle cell	20
+GSM5608429	Pericyte	48
+GSM5608429	Pericyte CCL19/TM4SF1+	1
+GSM5608429	Pericyte SPARC+	2
+GSM5608429	Vascular smooth muscle cell	35
+GSM5608430	Pericyte	37
+GSM5608430	Pericyte CCL19/TM4SF1+	1
+GSM5608430	Pericyte SPARC+	1
+GSM5608430	Vascular smooth muscle cell	30
+GSM5627944	Pericyte	17
+GSM5627944	Pericyte SPARC+	27
+GSM5627944	Vascular smooth muscle cell	7
+GSM5678434	Pericyte	11
+GSM5678434	Pericyte SPARC+	35
+GSM5678434	Vascular smooth muscle cell	1
+GSM5678435	Pericyte	6
+GSM5678435	Pericyte SPARC+	43
+GSM5683602	Vascular smooth muscle cell	3
+GSM5928092	Pericyte	483
+GSM5928092	Pericyte CCL19/TM4SF1+	21
+GSM5928092	Pericyte SPARC+	510
+GSM5928092	Vascular smooth muscle cell	347
+GSM5928093	Pericyte	124
+GSM5928093	Pericyte CCL19/TM4SF1+	5
+GSM5928093	Pericyte SPARC+	103
+GSM5928093	Vascular smooth muscle cell	75
+GSM5965738	Pericyte	41
+GSM5965738	Pericyte CCL19/TM4SF1+	12
+GSM5965738	Vascular smooth muscle cell	31
+GSM5965739	Pericyte	16
+GSM5965739	Pericyte CCL19/TM4SF1+	2
+GSM5965739	Vascular smooth muscle cell	13
+GSM6290648	Pericyte	227
+GSM6290648	Pericyte CCL19/TM4SF1+	2
+GSM6290648	Pericyte SPARC+	185
+GSM6290648	Vascular smooth muscle cell	308
+GSM6290649	Pericyte	673
+GSM6290649	Pericyte CCL19/TM4SF1+	14
+GSM6290649	Pericyte SPARC+	368
+GSM6290649	Vascular smooth muscle cell	348
+GSM6290650	Pericyte	173
+GSM6290650	Pericyte CCL19/TM4SF1+	2
+GSM6290650	Pericyte SPARC+	93
+GSM6290650	Vascular smooth muscle cell	198
+GSM6481637	Pericyte	68
+GSM6481637	Pericyte CCL19/TM4SF1+	7
+GSM6481637	Vascular smooth muscle cell	733
+GSM6481638	Pericyte	17
+GSM6481638	Pericyte CCL19/TM4SF1+	9
+GSM6481638	Pericyte SPARC+	28
+GSM6481638	Vascular smooth muscle cell	172
+GSM6481639	Pericyte	21
+GSM6481639	Pericyte CCL19/TM4SF1+	8
+GSM6481639	Pericyte SPARC+	15
+GSM6481639	Vascular smooth muscle cell	163
+GSM6481640	Pericyte	28
+GSM6481640	Pericyte CCL19/TM4SF1+	4
+GSM6481640	Pericyte SPARC+	40
+GSM6481640	Vascular smooth muscle cell	174
+GSM6481641	Pericyte	16
+GSM6481641	Pericyte CCL19/TM4SF1+	1
+GSM6481641	Pericyte SPARC+	28
+GSM6481641	Vascular smooth muscle cell	196
+GSM6481642	Pericyte	118
+GSM6481642	Pericyte CCL19/TM4SF1+	24
+GSM6481642	Pericyte SPARC+	74
+GSM6481642	Vascular smooth muscle cell	246
+GSM6704936	Pericyte	54
+GSM6704936	Pericyte CCL19/TM4SF1+	9
+GSM6704936	Pericyte SPARC+	9
+GSM6704936	Vascular smooth muscle cell	37
+GSM6704938	Pericyte	184
+GSM6704938	Pericyte CCL19/TM4SF1+	17
+GSM6704938	Vascular smooth muscle cell	235
+GSM6722289	Pericyte	39
+GSM6722289	Pericyte CCL19/TM4SF1+	8
+GSM6722289	Vascular smooth muscle cell	44
+GSM6722290	Pericyte	176
+GSM6722290	Pericyte CCL19/TM4SF1+	1
+GSM6722290	Pericyte SPARC+	345
+GSM6722290	Vascular smooth muscle cell	93
+GSM6725455	Pericyte	77
+GSM6725455	Pericyte CCL19/TM4SF1+	10
+GSM6725455	Vascular smooth muscle cell	34
+GSM6725456	Pericyte	479
+GSM6725456	Pericyte CCL19/TM4SF1+	174
+GSM6725456	Pericyte SPARC+	1
+GSM6725456	Vascular smooth muscle cell	470
+GSM7990493	Pericyte	310
+GSM7990493	Pericyte CCL19/TM4SF1+	11
+GSM7990493	Pericyte SPARC+	8
+GSM7990493	Vascular smooth muscle cell	325
+GSM7990494	Pericyte	240
+GSM7990494	Pericyte CCL19/TM4SF1+	2
+GSM7990494	Pericyte SPARC+	1
+GSM7990494	Vascular smooth muscle cell	86
+GSM7990495	Pericyte	419
+GSM7990495	Pericyte CCL19/TM4SF1+	4
+GSM7990495	Pericyte SPARC+	14
+GSM7990495	Vascular smooth muscle cell	458
+GSM7990496	Pericyte	223
+GSM7990496	Pericyte CCL19/TM4SF1+	7
+GSM7990496	Pericyte SPARC+	41
+GSM7990496	Vascular smooth muscle cell	247
+GSM7990497	Pericyte	158
+GSM7990497	Pericyte CCL19/TM4SF1+	17
+GSM7990497	Pericyte SPARC+	100
+GSM7990497	Vascular smooth muscle cell	301
+GSM8401511	Pericyte	83
+GSM8401511	Pericyte CCL19/TM4SF1+	32
+GSM8401511	Pericyte SPARC+	2
+GSM8401511	Vascular smooth muscle cell	123
+GSM8401512	Pericyte	50
+GSM8401512	Pericyte CCL19/TM4SF1+	11
+GSM8401512	Pericyte SPARC+	4
+GSM8401512	Vascular smooth muscle cell	60
+GSM8401513	Pericyte	24
+GSM8401513	Pericyte CCL19/TM4SF1+	13
+GSM8401513	Vascular smooth muscle cell	37
+GSM8401514	Pericyte	61
+GSM8401514	Pericyte CCL19/TM4SF1+	4
+GSM8401514	Vascular smooth muscle cell	122
+GSM8401515	Pericyte	55
+GSM8401515	Pericyte CCL19/TM4SF1+	24
+GSM8401515	Pericyte SPARC+	1
+GSM8401515	Vascular smooth muscle cell	117
+GSM8401516	Pericyte	60
+GSM8401516	Pericyte CCL19/TM4SF1+	14
+GSM8401516	Vascular smooth muscle cell	89
+GSM8401517	Pericyte	93
+GSM8401517	Pericyte CCL19/TM4SF1+	14
+GSM8401517	Vascular smooth muscle cell	64
+GSM8401518	Pericyte	46
+GSM8401518	Pericyte CCL19/TM4SF1+	16
+GSM8401518	Pericyte SPARC+	4
+GSM8401518	Vascular smooth muscle cell	115
+GSM8401519	Pericyte	110
+GSM8401519	Pericyte CCL19/TM4SF1+	55
+GSM8401519	Pericyte SPARC+	3
+GSM8401519	Vascular smooth muscle cell	122
+GSM8401520	Pericyte	50
+GSM8401520	Pericyte CCL19/TM4SF1+	17
+GSM8401520	Vascular smooth muscle cell	76
+GSM8401521	Pericyte	86
+GSM8401521	Pericyte CCL19/TM4SF1+	36
+GSM8401521	Pericyte SPARC+	2
+GSM8401521	Vascular smooth muscle cell	131
+GSM8401522	Pericyte	279
+GSM8401522	Pericyte CCL19/TM4SF1+	91
+GSM8401522	Pericyte SPARC+	9
+GSM8401522	Vascular smooth muscle cell	213
+GSM8401523	Pericyte	91
+GSM8401523	Pericyte CCL19/TM4SF1+	13
+GSM8401523	Vascular smooth muscle cell	122
+GSM8452929	Pericyte	84
+GSM8452929	Vascular smooth muscle cell	114
+GSM8452930	Pericyte	45
+GSM8452930	Vascular smooth muscle cell	70
+GSM8452931	Pericyte	79
+GSM8452931	Vascular smooth muscle cell	88
+GSM8452932	Pericyte	105
+GSM8452932	Vascular smooth muscle cell	141
+GSM8452933	Pericyte	49
+GSM8452933	Vascular smooth muscle cell	48
+GSM8452934	Pericyte	93
+GSM8452934	Vascular smooth muscle cell	62
+GSM8599816	Pericyte	75
+GSM8599816	Pericyte CCL19/TM4SF1+	4
+GSM8599816	Vascular smooth muscle cell	180
+GSM8599817	Pericyte	46
+GSM8599817	Pericyte CCL19/TM4SF1+	1
+GSM8599817	Pericyte SPARC+	12
+GSM8599817	Vascular smooth muscle cell	40
+GSM8599818	Pericyte	116
+GSM8599818	Pericyte CCL19/TM4SF1+	4
+GSM8599818	Pericyte SPARC+	61
+GSM8599818	Vascular smooth muscle cell	24
+GSM8608318	Pericyte SPARC+	1
+GSM8608338	Pericyte SPARC+	9
+GSM8608338	Vascular smooth muscle cell	13
+GSM8608344	Pericyte	3
+GSM8608344	Pericyte SPARC+	2
+GSM8608344	Vascular smooth muscle cell	9
+GSM8730271	Pericyte SPARC+	3
+GSM8730273	Pericyte	7
+GSM8730273	Pericyte SPARC+	14
+GSM8730273	Vascular smooth muscle cell	6
+GSM8730276	Pericyte	4
+GSM8730276	Pericyte SPARC+	23
+GSM8730276	Vascular smooth muscle cell	1
+GSM8730278	Pericyte SPARC+	12
+GSM8730280	Pericyte CCL19/TM4SF1+	1
+GSM8730280	Pericyte SPARC+	10
+GSM8730280	Vascular smooth muscle cell	2
+GSM8730282	Pericyte	1
+GSM8730282	Pericyte SPARC+	7
+GSM8730282	Vascular smooth muscle cell	1
+GSM8730285	Pericyte	3
+GSM8730285	Pericyte CCL19/TM4SF1+	3
+GSM8730285	Pericyte SPARC+	5
+GSM8730285	Vascular smooth muscle cell	25
+GSM8730287	Pericyte SPARC+	10
+GSM8730287	Vascular smooth muscle cell	1
+GSM8730291	Pericyte	1
+GSM8730293	Pericyte	4
+GSM8730293	Pericyte CCL19/TM4SF1+	3
+GSM8730293	Pericyte SPARC+	4
+GSM8730293	Vascular smooth muscle cell	8
+GSM8730295	Pericyte	7
+GSM8730295	Pericyte SPARC+	17
+GSM8730295	Vascular smooth muscle cell	5
+GSM8730297	Vascular smooth muscle cell	1
+GSM8730299	Pericyte	1
+GSM8730299	Vascular smooth muscle cell	1
+GSM8730301	Pericyte	7
+GSM8730301	Pericyte CCL19/TM4SF1+	2
+GSM8730301	Pericyte SPARC+	26
+GSM8730301	Vascular smooth muscle cell	11
+GSM8730303	Pericyte	7
+GSM8730303	Pericyte SPARC+	6
+GSM8730303	Vascular smooth muscle cell	3
+GSM8730307	Pericyte	10
+GSM8730307	Pericyte CCL19/TM4SF1+	1
+GSM8730307	Pericyte SPARC+	14
+GSM8730307	Vascular smooth muscle cell	11
+GSM8730309	Pericyte SPARC+	18
+GSM8730311	Pericyte	5
+GSM8730311	Pericyte SPARC+	9
+GSM8730311	Vascular smooth muscle cell	17
+GSM8730315	Pericyte	1
+GSM8730315	Vascular smooth muscle cell	1
+GSM8730317	Pericyte SPARC+	1
+GSM8730319	Pericyte	4
+GSM8730319	Pericyte CCL19/TM4SF1+	4
+GSM8730319	Vascular smooth muscle cell	47
+GSM8730321	Pericyte	4
+GSM8730321	Pericyte SPARC+	17
+GSM8730321	Vascular smooth muscle cell	13
+GSM8730323	Pericyte	4
+GSM8730323	Pericyte SPARC+	6
+GSM8730323	Vascular smooth muscle cell	2
+GSM8730325	Pericyte SPARC+	3
+GSM8730326	Pericyte SPARC+	4
+GSM8901041	Pericyte	25
+GSM8901041	Pericyte CCL19/TM4SF1+	2
+GSM8901041	Pericyte SPARC+	23
+GSM8901041	Vascular smooth muscle cell	16
+GSM8901042	Pericyte	73
+GSM8901042	Pericyte CCL19/TM4SF1+	13
+GSM8901042	Pericyte SPARC+	17
+GSM8901042	Vascular smooth muscle cell	93
+GSM8901043	Pericyte	23
+GSM8901043	Vascular smooth muscle cell	86
+GSM8901044	Pericyte	17
+GSM8901044	Pericyte SPARC+	19
+GSM8901044	Vascular smooth muscle cell	8
+GSM8901045	Pericyte	60
+GSM8901045	Pericyte CCL19/TM4SF1+	22
+GSM8901045	Pericyte SPARC+	31
+GSM8901045	Vascular smooth muscle cell	27
+GSM8901046	Pericyte	7
+GSM8901046	Pericyte CCL19/TM4SF1+	6
+GSM8901046	Vascular smooth muscle cell	128
+HRR328502	Pericyte SPARC+	2
+HRR328502	Vascular smooth muscle cell	2
+HRR328503	Pericyte	1
+HRR328504	Pericyte SPARC+	2
+HRR328504	Vascular smooth muscle cell	2
+HRR328505	Vascular smooth muscle cell	8
+HRR328506	Pericyte	6
+HRR328506	Pericyte SPARC+	2
+HRR328506	Vascular smooth muscle cell	6
+HRR328507	Pericyte	2
+HRR328507	Vascular smooth muscle cell	18
+HRR328508	Pericyte SPARC+	1
+HRR328508	Vascular smooth muscle cell	2
+HRR328509	Pericyte CCL19/TM4SF1+	1
+HRR328510	Pericyte	12
+HRR328510	Pericyte CCL19/TM4SF1+	4
+HRR328510	Pericyte SPARC+	16
+HRR328510	Vascular smooth muscle cell	16
+HRR328511	Pericyte SPARC+	1
+HRR328511	Vascular smooth muscle cell	2
+HRR328512	Pericyte	6
+HRR328512	Vascular smooth muscle cell	5
+HRR328516	Vascular smooth muscle cell	2
+HRR328518	Pericyte	4
+HRR328518	Pericyte CCL19/TM4SF1+	1
+HRR328518	Vascular smooth muscle cell	3
+HRR328519	Vascular smooth muscle cell	3
+HRR328520	Pericyte SPARC+	1
+HRR328522	Pericyte	3
+HRR328523	Pericyte	4
+HRR328523	Pericyte CCL19/TM4SF1+	1
+HRR328523	Pericyte SPARC+	2
+HRR328523	Vascular smooth muscle cell	6
+HRR328524	Pericyte	1
+HRR328524	Pericyte SPARC+	1
+HRR328524	Vascular smooth muscle cell	8
+HRR328525	Pericyte	47
+HRR328525	Pericyte CCL19/TM4SF1+	30
+HRR328525	Pericyte SPARC+	4
+HRR328525	Vascular smooth muscle cell	119
+HRS510543	Pericyte	3
+HRS510543	Pericyte SPARC+	1
+HRS510543	Vascular smooth muscle cell	159
+HRS510546	Pericyte	89
+HRS510546	Pericyte CCL19/TM4SF1+	17
+HRS510546	Pericyte SPARC+	31
+HRS510546	Vascular smooth muscle cell	179
+HRS1542791	Pericyte	94
+HRS1542791	Pericyte CCL19/TM4SF1+	40
+HRS1542791	Pericyte SPARC+	7
+HRS1542791	Vascular smooth muscle cell	494
+HRS1542793	Pericyte	41
+HRS1542793	Pericyte CCL19/TM4SF1+	7
+HRS1542793	Pericyte SPARC+	16
+HRS1542793	Vascular smooth muscle cell	137
+HRS1542795	Pericyte	4
+HRS1542795	Pericyte CCL19/TM4SF1+	7
+HRS1542795	Pericyte SPARC+	7
+HRS1542795	Vascular smooth muscle cell	271
+HRS1542796	Pericyte	43
+HRS1542796	Pericyte CCL19/TM4SF1+	31
+HRS1542796	Pericyte SPARC+	7
+HRS1542796	Vascular smooth muscle cell	538
+HRX475035	Pericyte	3
+HRX475035	Vascular smooth muscle cell	1
+HRX475041	Pericyte	13
+HRX475041	Pericyte SPARC+	10
+HRX475041	Vascular smooth muscle cell	132
+HRX475047	Pericyte	21
+HRX475047	Pericyte CCL19/TM4SF1+	2
+HRX475047	Pericyte SPARC+	20
+HRX475047	Vascular smooth muscle cell	122
+HRX475053	Pericyte	10
+HRX475053	Pericyte CCL19/TM4SF1+	1
+HRX475053	Pericyte SPARC+	2
+HRX475053	Vascular smooth muscle cell	148
+HRX475059	Pericyte	101
+HRX475059	Pericyte CCL19/TM4SF1+	54
+HRX475059	Vascular smooth muscle cell	781
+HRX475062	Pericyte	48
+HRX475062	Pericyte CCL19/TM4SF1+	2
+HRX475062	Pericyte SPARC+	2
+HRX475062	Vascular smooth muscle cell	398
+HTO1	Pericyte	2
+HTO1	Vascular smooth muscle cell	49
+HTO2	Pericyte	2
+HTO2	Pericyte SPARC+	1
+HTO2	Vascular smooth muscle cell	53
+MSG02	Pericyte	1
+MSG02	Vascular smooth muscle cell	1
+MSG03	Pericyte	6
+MSG03	Pericyte CCL19/TM4SF1+	2
+MSG03	Vascular smooth muscle cell	55
+MSG04	Pericyte CCL19/TM4SF1+	1
+MSG04	Vascular smooth muscle cell	50
+MSG05	Pericyte	46
+MSG05	Pericyte CCL19/TM4SF1+	11
+MSG05	Vascular smooth muscle cell	148
+MSG08	Pericyte	4
+MSG08	Pericyte CCL19/TM4SF1+	1
+MSG08	Vascular smooth muscle cell	9
+MSG09	Pericyte	6
+MSG09	Pericyte CCL19/TM4SF1+	1
+MSG09	Vascular smooth muscle cell	14
+MSG10	Pericyte	11
+MSG10	Vascular smooth muscle cell	48
+MSG11	Pericyte	2
+MSG11	Pericyte CCL19/TM4SF1+	2
+MSG11	Vascular smooth muscle cell	25
+MSG12	Pericyte	3
+MSG12	Pericyte CCL19/TM4SF1+	1
+MSG12	Vascular smooth muscle cell	98
+MSG13	Pericyte	20
+MSG13	Pericyte CCL19/TM4SF1+	4
+MSG13	Vascular smooth muscle cell	19
+MSG14	Pericyte	11
+MSG14	Pericyte CCL19/TM4SF1+	3
+MSG14	Vascular smooth muscle cell	115
+MSG16	Pericyte	2
+MSG16	Pericyte CCL19/TM4SF1+	1
+MSG16	Vascular smooth muscle cell	10
+MSG17	Pericyte	37
+MSG17	Pericyte CCL19/TM4SF1+	9
+MSG17	Pericyte SPARC+	2
+MSG17	Vascular smooth muscle cell	431
+MSG18	Pericyte	1
+MSG18	Vascular smooth muscle cell	27
+MSG19	Pericyte	20
+MSG19	Vascular smooth muscle cell	39
+MSG20	Pericyte	18
+MSG20	Pericyte CCL19/TM4SF1+	12
+MSG20	Pericyte SPARC+	3
+MSG20	Vascular smooth muscle cell	213
+MSG21	Pericyte	7
+MSG21	Pericyte CCL19/TM4SF1+	5
+MSG21	Vascular smooth muscle cell	40
+MSG23	Pericyte	29
+MSG23	Pericyte CCL19/TM4SF1+	8
+MSG23	Vascular smooth muscle cell	66
+MSG25	Pericyte	12
+MSG25	Pericyte CCL19/TM4SF1+	7
+MSG25	Vascular smooth muscle cell	201
+MSG30	Pericyte	2
+MSG30	Pericyte CCL19/TM4SF1+	4
+MSG30	Vascular smooth muscle cell	7
+MSG31	Pericyte	6
+MSG31	Pericyte CCL19/TM4SF1+	1
+MSG31	Vascular smooth muscle cell	6
+MUC22	Pericyte	2
+MUC22	Vascular smooth muscle cell	9
+MUC23	Pericyte	6
+MUC23	Vascular smooth muscle cell	6
+MUC24	Pericyte	1
+MUC24	Vascular smooth muscle cell	15
+MUC25	Pericyte	4
+MUC25	Pericyte CCL19/TM4SF1+	1
+MUC25	Pericyte SPARC+	1
+MUC25	Vascular smooth muscle cell	38
+MUC26	Pericyte	7
+MUC26	Pericyte CCL19/TM4SF1+	5
+MUC26	Vascular smooth muscle cell	20
+OLK52	Pericyte	17
+OLK52	Pericyte CCL19/TM4SF1+	8
+OLK52	Pericyte SPARC+	15
+OLK52	Vascular smooth muscle cell	99
+OLK57	Pericyte	41
+OLK57	Pericyte CCL19/TM4SF1+	16
+OLK57	Pericyte SPARC+	90
+OLK57	Vascular smooth muscle cell	150
+OLK60	Pericyte	24
+OLK60	Pericyte CCL19/TM4SF1+	30
+OLK60	Pericyte SPARC+	12
+OLK60	Vascular smooth muscle cell	316
+P01_OSF	Pericyte	39
+P01_OSF	Pericyte CCL19/TM4SF1+	9
+P01_OSF	Pericyte SPARC+	23
+P01_OSF	Vascular smooth muscle cell	683
+P02_OSF	Pericyte	44
+P02_OSF	Pericyte CCL19/TM4SF1+	9
+P02_OSF	Pericyte SPARC+	12
+P02_OSF	Vascular smooth muscle cell	699
+P03_OSF	Pericyte	20
+P03_OSF	Pericyte CCL19/TM4SF1+	6
+P03_OSF	Pericyte SPARC+	15
+P03_OSF	Vascular smooth muscle cell	193
+P04_OSF	Pericyte	42
+P04_OSF	Pericyte CCL19/TM4SF1+	3
+P04_OSF	Pericyte SPARC+	12
+P04_OSF	Vascular smooth muscle cell	206
+P05_NORMAL	Pericyte	17
+P05_NORMAL	Pericyte CCL19/TM4SF1+	6
+P05_NORMAL	Vascular smooth muscle cell	199
+P06_OSF	Pericyte	70
+P06_OSF	Pericyte CCL19/TM4SF1+	6
+P06_OSF	Pericyte SPARC+	17
+P06_OSF	Vascular smooth muscle cell	378
+P07_OSF	Pericyte	98
+P07_OSF	Pericyte CCL19/TM4SF1+	11
+P07_OSF	Pericyte SPARC+	34
+P07_OSF	Vascular smooth muscle cell	466
+P08_OSF	Pericyte	10
+P08_OSF	Pericyte CCL19/TM4SF1+	2
+P08_OSF	Pericyte SPARC+	10
+P08_OSF	Vascular smooth muscle cell	114
+P09_OSF	Pericyte	17
+P09_OSF	Pericyte CCL19/TM4SF1+	3
+P09_OSF	Pericyte SPARC+	17
+P09_OSF	Vascular smooth muscle cell	99
+P11_NORMAL	Pericyte	107
+P11_NORMAL	Pericyte CCL19/TM4SF1+	15
+P11_NORMAL	Vascular smooth muscle cell	191
+P12_NORMAL	Pericyte	17
+P12_NORMAL	Pericyte CCL19/TM4SF1+	5
+P12_NORMAL	Pericyte SPARC+	7
+P12_NORMAL	Vascular smooth muscle cell	115
+P13_NORMAL	Pericyte	19
+P13_NORMAL	Pericyte CCL19/TM4SF1+	2
+P13_NORMAL	Pericyte SPARC+	4
+P13_NORMAL	Vascular smooth muscle cell	87
+SP3	Pericyte	5
+SP3	Pericyte CCL19/TM4SF1+	2
+SP3	Vascular smooth muscle cell	18
+TSP14_SALIVARYGLAND_SUBMANDIBULAR_10X_1_1	Pericyte	16
+TSP14_SALIVARYGLAND_SUBMANDIBULAR_10X_1_1	Pericyte CCL19/TM4SF1+	1
+TSP14_SALIVARYGLAND_SUBMANDIBULAR_10X_1_1	Pericyte SPARC+	2
+TSP14_SALIVARYGLAND_SUBMANDIBULAR_10X_1_1	Vascular smooth muscle cell	58

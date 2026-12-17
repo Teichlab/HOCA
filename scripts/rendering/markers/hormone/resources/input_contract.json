@@ -1,0 +1,9 @@
+{
+  "bytes": "352912904",
+  "registered_fullfile_sha256": "59a2dbe09eec663ebc8f195235ac3734e5268f69c512bc14c258b3eaad2d22fb",
+  "ordered_cell_sha256": "47455dbcd146e193f3304f064dc504bb7a9ca0ce8ce758e49bd4abbb75cb8e2d",
+  "ordered_ensembl_sha256": "1bc234c901ef2a94c147de59f8d939f5b3a8e69559e00aee9657f0767f8306b1",
+  "cells": "40971",
+  "genes": "33570",
+  "cache_scores_sha256": "8ea0b8b78d8b30c49a6146441994f8073c9a46f90ac08ab4afb5cf0099449f3f"
+}

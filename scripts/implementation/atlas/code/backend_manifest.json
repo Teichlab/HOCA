@@ -1,0 +1,42 @@
+[
+  {
+    "packaged_name": "tissue_anatomy.py",
+    "panel": "Figure2c",
+    "registered_relative_path": "scripts/render_Tier5_anatomy.py",
+    "registered_source_sha256": "aeec7ccf2ecdd4147e8421482dfa4d1b7b4f9c760a02a14bf2b5e47bd39f6637",
+    "packaged_sha256": "73ba96178c64983a01fddc82e63331fb4c75da42cfdd4f6dcd487eb13320f373",
+    "adaptation": [
+      "Read-only input/result path adapter",
+      "Figure 2c output formatting"
+    ]
+  },
+  {
+    "packaged_name": "pca_compatibility.py",
+    "panel": "ExtendedData2d",
+    "registered_relative_path": "scripts/verify_pca_compatibility.py",
+    "registered_source_sha256": "de57ccd5e6b29b5fe2feb23446915a5963900508d2945d8a3288b5b6460f680b",
+    "packaged_sha256": "ab4dbb2ab16c716c84936c749cae189eaf18d48480d8a063067de71fe06de5fd",
+    "adaptation": [
+      "Read-only input/result path adapter",
+      "Portable input identity checks; registered content and raw-count checks retained"
+    ]
+  },
+  {
+    "packaged_name": "integration_metrics.py",
+    "panel": "ExtendedData2f",
+    "registered_relative_path": "scripts/current_scib_backend.py",
+    "registered_source_sha256": "a858dc0c6cc6f493df96a96f0a3c473a49dc2884bd0ed0546300201eb847f8a6",
+    "packaged_sha256": "fbbac7be3e692e162991309cb7deaa5b8003d4f50ceef86d603467f39bff0116",
+    "adaptation": "separate input/output paths; current atlas evaluation labels; label-aware cache validation"
+  },
+  {
+    "packaged_name": "kbet_diffusion_seed100_adapter.py",
+    "panel": "ExtendedData2f",
+    "registered_relative_path": "scripts/kbet_diffusion_seed100_adapter.py",
+    "registered_source_sha256": "10c7d0a7338d63342b3efa5eba1e5fd21220f359d74310cbb41f0b052ba8e526",
+    "packaged_sha256": "51a5dcb91985e6111def6b257666b1c5ca567ec82b01cb50f0697d61b6a8b50c",
+    "adaptation": [
+      "Read-only input/result path adapter;registered source code unchanged"
+    ]
+  }
+]

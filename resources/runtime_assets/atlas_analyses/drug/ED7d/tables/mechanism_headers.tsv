@@ -1,0 +1,17 @@
+drug_class	first_column	last_column	heading	colour
+JAK-family kinase axis	0	0	"JAK
+axis"	#393B79
+EGFR/ERBB axis	1	2	"EGFR/ERBB
+axis"	#8C6D31
+fibrovascular/angiogenic axis	3	6	"fibrovascular
+angiogenic"	#637939
+immune/myeloid kinase axis	7	9	"immune/myeloid
+kinase"	#843C39
+protease/matrix-remodeling axis	10	10	"protease
+matrix"	#7A5C3A
+cytokine receptor/signaling blockade	11	13	"cytokine
+signaling"	#CE6DBD
+chemokine receptor axis	14	14	"chemokine
+receptor"	#B5CF6B
+immune checkpoint blockade	15	17	"checkpoint
+blockade"	#6B6ECF

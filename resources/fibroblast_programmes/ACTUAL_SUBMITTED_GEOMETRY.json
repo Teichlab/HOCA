@@ -1,0 +1,59 @@
+{
+  "canvas_pt": [
+    363,
+    187
+  ],
+  "crop_pt": [
+    0,
+    207,
+    363,
+    394
+  ],
+  "actual_submitted_heatmap_image_xref": 22430,
+  "heatmap_box_top_left_pt": [
+    65.35790252685547,
+    25.22613525390625,
+    291.7800064086914,
+    143.45999145507812
+  ],
+  "actual_submitted_colourbar_xref": 22431,
+  "colourbar_box_top_left_pt": [
+    72.49910736083984,
+    12.788497924804688,
+    122.5199966430664,
+    4.8600006103515625
+  ],
+  "original_rows": 13,
+  "original_program_columns": 24,
+  "historical_display_program_labels": [
+    "P00",
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20",
+    "P21",
+    "P23",
+    "P24"
+  ],
+  "submitted_heatmap_encoding": "jpeg",
+  "submitted_gradient_encoding": "png",
+  "JPEG_7x7_cell_median_maximum_RGB8_residual_to_historical_matrix": 9.070729647620993,
+  "original_unique_producer_proved": false,
+  "numeric_reconstruction_boundary": "JPEG colour comparison supports the visible table/method correspondence; it cannot recover exact submitted usage numbers or prove one unique producing run."
+}

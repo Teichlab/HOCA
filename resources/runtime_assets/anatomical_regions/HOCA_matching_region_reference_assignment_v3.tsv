@@ -1,0 +1,439 @@
+sample_id	study_current	integration_source_current	analysis_disease	tissue	tier_3	tier_4	tier_5	whole_tissue_abundance_eligible	matching_region	anatomical_region
+GSM7990493	Balic et al. 2023	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM7990494	Balic et al. 2023	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM7990495	Balic et al. 2023	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM7990496	Balic et al. 2023	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM7990497	Balic et al. 2023	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4600898	Caetano et al. 2021	Disease	Periodontitis	Gingiva Biopsy	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM4600899	Caetano et al. 2021	Disease	Periodontitis	Gingiva Biopsy	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM8730271	Cha et al. 2025	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730273	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730276	Cha et al. 2025	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730278	Cha et al. 2025	Disease	LPSCC	Hypopharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Lower Laryngopharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730280	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730282	Cha et al. 2025	Disease	LPSCC	Hypopharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Lower Laryngopharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730285	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730287	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730289	Cha et al. 2025	Disease	LPSCC	Hypopharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Lower Laryngopharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730291	Cha et al. 2025	Disease	LPSCC	Hypopharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Lower Laryngopharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730293	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730295	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730297	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730299	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730301	Cha et al. 2025	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730303	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730307	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730309	Cha et al. 2025	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730311	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730315	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730317	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730319	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730321	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730323	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730325	Cha et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM8730326	Cha et al. 2025	Disease	LPSCC	Hypopharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Lower Laryngopharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM7893346	Chen et al. 2023	Disease	OSCC	Tongue	Not reported	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM7893347	Chen et al. 2023	Disease	OSCC	Tongue	Not reported	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM7893348	Chen et al. 2023	Disease	OSCC	Tongue	Not reported	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM5514355	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514359	Choi et al. 2023	Disease	LPSCC	Hypopharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Lower Laryngopharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514360	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514361	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514363	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514364	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514367	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514368	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514369	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514370	Choi et al. 2023	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268284	Chu et al. 2023	Disease	Adjacent non-tumour	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268285	Chu et al. 2023	Disease	Adjacent non-tumour	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268286	Chu et al. 2023	Disease	Adjacent non-tumour	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268287	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268288	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268289	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268290	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268291	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268292	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268293	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268294	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268295	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268297	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268298	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268299	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268300	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5268301	Chu et al. 2023	Disease	LPSCC	Oropharynx	Not reported	Not reported	Not reported	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5627944	Chung et al. 2023	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5678434	Chung et al. 2023	Disease	OSCC	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5678435	Chung et al. 2023	Disease	OSCC	Mouth Floor	Oral Mucosa	Non-Keratinized (Lining)	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM4138111	Cillo et al. 2020	Disease	OSCC	Oral cavity tumor tissue	Oral Mucosa	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138113	Cillo et al. 2020	Disease	OSCC	Floor of Mouth	Oral Mucosa	Non-Keratinized (Lining)	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138115	Cillo et al. 2020	Disease	OSCC	Floor of Mouth	Oral Mucosa	Non-Keratinized (Lining)	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138117	Cillo et al. 2020	Disease	OSCC	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4138119	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138121	Cillo et al. 2020	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4138123	Cillo et al. 2020	Disease	OSCC	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4138125	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138127	Cillo et al. 2020	Disease	OSCC	Oral cavity tumor tissue	Oral Mucosa	Non-Keratinized (Lining)	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138129	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138131	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138133	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138135	Cillo et al. 2020	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4138137	Cillo et al. 2020	Disease	OSCC	Mandible	Not reported	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138139	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138141	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138143	Cillo et al. 2020	Disease	OSCC	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4138145	Cillo et al. 2020	Disease	OSCC	Floor of Mouth	Oral Mucosa	Non-Keratinized (Lining)	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138147	Cillo et al. 2020	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4138149	Cillo et al. 2020	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4138151	Cillo et al. 2020	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4138153	Cillo et al. 2020	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Not reported	False	Pharyngeal / laryngeal	Tonsil
+GSM4138155	Cillo et al. 2020	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4138157	Cillo et al. 2020	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4138159	Cillo et al. 2020	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Pharyngeal / laryngeal	Tonsil
+GSM4138161	Cillo et al. 2020	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Pharyngeal / laryngeal	Tonsil
+P01_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P02_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P03_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P04_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P06_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P07_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P08_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P09_OSF	Zhao et al. 2026	Disease	OSF	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRS510543	Duan et al. 2024	Disease	Pemphigus	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRS510546	Duan et al. 2024	Disease	Pemphigus	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6722289	Feng et al. 2023	Healthy	Normal	Lingual Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Lingual Minor SGs	True	Salivary	Salivary
+GSM6722290	Feng et al. 2023	Disease	ACC	Lingual Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Lingual Minor SGs	True	Salivary	Salivary
+HRR328502	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328504	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328506	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328508	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328510	Hu et al. 2022	Disease	Leukoplakia	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328511	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328513	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328514	Hu et al. 2022	Disease	OSCC	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328515	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328516	Hu et al. 2022	Disease	OSCC	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328519	Hu et al. 2022	Disease	OSCC	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328520	Hu et al. 2022	Disease	OSCC	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328521	Hu et al. 2022	Disease	OSCC	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328523	Hu et al. 2022	Disease	Leukoplakia	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328524	Hu et al. 2022	Disease	OSCC	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328525	Hu et al. 2022	Disease	Leukoplakia	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+ATL_01	Huang et al. 2021	Disease	Gingivitis	Gingival Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+ATL_02	Huang et al. 2021	Disease	Gingivitis	Gingival Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+ATL_03	Huang et al. 2021	Disease	Gingivitis	Gingival Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+ATL_05	Huang et al. 2021	Disease	Gingivitis	Gingival Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+MSG07	Huang et al. 2021	Disease	Chronic Sialadenitis	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG08	Huang et al. 2021	Disease	Chronic Sialadenitis	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG09	Huang et al. 2021	Disease	Chronic Sialadenitis	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG11	Huang et al. 2021	Disease	Chronic Sialadenitis	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG13	Huang et al. 2021	Disease	Chronic Sialadenitis	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+481TC	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+481TL	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+482TC	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+483TC	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+483TL	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+485T	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+487TC	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+488T	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+489T	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+490T	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+492T	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+494T	Jenkins et al. 2025	Disease	LPSCC	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+ERS4536115	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+ERS4536116	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+ERS4536117	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+ERS4536118	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+ERS4536119	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+ERS4536121	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS4536122	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS4536123	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS4536124	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS4536125	King et al. 2021	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+HRS1542791	Kuang et al. 2025	Disease	Pemphigoid	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRS1542793	Kuang et al. 2025	Disease	Pemphigoid	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRS1542795	Kuang et al. 2025	Disease	Pemphigoid	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRS1542796	Kuang et al. 2025	Disease	Pemphigoid	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRX475035	Li et al. 2023	Disease	OLP	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRX475041	Li et al. 2023	Disease	OLP	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRX475047	Li et al. 2023	Disease	OLP	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRX475053	Li et al. 2023	Disease	OLP	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM8901041	Li et al. 2025	Disease	Pleomorphic Adenoma	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	True	Salivary	Salivary
+GSM8901042	Li et al. 2025	Disease	Pleomorphic Adenoma	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	True	Salivary	Salivary
+GSM8901044	Li et al. 2025	Disease	Pleomorphic Adenoma	Parotid Gland	Salivary Glands	Not reported	Not reported	True	Salivary	Salivary
+GSM8901045	Li et al. 2025	Disease	Pleomorphic Adenoma	Parotid Gland	Salivary Glands	Not reported	Not reported	True	Salivary	Salivary
+GSM5509264	Lin et al. 2021	Disease	Apical Periodontitis	Periapical tissue	Tooth & Supporting Periodontium	Periodontium	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5509265	Lin et al. 2021	Disease	Apical Periodontitis	Periapical tissue	Tooth & Supporting Periodontium	Periodontium	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5509266	Lin et al. 2021	Disease	Apical Periodontitis	Periapical tissue	Tooth & Supporting Periodontium	Periodontium	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5928092	Lv et al. 2024	Disease	Apical Periodontitis	Periapical tissue	Tooth & Supporting Periodontium	Periodontium	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5928093	Lv et al. 2024	Disease	Apical Periodontitis	Periapical tissue	Tooth & Supporting Periodontium	Periodontium	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM4983128	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983129	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983130	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983131	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983136	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983137	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983138	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983139	Mair et al. 2022	Disease	Periodontitis	Oral Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	False	Oral / periodontal	Oral / periodontal
+GSM4983144	Mair et al. 2022	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4983145	Mair et al. 2022	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4983146	Mair et al. 2022	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4983147	Mair et al. 2022	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4983152	Mair et al. 2022	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4983153	Mair et al. 2022	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	False	Oral / periodontal	Oral / periodontal
+GSM4983154	Mair et al. 2022	Disease	LPSCC	Base of Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4983155	Mair et al. 2022	Disease	LPSCC	Larynx	Larynx	Not reported	Not reported	False	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+ERS19337255.BW94NF57_VM85WOKI	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337255.GGQ3NIFM_JKILWP1X	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337255.ODYCTRE0_4QTF9H1Z	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337258.TIP03-1_FRESH	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337258.TIP03-2_FRESH	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337261.NQYW13TK_O7GUQUGW	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337261.P4B145YQ_4Z8CRWQQ	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337265.TIP04-1_FRESH	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337265.TIP04-2_FRESH	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337268.D8KWY76J_7BLJ9OTF	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337268.GIZ3QSO4_783DBPU6	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337268.WKUP7HVL_REO7JG84	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337271.I5UDK3X0_57GV6NCX	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337271.INDJ51BR_URAKQCMI	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337271.UMT51KFR_P8EI65MS	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337274.DVCBN9P8_IX0J3K8B	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337274.FF8S19U3_7E96IUSR	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337274.LF02OKCV_J85NMX31	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337277.DVDZQ8ET_EOT75SU8	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337277.ET5KIFG3_0UFC6P4W	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337277.X739D5Z1_DSAMHGEY	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337280.BZ5RPWTV_KG7W108R	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337280.HG9AU5OQ_9IH1C0VD	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337280.WF4SU8NY_H4YJ8BV7	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337291.TIP01-1_FRESH	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337292.TIP02-1_FRESH	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337292.TIP02-2_FRESH	Massoni-Badosa et al. 2024	Disease	Tonsillitis	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+MSG03	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG04	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG10	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG12	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG17	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG18	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG20	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG30	Matuck et al. 2026	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+SP2	Matuck et al. 2026	Disease	Sjögren's Disease	Soft Palate Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Not reported	True	Salivary	Salivary
+SP3	Matuck et al. 2026	Disease	Sjögren's Disease	Soft Palate Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Not reported	True	Salivary	Salivary
+GEX_DSO566	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_DSO575	Milne	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_DSO577	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_1	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_2	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_3	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_4	Milne	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_469	Milne	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_470	Milne	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_477	Milne	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_478	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_479	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_480	Milne	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_5	Milne	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GEX_PSS_6	Milne	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	False	Salivary	Salivary
+GSM8401511	Nayar et al. 2025	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401512	Nayar et al. 2025	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401513	Nayar et al. 2025	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401514	Nayar et al. 2025	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401515	Nayar et al. 2025	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401516	Nayar et al. 2025	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401517	Nayar et al. 2025	Disease	Sjögren's Disease	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401518	Nayar et al. 2025	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401519	Nayar et al. 2025	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401520	Nayar et al. 2025	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401521	Nayar et al. 2025	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401522	Nayar et al. 2025	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8401523	Nayar et al. 2025	Disease	Sicca	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM5608428	Opasawatchai et al. 2022	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM5608429	Opasawatchai et al. 2022	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM5608430	Opasawatchai et al. 2022	Disease	Caries	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM5258385	Peng et al. 2021	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5258386	Peng et al. 2021	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5258387	Peng et al. 2021	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5258388	Peng et al. 2021	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5258389	Peng et al. 2021	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5258390	Peng et al. 2021	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5525391	Puram et al. 2023	Disease	LPSCC	Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5525394	Puram et al. 2023	Disease	LPSCC	Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5525397	Puram et al. 2023	Disease	LPSCC	Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5525398	Puram et al. 2023	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Pharyngeal / laryngeal	Tonsil
+GSM5525399	Puram et al. 2023	Disease	LPSCC	Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5525402	Puram et al. 2023	Disease	LPSCC	Soft Palate	Soft Palate	Non-Keratinized (Lining)	Soft Palatal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5525403	Puram et al. 2023	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Pharyngeal / laryngeal	Tonsil
+GSM5525404	Puram et al. 2023	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Pharyngeal / laryngeal	Tonsil
+GSM5525405	Puram et al. 2023	Disease	LPSCC	Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5525406	Puram et al. 2023	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Pharyngeal / laryngeal	Tonsil
+GSM5525408	Puram et al. 2023	Disease	LPSCC	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Pharyngeal / laryngeal	Tonsil
+GSM5525410	Puram et al. 2023	Disease	LPSCC	Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM6481638	Qing et al. 2023	Disease	OLP	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6481639	Qing et al. 2023	Disease	OLP	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6481640	Qing et al. 2023	Disease	OLP	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6481641	Qing et al. 2023	Disease	OLP	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6481642	Qing et al. 2023	Disease	OLP	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM8169898	Wang et al. 2024	Disease	OSF	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005058	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005059	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005060	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005061	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005062	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177042	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177043	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177044	Williams et al. 2021	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM8599816	Wu et al. 2025	Disease	Pulpitis	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8599817	Wu et al. 2025	Disease	Pulpitis	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8599818	Wu et al. 2025	Disease	Pulpitis	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+OLK52	Xu et al. 2025	Disease	Leukoplakia	Tongue	Oral Tongue (Ant 2/3)	Specialized (Masticatory + Lining)	Not reported	True	Oral / periodontal	Oral / periodontal
+OLK57	Xu et al. 2025	Disease	Leukoplakia	Tongue	Oral Tongue (Ant 2/3)	Specialized (Masticatory + Lining)	Not reported	True	Oral / periodontal	Oral / periodontal
+OLK60	Xu et al. 2025	Disease	Leukoplakia	Tongue	Oral Tongue (Ant 2/3)	Specialized (Masticatory + Lining)	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM8608318	Zenga et al. 2025	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM8608323	Zenga et al. 2025	Disease	OSCC	Maxilla	Not reported	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM8608338	Zenga et al. 2025	Disease	OSCC	Maxilla	Not reported	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM8608344	Zenga et al. 2025	Disease	OSCC	Tongue	Oral Tongue (Ant 2/3)	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM6704936	Zhou et al. 2023	Disease	ACC	Lingual Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Lingual Minor SGs	True	Salivary	Salivary
+GSM6290648	Zhu et al. 2023	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6290649	Zhu et al. 2023	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6290650	Zhu et al. 2023	Disease	Periodontitis	Gingival Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM4600896	Caetano et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM4600897	Caetano et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5683602	Chen et al. 2022	Healthy	Normal	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	True	Salivary	Salivary
+GSM5514375	Choi et al. 2023	Healthy	Normal	Oral Cavity	Oral Mucosa	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5514376	Choi et al. 2023	Healthy	Normal	Oral Cavity	Oral Mucosa	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5514377	Choi et al. 2023	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514378	Choi et al. 2023	Healthy	Normal	Hypopharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Lower Laryngopharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514379	Choi et al. 2023	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514380	Choi et al. 2023	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514381	Choi et al. 2023	Healthy	Normal	Oral Cavity	Oral Mucosa	Not reported	Not reported	True	Oral / periodontal	Oral / periodontal
+GSM5514382	Choi et al. 2023	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM5514383	Choi et al. 2023	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM4138168	Cillo et al. 2020	Healthy	Normal	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+GSM4138169	Cillo et al. 2020	Healthy	Normal	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+GSM4138170	Cillo et al. 2020	Healthy	Normal	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+GSM4138171	Cillo et al. 2020	Healthy	Normal	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+GSM4138172	Cillo et al. 2020	Healthy	Normal	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	False	Tonsil	Tonsil
+GSM5464615	Costa-da-Silva et al. 2022	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM5464616	Costa-da-Silva et al. 2022	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM5464617	Costa-da-Silva et al. 2022	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM5464618	Costa-da-Silva et al. 2022	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+P05_NORMAL	Zhao et al. 2026	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P11_NORMAL	Zhao et al. 2026	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P12_NORMAL	Zhao et al. 2026	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+P13_NORMAL	Zhao et al. 2026	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+ERS6955089	Hemeryck et al. 2022	Healthy	Normal	Dental Follicle	Tooth & Supporting Periodontium	Tooth	Dental Follicle	True	Oral / periodontal	Oral / periodontal
+ERS6955090	Hemeryck et al. 2022	Healthy	Normal	Dental Follicle	Tooth & Supporting Periodontium	Tooth	Dental Follicle	True	Oral / periodontal	Oral / periodontal
+GSM5965738	Horeth et al. 2023	Healthy	Normal	Submandibular Gland	Salivary Glands	Major Salivary Glands	Submandibular Gland	True	Salivary	Salivary
+GSM5965739	Horeth et al. 2023	Healthy	Normal	Submandibular Gland	Salivary Glands	Major Salivary Glands	Submandibular Gland	True	Salivary	Salivary
+HRR328503	Hu et al. 2022	Healthy	Normal	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328505	Hu et al. 2022	Healthy	Normal	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328507	Hu et al. 2022	Healthy	Normal	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328509	Hu et al. 2022	Healthy	Normal	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328512	Hu et al. 2022	Healthy	Normal	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328517	Hu et al. 2022	Healthy	Normal	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328518	Hu et al. 2022	Healthy	Normal	Tongue	Oral Mucosa	Non-Keratinized (Lining)	Lateral Tongue Mucosa	True	Oral / periodontal	Oral / periodontal
+HRR328522	Hu et al. 2022	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Keratinized (Masticatory)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+482NC	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+482NL	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+483NC	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+483NL	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+488N	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+489N	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+490N	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+492N	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+494N	Jenkins et al. 2025	Healthy	Normal	Oropharynx	Pharyngeal Mucosa	Non-Keratinized (Lining)	Oropharyngeal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM6725455	Ko et al. 2023	Healthy	Normal	Hard Palate	Oral Mucosa	Keratinized (Masticatory)	Hard Palatal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6725456	Ko et al. 2023	Healthy	Normal	Hard Palate	Oral Mucosa	Keratinized (Masticatory)	Hard Palatal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM4365601	Krivanek et al. 2020	Healthy	Normal	Apical Papilla	Tooth & Supporting Periodontium	Tooth	Apical Papilla	True	Oral / periodontal	Oral / periodontal
+GSM4365602	Krivanek et al. 2020	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4365603	Krivanek et al. 2020	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4365607	Krivanek et al. 2020	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4365608	Krivanek et al. 2020	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4365609	Krivanek et al. 2020	Healthy	Normal	Apical Papilla	Tooth & Supporting Periodontium	Tooth	Apical Papilla	True	Oral / periodontal	Oral / periodontal
+GSM4365610	Krivanek et al. 2020	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+HRX475059	Li et al. 2023	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+HRX475062	Li et al. 2023	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM8901043	Li et al. 2025	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+GSM8901046	Li et al. 2025	Healthy	Normal	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	True	Salivary	Salivary
+ERS19337259.ALTBACO5_45SF3WUL	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337259.C3FTGUO2_XXWXS507	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337263.RFS8OAMH_0OBPDN7K	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337263.XXFNE43Y_X9DH95OZ	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337266.MD651VBH_EYMR91S7	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337266.N1B3SU0A_L7SHYI35	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337283.KJZV2RWX_SFOMYXOK	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337283.V8G80GTX_PS9BAMZ7	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337283.Y7QN780G_P6JKGK63	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337286.EJTO2BAE_Y5MYDEAM	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+ERS19337286.Z3OF7UAQ_MZBHY4TT	Massoni-Badosa et al. 2024	Healthy	Normal	Palatine Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+HTO1	Matuck et al. 2026	Healthy	Normal	Soft Palate	Soft Palate	Non-Keratinized (Lining)	Soft Palatal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+HTO2	Matuck et al. 2026	Healthy	Normal	Soft Palate	Soft Palate	Non-Keratinized (Lining)	Soft Palatal Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+MSG02	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG05	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG14	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG16	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG19	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG21	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG23	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG25	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MSG31	Matuck et al. 2026	Healthy	Normal	Labial Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Labial Minor SGs	True	Salivary	Salivary
+MUC22	Matuck et al. 2026	Healthy	Normal	Labial Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Labial Mucosa	True	Oral / periodontal	Oral / periodontal
+MUC23	Matuck et al. 2026	Healthy	Normal	Labial Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Labial Mucosa	True	Oral / periodontal	Oral / periodontal
+MUC24	Matuck et al. 2026	Healthy	Normal	Labial Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Labial Mucosa	True	Oral / periodontal	Oral / periodontal
+MUC25	Matuck et al. 2026	Healthy	Normal	Labial Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Labial Mucosa	True	Oral / periodontal	Oral / periodontal
+MUC26	Matuck et al. 2026	Healthy	Normal	Labial Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Labial Mucosa	True	Oral / periodontal	Oral / periodontal
+SAMPLE1_RUN4_2ND	Matuck et al. 2026	Healthy	Normal	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	True	Salivary	Salivary
+SAMPLE2_RUN4_2ND	Matuck et al. 2026	Healthy	Normal	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	True	Salivary	Salivary
+GSM5608427	Opasawatchai et al. 2022	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4904134	Pagella et al. 2021	Healthy	Normal	Periodontium	Tooth & Supporting Periodontium	Periodontium	Periodontal Ligament (PDL)	True	Oral / periodontal	Oral / periodontal
+GSM4904135	Pagella et al. 2021	Healthy	Normal	Periodontium	Tooth & Supporting Periodontium	Periodontium	Periodontal Ligament (PDL)	True	Oral / periodontal	Oral / periodontal
+GSM4904136	Pagella et al. 2021	Healthy	Normal	Periodontium	Tooth & Supporting Periodontium	Periodontium	Periodontal Ligament (PDL)	True	Oral / periodontal	Oral / periodontal
+GSM4904137	Pagella et al. 2021	Healthy	Normal	Periodontium	Tooth & Supporting Periodontium	Periodontium	Periodontal Ligament (PDL)	True	Oral / periodontal	Oral / periodontal
+GSM4904138	Pagella et al. 2021	Healthy	Normal	Periodontium	Tooth & Supporting Periodontium	Periodontium	Periodontal Ligament (PDL)	True	Oral / periodontal	Oral / periodontal
+GSM4998457	Pagella et al. 2021	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4998458	Pagella et al. 2021	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4998459	Pagella et al. 2021	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4998460	Pagella et al. 2021	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM4998461	Pagella et al. 2021	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM5525407	Puram et al. 2023	Healthy	Normal	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+GSM5525409	Puram et al. 2023	Healthy	Normal	Tonsil	Tonsils & Waldeyer's Ring	Tonsils	Palatine Tonsil	True	Tonsil	Tonsil
+GSM5525412	Puram et al. 2023	Healthy	Normal	Tongue	Posterior Tongue (Post 1/3)	Non-Keratinized (Lining)	Posterior Tongue Mucosa	True	Pharyngeal / laryngeal	Pharyngeal / laryngeal
+GSM6481637	Qing et al. 2023	Healthy	Normal	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+TSP14_SALIVARYGLAND_PAROTID_10X_1_1	Tabula Sapiens et al. 2022	Healthy	Normal	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	False	Salivary	Salivary
+TSP14_SALIVARYGLAND_SUBMANDIBULAR_10X_1_1	Tabula Sapiens et al. 2022	Healthy	Normal	Submandibular Gland	Salivary Glands	Major Salivary Glands	Submandibular Gland	True	Salivary	Salivary
+TSP14_TONGUE_ANTERIOR_10X_1_1	Tabula Sapiens et al. 2022	Healthy	Normal	Filiform Papillae	Oral Tongue (Ant 2/3)	Specialized (Masticatory + Lining)	Filiform Papillae	False	Oral / periodontal	Oral / periodontal
+TSP14_TONGUE_POSTERIOR_10X_1_1	Tabula Sapiens et al. 2022	Healthy	Normal	Circumvallate Papillae	Oral Tongue (Ant 2/3)	Taste Papillae	Circumvallate Papillae	False	Oral / periodontal	Oral / periodontal
+TSP7_SALIVARYGLAND_PAROTID_10X_1_1	Tabula Sapiens et al. 2022	Healthy	Normal	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	False	Salivary	Salivary
+TSP7_SALIVARYGLAND_PAROTID_10X_1_2	Tabula Sapiens et al. 2022	Healthy	Normal	Parotid Gland	Salivary Glands	Major Salivary Glands	Parotid Gland	False	Salivary	Salivary
+TSP7_TONGUE_ANTERIOR_10X_1_2	Tabula Sapiens et al. 2022	Healthy	Normal	Filiform Papillae	Oral Tongue (Ant 2/3)	Specialized (Masticatory + Lining)	Filiform Papillae	False	Oral / periodontal	Oral / periodontal
+TSP7_TONGUE_POSTERIOR_10X_1_1	Tabula Sapiens et al. 2022	Healthy	Normal	Circumvallate Papillae	Oral Tongue (Ant 2/3)	Taste Papillae	Circumvallate Papillae	False	Oral / periodontal	Oral / periodontal
+GSM8452929	Tong et al. 2025	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8452930	Tong et al. 2025	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8452931	Tong et al. 2025	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8452932	Tong et al. 2025	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8452933	Tong et al. 2025	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8452934	Tong et al. 2025	Healthy	Normal	Dental Pulp	Tooth & Supporting Periodontium	Tooth	Dental Pulp	True	Dental pulp	Dental pulp
+GSM8169899	Wang et al. 2024	Healthy	Normal	Oral Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005043	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005044	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005045	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005046	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005047	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005048	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005049	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005050	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005051	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005052	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005053	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005054	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005055	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005056	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5005057	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177036	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177037	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177038	Williams et al. 2021	Healthy	Normal	Buccal Mucosa	Oral Mucosa	Non-Keratinized (Lining)	Buccal Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177039	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177040	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM5177041	Williams et al. 2021	Healthy	Normal	Gingival Mucosa	Oral Mucosa	Specialized (Masticatory + Lining)	Gingival Mucosa	True	Oral / periodontal	Oral / periodontal
+GSM6704938	Zhou et al. 2023	Healthy	Normal	Lingual Minor Salivary Gland	Salivary Glands	Minor Salivary Glands	Lingual Minor SGs	True	Salivary	Salivary

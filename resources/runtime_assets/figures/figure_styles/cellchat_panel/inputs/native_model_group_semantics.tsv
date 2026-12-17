@@ -1,0 +1,147 @@
+model_id	group_id	display_label	current_L2	cells
+AXL_Healthy	FOCAL	DC AXL+ SIGLEC6+	Myeloid	71
+AXL_Healthy	L01	Fibro-stroma	Fibro-stroma	10956
+AXL_Healthy	L02	Epithelial	Epithelial	4349
+AXL_Healthy	L03	Endothelium	Endothelium	17314
+AXL_Healthy	L04	Mural	Mural	3668
+AXL_Healthy	L05	B	B	1517
+AXL_Healthy	L06	Plasma	Plasma	325
+AXL_Healthy	L07	T	T	9921
+AXL_Healthy	L08	NK/ILC	NK/ILC	1055
+AXL_Healthy	L09	Myeloid	Myeloid	11276
+AXL_Healthy	L10	Muscle	Muscle	11
+AXL_Healthy	L11	Neural	Neural	175
+AXL_Periodontitis	FOCAL	DC AXL+ SIGLEC6+	Myeloid	344
+AXL_Periodontitis	L01	Fibro-stroma	Fibro-stroma	11519
+AXL_Periodontitis	L02	Epithelial	Epithelial	4876
+AXL_Periodontitis	L03	Endothelium	Endothelium	11662
+AXL_Periodontitis	L04	Mural	Mural	4316
+AXL_Periodontitis	L05	B	B	4912
+AXL_Periodontitis	L06	Plasma	Plasma	8974
+AXL_Periodontitis	L07	T	T	32430
+AXL_Periodontitis	L08	NK/ILC	NK/ILC	1985
+AXL_Periodontitis	L09	Myeloid	Myeloid	17386
+AXL_Periodontitis	L11	Neural	Neural	57
+CXCL9+ macrophage_Healthy	FOCAL	Macrophage CXCL9+	Myeloid	427
+CXCL9+ macrophage_Healthy	L01	Fibro-stroma	Fibro-stroma	10956
+CXCL9+ macrophage_Healthy	L02	Epithelial	Epithelial	4349
+CXCL9+ macrophage_Healthy	L03	Endothelium	Endothelium	17314
+CXCL9+ macrophage_Healthy	L04	Mural	Mural	3668
+CXCL9+ macrophage_Healthy	L05	B	B	1517
+CXCL9+ macrophage_Healthy	L06	Plasma	Plasma	325
+CXCL9+ macrophage_Healthy	L07	T	T	9921
+CXCL9+ macrophage_Healthy	L08	NK/ILC	NK/ILC	1055
+CXCL9+ macrophage_Healthy	L09	Myeloid	Myeloid	10920
+CXCL9+ macrophage_Healthy	L10	Muscle	Muscle	11
+CXCL9+ macrophage_Healthy	L11	Neural	Neural	175
+CXCL9+ macrophage_Periodontitis	FOCAL	Macrophage CXCL9+	Myeloid	447
+CXCL9+ macrophage_Periodontitis	L01	Fibro-stroma	Fibro-stroma	11519
+CXCL9+ macrophage_Periodontitis	L02	Epithelial	Epithelial	4876
+CXCL9+ macrophage_Periodontitis	L03	Endothelium	Endothelium	11662
+CXCL9+ macrophage_Periodontitis	L04	Mural	Mural	4316
+CXCL9+ macrophage_Periodontitis	L05	B	B	4912
+CXCL9+ macrophage_Periodontitis	L06	Plasma	Plasma	8974
+CXCL9+ macrophage_Periodontitis	L07	T	T	32430
+CXCL9+ macrophage_Periodontitis	L08	NK/ILC	NK/ILC	1985
+CXCL9+ macrophage_Periodontitis	L09	Myeloid	Myeloid	17283
+CXCL9+ macrophage_Periodontitis	L11	Neural	Neural	57
+Mast cell_Healthy	FOCAL	Mast cell	Myeloid	1896
+Mast cell_Healthy	L01	Fibro-stroma	Fibro-stroma	10956
+Mast cell_Healthy	L02	Epithelial	Epithelial	4349
+Mast cell_Healthy	L03	Endothelium	Endothelium	17314
+Mast cell_Healthy	L04	Mural	Mural	3668
+Mast cell_Healthy	L05	B	B	1517
+Mast cell_Healthy	L06	Plasma	Plasma	325
+Mast cell_Healthy	L07	T	T	9921
+Mast cell_Healthy	L08	NK/ILC	NK/ILC	1055
+Mast cell_Healthy	L09	Myeloid	Myeloid	9451
+Mast cell_Healthy	L10	Muscle	Muscle	11
+Mast cell_Healthy	L11	Neural	Neural	175
+Mast cell_Periodontitis	FOCAL	Mast cell	Myeloid	2752
+Mast cell_Periodontitis	L01	Fibro-stroma	Fibro-stroma	11519
+Mast cell_Periodontitis	L02	Epithelial	Epithelial	4876
+Mast cell_Periodontitis	L03	Endothelium	Endothelium	11662
+Mast cell_Periodontitis	L04	Mural	Mural	4316
+Mast cell_Periodontitis	L05	B	B	4912
+Mast cell_Periodontitis	L06	Plasma	Plasma	8974
+Mast cell_Periodontitis	L07	T	T	32430
+Mast cell_Periodontitis	L08	NK/ILC	NK/ILC	1985
+Mast cell_Periodontitis	L09	Myeloid	Myeloid	14978
+Mast cell_Periodontitis	L11	Neural	Neural	57
+NI6_Healthy	F01	Venous endothelial cell COL15A1+	Endothelium	2537
+NI6_Healthy	F02	Junctional keratinocyte ODAM+	Epithelial	281
+NI6_Healthy	F03	Fibroblast CXCL13/CXCL6+	Fibro-stroma	4073
+NI6_Healthy	F04	Fibroblast TNFRSF11B+	Fibro-stroma	464
+NI6_Healthy	F05	Fibroblast PRSS35+	Fibro-stroma	932
+NI6_Healthy	F06	Fibroblast ASIP+	Fibro-stroma	391
+NI6_Healthy	L01	Fibro-stroma	Fibro-stroma	5096
+NI6_Healthy	L02	Epithelial	Epithelial	4068
+NI6_Healthy	L03	Endothelium	Endothelium	14777
+NI6_Healthy	L04	Mural	Mural	3668
+NI6_Healthy	L05	B	B	1517
+NI6_Healthy	L06	Plasma	Plasma	325
+NI6_Healthy	L07	T	T	9921
+NI6_Healthy	L08	NK/ILC	NK/ILC	1055
+NI6_Healthy	L09	Myeloid	Myeloid	11347
+NI6_Healthy	L10	Muscle	Muscle	11
+NI6_Healthy	L11	Neural	Neural	175
+NI6_Periodontitis	F01	Venous endothelial cell COL15A1+	Endothelium	2067
+NI6_Periodontitis	F02	Junctional keratinocyte ODAM+	Epithelial	1169
+NI6_Periodontitis	F03	Fibroblast CXCL13/CXCL6+	Fibro-stroma	5413
+NI6_Periodontitis	F04	Fibroblast TNFRSF11B+	Fibro-stroma	34
+NI6_Periodontitis	F05	Fibroblast PRSS35+	Fibro-stroma	885
+NI6_Periodontitis	F06	Fibroblast ASIP+	Fibro-stroma	79
+NI6_Periodontitis	L01	Fibro-stroma	Fibro-stroma	5108
+NI6_Periodontitis	L02	Epithelial	Epithelial	3707
+NI6_Periodontitis	L03	Endothelium	Endothelium	9595
+NI6_Periodontitis	L04	Mural	Mural	4316
+NI6_Periodontitis	L05	B	B	4912
+NI6_Periodontitis	L06	Plasma	Plasma	8974
+NI6_Periodontitis	L07	T	T	32430
+NI6_Periodontitis	L08	NK/ILC	NK/ILC	1985
+NI6_Periodontitis	L09	Myeloid	Myeloid	17730
+NI6_Periodontitis	L11	Neural	Neural	57
+Neutrophil_Healthy	FOCAL	Neutrophil	Myeloid	5117
+Neutrophil_Healthy	L01	Fibro-stroma	Fibro-stroma	10956
+Neutrophil_Healthy	L02	Epithelial	Epithelial	4349
+Neutrophil_Healthy	L03	Endothelium	Endothelium	17314
+Neutrophil_Healthy	L04	Mural	Mural	3668
+Neutrophil_Healthy	L05	B	B	1517
+Neutrophil_Healthy	L06	Plasma	Plasma	325
+Neutrophil_Healthy	L07	T	T	9921
+Neutrophil_Healthy	L08	NK/ILC	NK/ILC	1055
+Neutrophil_Healthy	L09	Myeloid	Myeloid	6230
+Neutrophil_Healthy	L10	Muscle	Muscle	11
+Neutrophil_Healthy	L11	Neural	Neural	175
+Neutrophil_Periodontitis	FOCAL	Neutrophil	Myeloid	787
+Neutrophil_Periodontitis	L01	Fibro-stroma	Fibro-stroma	11519
+Neutrophil_Periodontitis	L02	Epithelial	Epithelial	4876
+Neutrophil_Periodontitis	L03	Endothelium	Endothelium	11662
+Neutrophil_Periodontitis	L04	Mural	Mural	4316
+Neutrophil_Periodontitis	L05	B	B	4912
+Neutrophil_Periodontitis	L06	Plasma	Plasma	8974
+Neutrophil_Periodontitis	L07	T	T	32430
+Neutrophil_Periodontitis	L08	NK/ILC	NK/ILC	1985
+Neutrophil_Periodontitis	L09	Myeloid	Myeloid	16943
+Neutrophil_Periodontitis	L11	Neural	Neural	57
+same_L2_Healthy	L01	Fibro-stroma	Fibro-stroma	10956
+same_L2_Healthy	L02	Epithelial	Epithelial	4349
+same_L2_Healthy	L03	Endothelium	Endothelium	17314
+same_L2_Healthy	L04	Mural	Mural	3668
+same_L2_Healthy	L05	B	B	1517
+same_L2_Healthy	L06	Plasma	Plasma	325
+same_L2_Healthy	L07	T	T	9921
+same_L2_Healthy	L08	NK/ILC	NK/ILC	1055
+same_L2_Healthy	L09	Myeloid	Myeloid	11347
+same_L2_Healthy	L10	Neural	Neural	175
+same_L2_Healthy	L11	Muscle	Muscle	11
+same_L2_PD	L01	Fibro-stroma	Fibro-stroma	11519
+same_L2_PD	L02	Epithelial	Epithelial	4876
+same_L2_PD	L03	Endothelium	Endothelium	11662
+same_L2_PD	L04	Mural	Mural	4316
+same_L2_PD	L05	B	B	4912
+same_L2_PD	L06	Plasma	Plasma	8974
+same_L2_PD	L07	T	T	32430
+same_L2_PD	L08	NK/ILC	NK/ILC	1985
+same_L2_PD	L09	Myeloid	Myeloid	17730
+same_L2_PD	L10	Neural	Neural	57

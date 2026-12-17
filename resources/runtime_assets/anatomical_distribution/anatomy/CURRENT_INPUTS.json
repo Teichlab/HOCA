@@ -1,0 +1,88 @@
+{
+  "healthy_atlas": "${HOCA_DATA}/analyses/healthy_annotations/non_pulp_fibroblast_release_E4b/Atlas/HOCA_Atlas_Healthy_E4b_labels.h5ad",
+  "metadata": "${HOCA_DATA}/metadata/current/sample_metadata.tsv",
+  "metadata_sha256": "21ea804b309438ee397738ce1c2752fb24edb6728252f521bebc003b4d6331c6",
+  "lineage_inputs": [
+    {
+      "code": "H01",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/non_pulp_fibroblast/Healthy/HOCA_H01_non_pulp_fibroblast_E4b_all_genes_20261115.h5ad",
+      "bytes": 371249060,
+      "mtime_ns": 1795458982456916029,
+      "cells": 63972
+    },
+    {
+      "code": "H02",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/candidate_missing_disease_labels_v2.7.19/non_gland_epithelium/Healthy/HOCA_non_gland_epithelium_healthy_all_genes_v2.7.19.h5ad",
+      "bytes": 369247771,
+      "mtime_ns": 1795458982996915243,
+      "cells": 40971
+    },
+    {
+      "code": "H03",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/markers/gland_epithelium/HOCA_H03_gland_epithelium_all_genes_markers.h5ad",
+      "bytes": 372641530,
+      "mtime_ns": 1795458983532914463,
+      "cells": 55203
+    },
+    {
+      "code": "H04",
+      "path": "${HOCA_DATA}/analyses/workflows/D04_disease_pulp_stroma/candidate_NGF_node_nomenclature_v2.7.23/Healthy/HOCA_pulp_stroma_healthy_all_genes_v2.7.23.h5ad",
+      "bytes": 285922073,
+      "mtime_ns": 1795458984072913678,
+      "cells": 53115
+    },
+    {
+      "code": "H05",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/markers/mural/HOCA_H05_mural_all_genes_markers.h5ad",
+      "bytes": 133560165,
+      "mtime_ns": 1795458984492913067,
+      "cells": 27162
+    },
+    {
+      "code": "H06",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/markers/t_nk_ilc/HOCA_H06_t_nk_ilc_all_genes_markers.h5ad",
+      "bytes": 916027026,
+      "mtime_ns": 1795458985424911712,
+      "cells": 181571
+    },
+    {
+      "code": "H07",
+      "path": "${HOCA_DATA}/analyses/workflows/D07_disease_b_plasma/candidate_healthy_gc_pc_refinement_v2.7.30/Healthy/HOCA_b_plasma_healthy_all_genes_v2.7.30.h5ad",
+      "bytes": 948926148,
+      "mtime_ns": 1795458986592910014,
+      "cells": 139484
+    },
+    {
+      "code": "H08",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/markers/myeloid/HOCA_H08_myeloid_all_genes_markers.h5ad",
+      "bytes": 189844920,
+      "mtime_ns": 1795458987260909043,
+      "cells": 35680
+    },
+    {
+      "code": "H09",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/markers/endothelium/HOCA_H09_endothelium_all_genes_markers.h5ad",
+      "bytes": 390411131,
+      "mtime_ns": 1795458987716908380,
+      "cells": 64794
+    },
+    {
+      "code": "H10",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/markers/neural/HOCA_H10_neural_all_genes_markers.h5ad",
+      "bytes": 66579690,
+      "mtime_ns": 1795458988104907817,
+      "cells": 11037
+    },
+    {
+      "code": "H11",
+      "path": "${HOCA_DATA}/analyses/healthy_annotations/markers/muscle/HOCA_H11_muscle_all_genes_markers.h5ad",
+      "bytes": 13902828,
+      "mtime_ns": 1795458988324907497,
+      "cells": 1246
+    }
+  ],
+  "healthy_cells": 674235,
+  "healthy_states": 131,
+  "healthy_samples": 141,
+  "seed": 100
+}

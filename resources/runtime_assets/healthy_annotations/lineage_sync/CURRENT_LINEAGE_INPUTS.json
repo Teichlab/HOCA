@@ -1,0 +1,874 @@
+[
+  {
+    "code": "H01",
+    "lineage": "non_pulp_fibroblast",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H01_non_pulp_fibroblast_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/non_pulp_fibroblast/Healthy/HOCA_H01_non_pulp_fibroblast_E4b_all_genes_20261115.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/healthy_annotations/non_pulp_fibroblast/Healthy/H01_non_pulp_fibroblast.ipynb",
+    "cells": 63972,
+    "labels": 13,
+    "source_stat": [
+      370979256,
+      1794744784986076118
+    ],
+    "annotation_sha256": "835ecefcd715d306ddd7f6faea253a692982a7f29394c3f3b068c2b32d727375",
+    "palette": {
+      "celltype_level3": {
+        "Non-pulp stroma": "#4E79A7"
+      },
+      "celltype_level4": {
+        "Peri-epithelial fibroblast GREM2+": "#4AAE79",
+        "Stress-responsive fibroblast": "#E39C37",
+        "Perivascular fibroblast": "#9E7BB5",
+        "Universal fibroblast": "#8EA4B6",
+        "Inflammatory fibroblast": "#C43C39",
+        "Fibroblast CXCL13/CXCL6+": "#B56C5E",
+        "Fibroblast PRSS35+": "#4EA7B7",
+        "Fibroblast WNT16+": "#8F2D2E",
+        "Peri-epithelial fibroblast TNFRSF11B+": "#7B4EA3",
+        "Peri-epithelial fibroblast ASIP+": "#D49A2A",
+        "FRC-like fibroblast CXCL13/CCL19+": "#2F8F83",
+        "Perineural fibroblast": "#8A9466",
+        "Antigen-presenting fibroblast": "#4F6FAE"
+      }
+    }
+  },
+  {
+    "code": "J01",
+    "lineage": "non_pulp_fibroblast",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J01_non_pulp_fibroblast_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/non_pulp_fibroblast/node3_1_Perivascular_20261115/Joint/HOCA_J01_E4b_synchronized_all_genes_20261115.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/healthy_annotations/non_pulp_fibroblast/node3_1_Perivascular_20261115/Joint/notebooks/HOCA_J01_E4b_synchronized_recursive_annotation.ipynb",
+    "cells": 154575,
+    "labels": 14,
+    "source_stat": [
+      1006512545,
+      1794750841328430623
+    ],
+    "annotation_sha256": "40c533d96d9c4f1f02d740c470fd2810f0f7aaff47c285dc7f3d2f9916e3e169",
+    "palette": {
+      "celltype_level3": {
+        "Non-pulp stroma": "#2166AC"
+      },
+      "celltype_level4": {
+        "Peri-epithelial fibroblast GREM2+": "#4AAE79",
+        "Stress-responsive fibroblast": "#E39C37",
+        "Perivascular fibroblast": "#9E7BB5",
+        "Universal fibroblast": "#8EA4B6",
+        "Inflammatory fibroblast": "#C43C39",
+        "Fibroblast CXCL13/CXCL6+": "#B56C5E",
+        "Fibroblast PRSS35+": "#4EA7B7",
+        "Fibroblast WNT16+": "#8F2D2E",
+        "Peri-epithelial fibroblast TNFRSF11B+": "#7B4EA3",
+        "Peri-epithelial fibroblast ASIP+": "#D49A2A",
+        "FRC-like fibroblast CXCL13/CCL19+": "#2F8F83",
+        "Perineural fibroblast": "#8A9466",
+        "Antigen-presenting fibroblast": "#4F6FAE",
+        "Myofibroblast CTHRC1/ADAMTS12+": "#C23B8A"
+      }
+    }
+  },
+  {
+    "code": "H02",
+    "lineage": "non_gland_epithelium",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H02_non_gland_epithelium_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/candidate_missing_disease_labels_v2.7.19/non_gland_epithelium/Healthy/HOCA_non_gland_epithelium_healthy_all_genes_v2.7.19.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/non_gland_epithelium_healthy_05b8_healthy_non_gland_epithelium_scvi_cell_cycle_covariates_pitx2_mhcii_merged_reference_v2.2.8.ipynb",
+    "cells": 40971,
+    "labels": 16,
+    "source_stat": [
+      369023093,
+      1794707896281072818
+    ],
+    "annotation_sha256": "2ddafe243a497e4ab318a326089ce75421ffb783501c98afa4474ad0ecd3a5b5",
+    "palette": {
+      "celltype_level3": {
+        "Basal epithelium": "#1F4E79",
+        "Junctional epithelium": "#00897B",
+        "Specialized epithelium": "#B7791F",
+        "Suprabasal epithelium": "#A33A5B"
+      },
+      "celltype_level4": {
+        "Basal keratinocyte": "#1B7837",
+        "Basal keratinocyte CCL2+": "#E1E6A3",
+        "Basal keratinocyte MHC-II+": "#C5D982",
+        "Basal keratinocyte WIF1+ KRT23+": "#0B6E4F",
+        "Basal junctional keratinocyte FDCSP+": "#5E8B63",
+        "Junctional keratinocyte ODAM+": "#79B96F",
+        "Parabasal keratinocyte": "#4F9F5A",
+        "Suprabasal keratinocyte": "#005A32",
+        "Differentiating keratinocyte": "#A0C96D",
+        "Suprabasal keratinocyte TJP1+": "#2E7D46",
+        "Keratinocyte KRT36+": "#8CA35A",
+        "Keratinocyte KRT78+": "#C0785A",
+        "Ciliated epithelial cell": "#B58A4A",
+        "Merkel cell": "#6b6ecf",
+        "Keratinocyte CCL20+": "#393b79",
+        "Epithelium SCGB3A1+": "#2F6F73"
+      }
+    }
+  },
+  {
+    "code": "J02",
+    "lineage": "non_gland_epithelium",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J02_non_gland_epithelium_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/candidate_missing_disease_labels_v2.7.19/non_gland_epithelium/Joint/HOCA_non_gland_epithelium_joint_all_genes_v2.7.19.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J02_non_gland_epithelium_Joint_final_v2.7.19.ipynb",
+    "cells": 202025,
+    "labels": 26,
+    "source_stat": [
+      1822100890,
+      1794710730942441568
+    ],
+    "annotation_sha256": "f63ca8ee588498f0e4690e1b1d49aeb064a90413a770b3b63e5a73997b1aa3f4",
+    "palette": {
+      "celltype_level1": {
+        "Non-immune": "#2166AC"
+      },
+      "celltype_level2": {
+        "Epithelial": "#2166AC"
+      },
+      "celltype_level3": {
+        "Basal epithelium": "#D95F02",
+        "HNSCC-associated epithelial": "#2166AC",
+        "Junctional epithelium": "#762A83",
+        "Specialized epithelium": "#1B7837",
+        "Suprabasal epithelium": "#B2182B"
+      },
+      "celltype_level4": {
+        "Basal keratinocyte": "#1B7837",
+        "Basal keratinocyte CCL2+": "#E1E6A3",
+        "Basal keratinocyte MHC-II+": "#C5D982",
+        "Basal keratinocyte WIF1+ KRT23+": "#0B6E4F",
+        "Basal junctional keratinocyte FDCSP+": "#5E8B63",
+        "Junctional keratinocyte ODAM+": "#79B96F",
+        "Parabasal keratinocyte": "#4F9F5A",
+        "Suprabasal keratinocyte": "#005A32",
+        "Differentiating keratinocyte": "#A0C96D",
+        "Suprabasal keratinocyte TJP1+": "#2E7D46",
+        "Keratinocyte KRT36+": "#8CA35A",
+        "Keratinocyte KRT78+": "#C0785A",
+        "Ciliated epithelial cell": "#B58A4A",
+        "Merkel cell": "#6b6ecf",
+        "Keratinocyte CCL20+": "#393b79",
+        "Epithelium SCGB3A1+": "#2F6F73",
+        "Basal-like keratinocyte AKR1C1+": "#D19C63",
+        "Basal-like keratinocyte": "#5254a3",
+        "Basal keratinocyte FSCN1+": "#009251",
+        "Basal-like keratinocyte GPNMB+": "#25a64c",
+        "Epithelial cell POU2F3+": "#6fb779",
+        "IFN-responsive basal epithelium": "#85b945",
+        "Keratinocyte PI3+": "#d3da77",
+        "Keratinocyte MUC1+ KRT78+": "#7ba680",
+        "Keratinocyte MUC1+": "#c5a472",
+        "Basal-like keratinocyte VEGFA+": "#a35c3e"
+      }
+    }
+  },
+  {
+    "code": "H03",
+    "lineage": "gland_epithelium",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H03_gland_epithelium_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/gland_epithelium/HOCA_H03_gland_epithelium_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/gland_epithelium_healthy_05c6_healthy_gland_epithelium_scvi_cell_cycle_covariates_rebuilt_reference_v2.2.3.ipynb",
+    "cells": 55203,
+    "labels": 13,
+    "source_stat": [
+      372425469,
+      1794680094122625108
+    ],
+    "annotation_sha256": "afcefda30f744584272b409628d359af27a30263ec367ef8c4170a2ada4c6279",
+    "palette": {
+      "celltype_level3": {
+        "Ductal epithelium": "#1F4E79",
+        "Myoepithelium": "#4A4A4A",
+        "Acinar epithelium": "#D55E00"
+      },
+      "celltype_level4": {
+        "Basal duct cell": "#1F4E79",
+        "Ductal epithelial cell ERBB4+": "#7A5195",
+        "Striated duct cell": "#D55E00",
+        "Intercalated duct cell": "#2A6FBB",
+        "Luminal excretory duct cell": "#C23B22",
+        "Ductal epithelial cell MHC-II+": "#A23B72",
+        "Ionocyte": "#00897B",
+        "Myoepithelial cell": "#4A4A4A",
+        "Serous acinar cell HTN1/HTN3-high": "#E69F00",
+        "Acinar cell MEIS2-high": "#3A7D44",
+        "Seromucous acinar cell": "#C24E9A",
+        "Mucous acinar cell MUC5B+ TFF3-high": "#00A6D6",
+        "Mucous acinar cell MUC5B+ TFF3-low": "#9A6700"
+      }
+    }
+  },
+  {
+    "code": "J03",
+    "lineage": "gland_epithelium",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J03_gland_epithelium_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/workflows/D03_disease_gland_epithelium/candidate_joint_node18_nomenclature_v2.7.20/HOCA_gland_epithelium_joint_all_genes_v2.7.20.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/D03_disease_gland_epithelium/candidate_joint_node18_nomenclature_v2.7.20/notebooks/HOCA_J03_gland_epithelium_Joint_final_v2.7.20.ipynb",
+    "cells": 116788,
+    "labels": 22,
+    "source_stat": [
+      769764702,
+      1794680094278624917
+    ],
+    "annotation_sha256": "6e2271ed9c35bf78c7ef13c642abc4ad6f12690870a2460010e7f455cc9c19c7",
+    "palette": {
+      "celltype_level1": {
+        "Non-immune": "#2166AC"
+      },
+      "celltype_level2": {
+        "Epithelial": "#2166AC"
+      },
+      "celltype_level3": {
+        "Acinar epithelium": "#D95F02",
+        "Ductal epithelium": "#1B7837",
+        "Glandular epithelial cell": "#762A83",
+        "Myoepithelium": "#666666"
+      },
+      "celltype_level4": {
+        "Serous acinar cell HTN1/HTN3-high": "#E69F00",
+        "Seromucous acinar cell": "#C24E9A",
+        "Acinar cell MEIS2-high": "#3A7D44",
+        "Mucous acinar cell MUC5B+ TFF3-high": "#00A6D6",
+        "Mucous acinar cell MUC5B+ TFF3-low": "#9A6700",
+        "Intercalated duct cell": "#2A6FBB",
+        "Ductal epithelial cell MHC-II+": "#A23B72",
+        "Basal duct cell": "#1F4E79",
+        "Ductal epithelial cell ERBB4+": "#7A5195",
+        "Striated duct cell": "#D55E00",
+        "Luminal excretory duct cell": "#C23B22",
+        "Ionocyte": "#00897B",
+        "Myoepithelial cell": "#4A4A4A",
+        "Salivary epithelial cell KRT14/ACTA2/EN1+": "#2439A8",
+        "Salivary epithelial cell KIT/EN1+": "#416B99",
+        "Salivary epithelial cell EN1+": "#AD5800",
+        "Salivary epithelial cell KRT14/NTRK2+": "#677824",
+        "Salivary epithelial cell KRT15/SPINK5+": "#794D71",
+        "Salivary epithelial cell ADARB2/SDK1+": "#087C8B",
+        "Salivary epithelial cell ACAN/COL9A2+": "#8E4771",
+        "Salivary epithelial cell BMPR1B/COL9A2+": "#7F653F",
+        "Salivary epithelial cell ALOX15B/MUCL1+": "#218340"
+      }
+    }
+  },
+  {
+    "code": "H04",
+    "lineage": "pulp_stroma",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H04_pulp_stroma_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/workflows/D04_disease_pulp_stroma/candidate_NGF_node_nomenclature_v2.7.23/Healthy/HOCA_pulp_stroma_healthy_all_genes_v2.7.23.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/pulp_stroma_healthy_05d3_healthy_pulp_stroma_scvi_cell_cycle_covariates_reference_v2.2.3.ipynb",
+    "cells": 53115,
+    "labels": 6,
+    "source_stat": [
+      285708751,
+      1794754695090012139
+    ],
+    "annotation_sha256": "68e70df525bb18867df3538d4854abb513b6e8f4372184fb4ad01edf673ac77a",
+    "palette": {
+      "celltype_level3": {
+        "Pulp stroma": "#4B6575"
+      },
+      "celltype_level4": {
+        "Pulp stromal cell RSPO2+": "#146B8C",
+        "Pulp stromal cell NGF+": "#C84D3A",
+        "Apical papilla-like cell GPC6+": "#D89C00",
+        "Pulp stromal cell SPARCL1+": "#6B4FA1",
+        "ECM-producing stromal cell IBSP+": "#238B57",
+        "Odontoblast": "#A13B72"
+      }
+    },
+    "numeric_resave_validation": "${HOCA_DATA}/analyses/healthy_annotations/notebook_execution_closure_20261115/EXECUTION_RECEIPTS.json",
+    "current_H5AD_sha256": "55b0246c1e784b9a467d791421531ce826f9256fa9c94833dbbfd5d2bcb33332"
+  },
+  {
+    "code": "J04",
+    "lineage": "pulp_stroma",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J04_pulp_stroma_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/workflows/D04_disease_pulp_stroma/candidate_NGF_node_nomenclature_v2.7.23/Joint/HOCA_pulp_stroma_joint_all_genes_v2.7.23.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J04_pulp_stroma_Joint_final_v2.7.23.ipynb",
+    "cells": 64367,
+    "labels": 6,
+    "source_stat": [
+      347174512,
+      1794755229369139413
+    ],
+    "annotation_sha256": "08743cf056ca340c8a34d707fefd548f53d4fd2933146430bc9e60d82c592c61",
+    "palette": {
+      "celltype_level4": {
+        "Pulp stromal cell RSPO2+": "#146B8C",
+        "Pulp stromal cell NGF+": "#C84D3A",
+        "Apical papilla-like cell GPC6+": "#D89C00",
+        "Pulp stromal cell SPARCL1+": "#6B4FA1",
+        "ECM-producing stromal cell IBSP+": "#238B57",
+        "Odontoblast": "#A13B72"
+      }
+    },
+    "numeric_resave_validation": "${HOCA_DATA}/analyses/healthy_annotations/notebook_execution_closure_20261115/EXECUTION_RECEIPTS.json",
+    "current_H5AD_sha256": "450adf51e7b9d259f7721c914d8c9698ab820b46d3e3411184f322dee1a7903c"
+  },
+  {
+    "code": "H05",
+    "lineage": "mural",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H05_mural_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/mural/HOCA_H05_mural_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/mural_healthy_05e3_healthy_mural_scvi_cell_cycle_covariates_reference_v2.2.3.ipynb",
+    "cells": 27162,
+    "labels": 4,
+    "source_stat": [
+      133298475,
+      1794754918357647398
+    ],
+    "annotation_sha256": "567118835e5f79ffd0bafe7939a992865db390c562c0dede163f4eec8d7313c2",
+    "palette": {
+      "celltype_level3": {
+        "Vascular smooth muscle": "#4B4B4B",
+        "Pericyte": "#168A85"
+      },
+      "celltype_level4": {
+        "Vascular smooth muscle cell": "#4B4B4B",
+        "Pericyte": "#168A85",
+        "Pericyte CCL19/TM4SF1+": "#2858B7",
+        "Pericyte SPARC+": "#A84789"
+      }
+    },
+    "numeric_resave_validation": "${HOCA_DATA}/analyses/healthy_annotations/notebook_execution_closure_20261115/EXECUTION_RECEIPTS.json",
+    "current_H5AD_sha256": "d32a5a2a34325930863f7f319d744b4e9233407259826350bd7aff0f8e031a9a"
+  },
+  {
+    "code": "J05",
+    "lineage": "mural",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J05_mural_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/mural/HOCA_J05_mural_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J05_mural_Joint_final.ipynb",
+    "cells": 58467,
+    "labels": 4,
+    "source_stat": [
+      356903896,
+      1794750847176421066
+    ],
+    "annotation_sha256": "6766122906fedc1c5a925ae97f8aea3ca63c0676341cf0dace9cf3259afa0f99",
+    "palette": {
+      "celltype_level1": {
+        "Non-immune": "#2166AC"
+      },
+      "celltype_level2": {
+        "Mural": "#2166AC"
+      },
+      "celltype_level3": {
+        "Pericyte": "#168A85",
+        "Vascular smooth muscle": "#4B4B4B"
+      },
+      "celltype_level4": {
+        "Pericyte": "#168A85",
+        "Pericyte CCL19/TM4SF1+": "#2858B7",
+        "Pericyte SPARC+": "#A84789",
+        "Vascular smooth muscle cell": "#4B4B4B"
+      }
+    }
+  },
+  {
+    "code": "H06",
+    "lineage": "t_nk_ilc",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H06_t_nk_ilc_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/t_nk_ilc/HOCA_H06_t_nk_ilc_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/t_nk_ilc_healthy_05g2_healthy_t_nk_ilc_scvi_reference_annotation_v2.5.4.executed.ipynb",
+    "cells": 181571,
+    "labels": 23,
+    "source_stat": [
+      915769780,
+      1794742739349097656
+    ],
+    "annotation_sha256": "54828e3808a4d262ba185a296c3e99bc450bb62feb90d511d57b5aad7e72c224",
+    "palette": {
+      "celltype_level3": {
+        "CD4 T cell": "#FFFF00",
+        "Follicular helper T cell": "#004D43",
+        "CD8 T cell": "#BA0900",
+        "Regulatory T cell": "#0AA6D8",
+        "Gamma-delta T cell": "#b5cf6b",
+        "MAIT cell": "#9c9ede",
+        "NK cell": "#00FECF",
+        "Innate lymphoid cell": "#8ca252"
+      },
+      "celltype_level4": {
+        "Naive CD4 T cell": "#C2788D",
+        "Central-memory non-Tfh CD4 T cell": "#9FA65C",
+        "Central-memory pre-Tfh": "#5E8DB8",
+        "GC Tfh": "#5C93A6",
+        "Tfh IL21+": "#4E9B88",
+        "Tfr1-like CD4 T cell": "#4B78A8",
+        "Tfh-like CD4 T cell CXCL13+": "#D7B49E",
+        "Memory CD4 T cell KLRB1+": "#B46AA0",
+        "T cell IL17A+ CSF2+": "#D28B72",
+        "Effector-memory CD4 T cell": "#393b79",
+        "Resting Treg": "#6AA66F",
+        "Effector Treg": "#A6B6D8",
+        "Activated Treg KLRB1+": "#5254a3",
+        "Naive CD8 T cell": "#7B6FAE",
+        "Central-memory CD8 T cell": "#315C8C",
+        "Effector-memory CD8 T cell": "#8D5D9F",
+        "Tissue-resident CD8 T cell": "#637939",
+        "Gamma-delta T cell": "#b5cf6b",
+        "Effector cytotoxic CD8 T cell": "#6b6ecf",
+        "MAIT cell": "#9c9ede",
+        "NK cell CD56+": "#C6A6C9",
+        "NK cell CD16+ CD56dim": "#8B7A5E",
+        "Innate lymphoid cell": "#8ca252"
+      }
+    }
+  },
+  {
+    "code": "J06",
+    "lineage": "t_nk_ilc",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J06_t_nk_ilc_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/t_nk_ilc/HOCA_J06_t_nk_ilc_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J06_t_nk_ilc_Joint_final.ipynb",
+    "cells": 740339,
+    "labels": 26,
+    "source_stat": [
+      4456091297,
+      1794742360573690923
+    ],
+    "annotation_sha256": "ab774caafdde823e59f8b2fd0db6c8b70b98b30533fb89e6a6f8b59bb392df12",
+    "palette": {
+      "celltype_level3": {
+        "CD4 T cell": "#FFFF00",
+        "Follicular helper T cell": "#004D43",
+        "CD8 T cell": "#BA0900",
+        "Regulatory T cell": "#0AA6D8",
+        "Gamma-delta T cell": "#b5cf6b",
+        "MAIT cell": "#9c9ede",
+        "NK cell": "#00FECF",
+        "Innate lymphoid cell": "#8ca252"
+      },
+      "celltype_level4": {
+        "Naive CD4 T cell": "#C2788D",
+        "Central-memory non-Tfh CD4 T cell": "#9FA65C",
+        "Memory CD4 T cell KLRB1+": "#B46AA0",
+        "Effector-memory CD4 T cell": "#393b79",
+        "CD4 T cell IL17A-high": "#cedb9c",
+        "T cell IL17A+ CSF2+": "#D28B72",
+        "Central-memory pre-Tfh": "#5E8DB8",
+        "GC Tfh": "#5C93A6",
+        "Tfh IL21+": "#4E9B88",
+        "Tfr1-like CD4 T cell": "#4B78A8",
+        "Tph-like CD4 T cell CXCL13+": "#4077b6",
+        "Tfh-like CD4 T cell CXCL13+": "#D7B49E",
+        "Resting Treg": "#6AA66F",
+        "Effector Treg": "#A6B6D8",
+        "Activated Treg KLRB1+": "#5254a3",
+        "Naive CD8 T cell": "#7B6FAE",
+        "Central-memory CD8 T cell": "#315C8C",
+        "Effector-memory CD8 T cell": "#8D5D9F",
+        "Effector cytotoxic CD8 T cell": "#6b6ecf",
+        "Tissue-resident CD8 T cell": "#637939",
+        "Exhausted CD8 T cell": "#44719a",
+        "MAIT cell": "#9c9ede",
+        "Gamma-delta T cell": "#b5cf6b",
+        "NK cell CD56+": "#C6A6C9",
+        "NK cell CD16+ CD56dim": "#8B7A5E",
+        "Innate lymphoid cell": "#8ca252"
+      }
+    }
+  },
+  {
+    "code": "H07",
+    "lineage": "b_plasma",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H07_b_plasma_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/workflows/D07_disease_b_plasma/candidate_healthy_gc_pc_refinement_v2.7.30/Healthy/HOCA_b_plasma_healthy_all_genes_v2.7.30.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/b_plasma_healthy_HOCA_H07_b_plasma_annotation_v2.7.30.ipynb",
+    "cells": 139484,
+    "labels": 19,
+    "source_stat": [
+      948685763,
+      1793899321137147557
+    ],
+    "annotation_sha256": "1c729dfe44a40e9bf32970915aa5a8ad841c3810a58002ac482add22562371e6",
+    "palette": {
+      "celltype_level3": {
+        "Plasma cell": "#264653",
+        "Naive B cell": "#1A9641",
+        "Memory B cell": "#D55E00",
+        "Mature B cell": "#542788",
+        "GC B cell": "#8C510A"
+      },
+      "celltype_level4": {
+        "Pre-B-like cell": "#7B3294",
+        "Naive B cell": "#264653",
+        "Activated B cell CD83+": "#2A9D8F",
+        "Naive B cell CCND2+": "#E63946",
+        "Unswitched memory B cell": "#1A9641",
+        "Class-switched memory B cell": "#00A6CA",
+        "Atypical memory B cell": "#A6611A",
+        "Activated B cell": "#C51B7D",
+        "IFN-responsive B cell": "#D55E00",
+        "Dark-zone GC B cell": "#542788",
+        "Intermediate GC B cell": "#4E79A7",
+        "Recycling centrocytes": "#008F8C",
+        "Light-zone GC B cell": "#009E73",
+        "Cycling GC B cell": "#333333",
+        "Plasma cell-committed B cell": "#B07800",
+        "Plasma-cell precursor RGS13+": "#AA4499",
+        "Cycling plasma cell": "#C51B8A",
+        "IgA plasma cell": "#E6AB02",
+        "IgG plasma cell": "#8C510A"
+      }
+    }
+  },
+  {
+    "code": "J07",
+    "lineage": "b_plasma",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J07_b_plasma_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/workflows/D07_disease_b_plasma/candidate_joint_spectral_umap_v2.7.32/Joint/HOCA_b_plasma_joint_all_genes_v2.7.32.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J07_b_plasma_Joint_final_v2.7.33.ipynb",
+    "cells": 565519,
+    "labels": 19,
+    "source_stat": [
+      3402746780,
+      1794755782128236752
+    ],
+    "annotation_sha256": "312afcc93b93d198c9c1a2317d3c2c329d545568fe4641bb517348724a5b5f39",
+    "palette": {
+      "celltype_level3": {
+        "GC B cell": "#FFFF00",
+        "Mature B cell": "#1CE6FF",
+        "Memory B cell": "#FF34FF",
+        "Naive B cell": "#FF4A46",
+        "Plasma cell": "#008941"
+      },
+      "celltype_level4": {
+        "Pre-B-like cell": "#7F7F7F",
+        "Naive B cell": "#1F77B4",
+        "Activated B cell CD83+": "#2A9D8F",
+        "Naive B cell CCND2+": "#2CA02C",
+        "Unswitched memory B cell": "#FF7F0E",
+        "Class-switched memory B cell": "#D62728",
+        "Atypical memory B cell": "#A6611A",
+        "Activated B cell": "#9467BD",
+        "IFN-responsive B cell": "#00A6A6",
+        "Dark-zone GC B cell": "#393B79",
+        "Intermediate GC B cell": "#4E79A7",
+        "Light-zone GC B cell": "#8C6D31",
+        "Cycling GC B cell": "#843C39",
+        "Plasma-cell precursor RGS13+": "#7B4173",
+        "IgA plasma cell": "#31A354",
+        "IgG plasma cell": "#E6550D",
+        "Cycling plasma cell": "#8A3E98",
+        "Recycling centrocytes": "#008F8C",
+        "Plasma cell-committed B cell": "#B07800"
+      }
+    },
+    "numeric_resave_validation": "${HOCA_DATA}/analyses/healthy_annotations/notebook_execution_closure_20261115/EXECUTION_RECEIPTS.json",
+    "current_H5AD_sha256": "b612883712f4564db295a21b24492f4d74f605de3286c54af1ff826ab51c9d5c"
+  },
+  {
+    "code": "H08",
+    "lineage": "myeloid",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H08_myeloid_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/myeloid/HOCA_H08_myeloid_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/myeloid_healthy_05h3_healthy_myeloid_scvi_cell_cycle_covariates_reference_v2.2.3.ipynb",
+    "cells": 35680,
+    "labels": 19,
+    "source_stat": [
+      189612706,
+      1793855290096495363
+    ],
+    "annotation_sha256": "91d5b4d5e2417d03b53e313b6828e13a994d561020cc5fa7b2056ad17406ac03",
+    "palette": {
+      "celltype_level3": {
+        "Monocyte": "#D55E00",
+        "Macrophage": "#009E73",
+        "Dendritic cell": "#0072B2",
+        "Mast cell": "#66A61E",
+        "Granulocyte": "#D73027",
+        "Osteoclast": "#6B4C3B"
+      },
+      "celltype_level4": {
+        "Classical monocyte S100A8+": "#D55E00",
+        "Non-classical monocyte FCGR3A+": "#0072B2",
+        "Macrophage C3+": "#4C78A8",
+        "Resident macrophage FOLR2+": "#009E73",
+        "Macrophage SPP1+": "#CC79A7",
+        "Macrophage CXCL9+": "#7B3294",
+        "cDC1": "#E69F00",
+        "cDC2": "#2AA7C9",
+        "CDC2A IL22RA2+": "#2F4B7C",
+        "DC3": "#A05195",
+        "Langerhans cell CD207+": "#E6005C",
+        "Migratory DC LAMP3+": "#F28E2B",
+        "pDC": "#6A51A3",
+        "DC AXL+ SIGLEC6+": "#1B9E77",
+        "Mast cell": "#66A61E",
+        "Basophil": "#A6761D",
+        "Neutrophil": "#D73027",
+        "Osteoclast": "#6B4C3B",
+        "DC CLEC4A+ LAMP3+": "#5F4690"
+      }
+    }
+  },
+  {
+    "code": "J08",
+    "lineage": "myeloid",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J08_myeloid_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/myeloid/HOCA_J08_myeloid_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J08_myeloid_Joint_final.ipynb",
+    "cells": 191022,
+    "labels": 19,
+    "source_stat": [
+      1105450135,
+      1794755966492084990
+    ],
+    "annotation_sha256": "d0914e0bfed9e222a4a5ca048694c0701e51d53538e6da5c27855d8cc1c302ad",
+    "palette": {
+      "celltype_level1": {
+        "Immune": "#1f77b4"
+      },
+      "celltype_level2": {
+        "Myeloid": "#1f77b4"
+      },
+      "celltype_level3": {
+        "Dendritic cell": "#1f77b4",
+        "Granulocyte": "#ff7f0e",
+        "Macrophage": "#279e68",
+        "Mast cell": "#d62728",
+        "Monocyte": "#aa40fc",
+        "Osteoclast": "#8c564b"
+      },
+      "celltype_level4": {
+        "Classical monocyte S100A8+": "#E41A1C",
+        "Non-classical monocyte FCGR3A+": "#A65628",
+        "Macrophage C3+": "#666666",
+        "Resident macrophage FOLR2+": "#4DAF4A",
+        "Macrophage SPP1+": "#FF7F00",
+        "Macrophage CXCL9+": "#984EA3",
+        "cDC1": "#377EB8",
+        "cDC2": "#1B9E77",
+        "DC3": "#66A61E",
+        "CDC2A IL22RA2+": "#E6AB02",
+        "Langerhans cell CD207+": "#A6761D",
+        "Migratory DC LAMP3+": "#D95F02",
+        "DC CLEC4A+ LAMP3+": "#7570B3",
+        "pDC": "#00A6A6",
+        "DC AXL+ SIGLEC6+": "#E7298A",
+        "Mast cell": "#8C564B",
+        "Basophil": "#9467BD",
+        "Neutrophil": "#17BECF",
+        "Osteoclast": "#B2182B"
+      }
+    },
+    "numeric_resave_validation": "${HOCA_DATA}/analyses/healthy_annotations/notebook_execution_closure_20261115/EXECUTION_RECEIPTS.json",
+    "current_H5AD_sha256": "4424107d6b57a1205cf61a181c11c6f0865595bf3deb00ddccec7b49eddd0e69"
+  },
+  {
+    "code": "H09",
+    "lineage": "endothelium",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H09_endothelium_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/endothelium/HOCA_H09_endothelium_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/endothelium_healthy_05i3_healthy_endothelium_scvi_cell_cycle_covariates_reference_v2.2.3.ipynb",
+    "cells": 64794,
+    "labels": 12,
+    "source_stat": [
+      390180404,
+      1793855287400500448
+    ],
+    "annotation_sha256": "259dc565ba8633df3ebdce58d1d000dd5c3f18ee26eb9d08e281b7cebea6633c",
+    "palette": {
+      "celltype_level3": {
+        "Arterial endothelial cell": "#C62828",
+        "Capillary endothelial cell": "#1565C0",
+        "Venous endothelial cell": "#455A64",
+        "Lymphatic endothelial cell": "#2E7D32"
+      },
+      "celltype_level4": {
+        "Arterial endothelial cell": "#C62828",
+        "Capillary endothelial cell PDGFD+": "#1565C0",
+        "Capillary endothelial cell GPIHBP1+": "#00838F",
+        "Capillary endothelial cell CD36+": "#6A1B9A",
+        "Venous endothelial cell": "#455A64",
+        "Venous endothelial cell IL6+": "#D84315",
+        "Venous endothelial cell DKK3+": "#795548",
+        "Venous endothelial cell COL15A1+": "#AD1457",
+        "Capillary lymphatic endothelial cell CCL21+": "#2E7D32",
+        "Collecting lymphatic endothelial cell NTS+": "#5E35B1",
+        "Valve lymphatic endothelial cell CD24+": "#C2185B",
+        "Downstream-valve lymphatic endothelial cell GJA4+": "#F9A825"
+      }
+    }
+  },
+  {
+    "code": "J09",
+    "lineage": "endothelium",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J09_endothelium_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/endothelium/HOCA_J09_endothelium_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J09_endothelium_Joint_final.ipynb",
+    "cells": 124849,
+    "labels": 12,
+    "source_stat": [
+      854247994,
+      1793855288096499136
+    ],
+    "annotation_sha256": "f34c9e0fc72cd09aef39254ba5177452c83044bb7484fedf44ae1de49473e51a",
+    "palette": {
+      "celltype_level1": {
+        "Non-immune": "#377EB8"
+      },
+      "celltype_level2": {
+        "Endothelium": "#1B9E77"
+      },
+      "celltype_level3": {
+        "Arterial endothelial cell": "#E6AB02",
+        "Capillary endothelial cell": "#1B9E77",
+        "Lymphatic endothelial cell": "#00A6A6",
+        "Venous endothelial cell": "#6B6ECF"
+      },
+      "celltype_level4": {
+        "Arterial endothelial cell": "#E6AB02",
+        "Capillary endothelial cell PDGFD+": "#1B9E77",
+        "Capillary endothelial cell GPIHBP1+": "#A6761D",
+        "Capillary endothelial cell CD36+": "#E41A1C",
+        "Venous endothelial cell": "#6B6ECF",
+        "Venous endothelial cell IL6+": "#D95F02",
+        "Venous endothelial cell DKK3+": "#377EB8",
+        "Venous endothelial cell COL15A1+": "#66A61E",
+        "Capillary lymphatic endothelial cell CCL21+": "#00A6A6",
+        "Collecting lymphatic endothelial cell NTS+": "#1F78B4",
+        "Valve lymphatic endothelial cell CD24+": "#E7298A",
+        "Downstream-valve lymphatic endothelial cell GJA4+": "#984EA3"
+      }
+    }
+  },
+  {
+    "code": "H10",
+    "lineage": "neural",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H10_neural_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/neural/HOCA_H10_neural_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/neural_healthy_05j3_healthy_neural_scvi_cell_cycle_covariates_reference_v2.2.3.ipynb",
+    "cells": 11037,
+    "labels": 3,
+    "source_stat": [
+      66325121,
+      1793093652171860051
+    ],
+    "annotation_sha256": "b800268f096fb23748e1f2f5ccff59ac8c92f7d4e5bcc0fdead195cfa784b82c",
+    "palette": {
+      "celltype_level3": {
+        "Schwann cell": "#1769AA",
+        "Melanocyte": "#B02A72"
+      },
+      "celltype_level4": {
+        "Melanocyte": "#B02A72",
+        "Myelinating Schwann cell": "#1769AA",
+        "Non-myelinating Schwann cell": "#D9822B"
+      }
+    }
+  },
+  {
+    "code": "J10",
+    "lineage": "neural",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J10_neural_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/neural/HOCA_J10_neural_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J10_neural_Joint_final.ipynb",
+    "cells": 15102,
+    "labels": 3,
+    "source_stat": [
+      90565868,
+      1793093842739432733
+    ],
+    "annotation_sha256": "8044d76d9ea1435e8ba8c24c43a8e6aaf6208cc9fd1cbfd0079be9510281d764",
+    "palette": {
+      "celltype_level1": {
+        "Non-immune": "#2166AC"
+      },
+      "celltype_level2": {
+        "Neural": "#2166AC"
+      },
+      "celltype_level3": {
+        "Schwann cell": "#2166AC",
+        "Melanocyte": "#D95F02"
+      },
+      "celltype_level4": {
+        "Non-myelinating Schwann cell": "#1B9E77",
+        "Myelinating Schwann cell": "#377EB8",
+        "Melanocyte": "#E6AB02"
+      }
+    }
+  },
+  {
+    "code": "H11",
+    "lineage": "muscle",
+    "scope": "Healthy",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Healthy/HOCA_H11_muscle_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/healthy_annotations/markers/muscle/HOCA_H11_muscle_all_genes_markers.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/muscle_healthy_05k2_healthy_muscle_scvi_reference_cell_cycle_covariates_v2.2.3.ipynb",
+    "cells": 1246,
+    "labels": 3,
+    "source_stat": [
+      13661086,
+      1793093652427859481
+    ],
+    "annotation_sha256": "44a65c91d31b975272e9715dbb4beb89709c1499f2e01667e6827b022939016e",
+    "palette": {
+      "celltype_level3": {
+        "Skeletal muscle": "#4A4A4A"
+      },
+      "celltype_level4": {
+        "Skeletal muscle satellite cell": "#1F5A9D",
+        "Fast skeletal muscle cell": "#C43C35",
+        "Slow skeletal muscle cell": "#2D7F4F"
+      }
+    }
+  },
+  {
+    "code": "J11",
+    "lineage": "muscle",
+    "scope": "Joint",
+    "alias": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/final_081026/h5ad/Joint/HOCA_J11_muscle_all_genes_final_081026.h5ad",
+    "resolved_h5ad": "${HOCA_DATA}/analyses/workflows/D11_disease_muscle/candidate_identity_merges_v2.7.24/Joint/HOCA_muscle_joint_all_genes_v2.7.24.h5ad",
+    "notebook": "${HOCA_DATA}/analyses/workflows/ALL_LINEAGES_joint_scvi_healthy_reference_consolidation/notebooks/HOCA_J11_muscle_Joint_final_v2.7.24.ipynb",
+    "cells": 2201,
+    "labels": 3,
+    "source_stat": [
+      12990340,
+      1793093843059432012
+    ],
+    "annotation_sha256": "b3b56d418a95d6ffd009c4568335eea88a14ded8d4bf7535f43e9feb1f852105",
+    "palette": {
+      "celltype_level1": {
+        "Non-immune": "#2166AC"
+      },
+      "celltype_level2": {
+        "Muscle": "#2166AC"
+      },
+      "celltype_level3": {
+        "Skeletal muscle": "#2166AC"
+      },
+      "celltype_level4": {
+        "Skeletal muscle satellite cell": "#1F5A9D",
+        "Fast skeletal muscle cell": "#C43C35",
+        "Slow skeletal muscle cell": "#2D7F4F"
+      }
+    }
+  }
+]

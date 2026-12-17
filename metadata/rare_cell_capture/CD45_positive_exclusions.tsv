@@ -1,0 +1,6 @@
+sample_id	study_current	enrichment_target_reviewed	sorting_method_audited	processing_primary_evidence	processing_verification_status	excluded_healthy_cells
+GSM4138168	Cillo et al. 2020	live CD45-positive cells	FACS (MoFlo Astrios)	https://pmc.ncbi.nlm.nih.gov/articles/PMC7201194/; https://doi.org/10.1016/j.immuni.2019.11.014	primary_article_and_repository_verified	3523
+GSM4138169	Cillo et al. 2020	live CD45-positive cells	FACS (MoFlo Astrios)	https://pmc.ncbi.nlm.nih.gov/articles/PMC7201194/; https://doi.org/10.1016/j.immuni.2019.11.014	primary_article_and_repository_verified	2763
+GSM4138170	Cillo et al. 2020	live CD45-positive cells	FACS (MoFlo Astrios)	https://pmc.ncbi.nlm.nih.gov/articles/PMC7201194/; https://doi.org/10.1016/j.immuni.2019.11.014	primary_article_and_repository_verified	3276
+GSM4138171	Cillo et al. 2020	live CD45-positive cells	FACS (MoFlo Astrios)	https://pmc.ncbi.nlm.nih.gov/articles/PMC7201194/; https://doi.org/10.1016/j.immuni.2019.11.014	primary_article_and_repository_verified	2813
+GSM4138172	Cillo et al. 2020	live CD45-positive cells	FACS (MoFlo Astrios)	https://pmc.ncbi.nlm.nih.gov/articles/PMC7201194/; https://doi.org/10.1016/j.immuni.2019.11.014	primary_article_and_repository_verified	3106

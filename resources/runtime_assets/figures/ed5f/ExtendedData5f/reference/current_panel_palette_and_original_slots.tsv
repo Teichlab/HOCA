@@ -1,0 +1,23 @@
+celltype_level4	historical_label	display_label	fill_color	outline_color	original_main_inclusion	original_top_order	native_release_color_unchanged	registered_order
+Universal fibroblast	Universal fib	Universal fibroblast	#424242	#2c2c2c	True	7	#424242	0
+Peri-epithelial fibroblast GREM2+	Peri-epithelial fib	"Peri-epithelial
+fibroblast GREM2+"	#2E7D32	#1e5221	True	6	#2E7D32	1
+Perivascular fibroblast	Perivascular fib	Perivascular fibroblast	#5E35B1	#3e2375	True	1	#5E35B1	2
+Stress-responsive fibroblast	Stress-responsive fib	"Stress-responsive
+fibroblast"	#F57C00	#a25200	True	5	#F57C00	3
+Inflammatory fibroblast	Inflammatory fib	Inflammatory fibroblast	#D73027	#8e201a	False	-1	#D73027	4
+Fibroblast CXCL13/CXCL6+	CXCL6+ fib	"Fibroblast
+CXCL13/CXCL6+"	#AD1457	#720d39	True	3	#AD1457	5
+Fibroblast PRSS35+	PRSS35+ fib	Fibroblast PRSS35+	#00838F	#00565e	True	2	#00838F	6
+Fibroblast WNT16+	WNT16+ fib	Fibroblast WNT16+	#8E2C2C	#5e1d1d	False	-1	#8E2C2C	7
+Myofibroblast CTHRC1/ADAMTS12+	CTHRC1+ myofib	"Myofibroblast
+CTHRC1/ADAMTS12+"	#ffbb78	#a87b4f	True	4	#ffbb78	8
+FRC-like fibroblast CXCL13/CCL19+	CCL21+ FRC-like fib	"FRC-like fibroblast
+CXCL13/CCL19+"	#00796B	#005047	False	-1	#00796B	9
+Antigen-presenting fibroblast	Antigen-presenting fib	"Antigen-presenting
+fibroblast"	#2458A6	#183a6e	True	0	#2458A6	10
+Perineural fibroblast	Perineural fib	Perineural fibroblast	#556B2F	#38471f	False	-1	#556B2F	11
+Peri-epithelial fibroblast TNFRSF11B+	TNFRSF11B+ fib	"Peri-epithelial
+fibroblast TNFRSF11B+"	#6A1B9A	#461266	True	8	#6A1B9A	12
+Peri-epithelial fibroblast ASIP+	ASIP+ fib	"Peri-epithelial
+fibroblast ASIP+"	#D89000	#8f5f00	True	9	#D89000	13

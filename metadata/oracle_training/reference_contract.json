@@ -1,0 +1,44 @@
+{
+  "seed": 100,
+  "n_cells": 2235254,
+  "n_classes": 154,
+  "raw_matrix_shape": [
+    2235254,
+    33570
+  ],
+  "raw_csr_buffers": {
+    "indptr": {
+      "sha256": "a24d7d712c06b6114034b178e2f4df3f56ca1a8fbad952e4e813c7b0001f0599",
+      "entries": 2235255,
+      "dtype": "int64"
+    },
+    "indices": {
+      "sha256": "bfa874954b3db824bb2f0f5f86e91d74dcfe838b4ce9ddd88cecad509faae8c9",
+      "entries": 4975948719,
+      "dtype": "int32"
+    },
+    "data": {
+      "sha256": "bc68b1fc3c9f572af8753fe866c708e43bfb4eb8ef43553b3b95dc29e0ee87ab",
+      "entries": 4975948719,
+      "dtype": "float32"
+    }
+  },
+  "cell_order_sha256": "84b07148a630500f74ad788339f8a9338368a591908ff4744465934fd75b0386",
+  "gene_order_sha256": "f9e02829862701d888120e5d7cc8836fac38a4ced90b77abcd05b16a9544af04",
+  "label_assignment_sha256": "225893df703fb5613457077ac6017b97da8fefd5eb3fd16cff5bec985209afb7",
+  "classes_sha256": "04ad7a91d915499aa1003b45164edc9ee3f0550e0a459788ac0df602ca5121a3",
+  "n_training_pool": 2011658,
+  "n_validation": 223596,
+  "partition_array_sha256": {
+    "validation_rows.npy": "3d442adca522b5c2f6e998974e37313f2ca02cbd9b697cdbe96fabe291a18603",
+    "training_pool_rows.npy": "a7486bbd5cab2bd406b5cf916db691b03dfd6bbfde054d9b712e5044a0d5f5c4",
+    "train_cap50.npy": "66a70663d63efdcf243fc9544fb860cd0dd57081523f978042e598f0e2bc3ed3",
+    "train_cap100.npy": "52ec6d616f38a166be82f5d19f3431cb8d263b6d0758b50106a7e8be117c2862",
+    "train_cap250.npy": "e2d52a714aa06d723fd0fa308a63403a45cbfba857b529ae32f596e447d0b86f",
+    "train_cap500.npy": "f288ec435a586394fd23f63c35981bf74860a47adfd16c7e4dac8350fccc6024",
+    "train_cap1000.npy": "0d3b466d9d454c84e1d5d6a01df0cbba34161fa810b21141767abc697c364e93",
+    "train_cap2500.npy": "77650ca783a60c9d7a349020f8056540b65db8285c17bf15a7448ceb6c5c996d",
+    "train_cap5000.npy": "0c757aecdaeccedb9d74a97cc8f801f516fa642caf550ea992a1c0684c399d75",
+    "train_capall.npy": "a7486bbd5cab2bd406b5cf916db691b03dfd6bbfde054d9b712e5044a0d5f5c4"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "object_id": "Joint_Atlas",
+  "bytes": 15679513794,
+  "ordered_cell_sha256": "511473893fe0d296e3fce5b56db4f05987e0e899533d87b3c2f50d05c06a2084",
+  "ordered_ensembl_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+  "ordered_var_index_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+  "ordered_actual_ensembl_id_sha256": "1bc234c901ef2a94c147de59f8d939f5b3a8e69559e00aee9657f0767f8306b1",
+  "var_index_kind": "gene_symbol",
+  "celltype_level4_sha256": "188b70666d577db36f1cbed19a41269d28f53add38c61874d87323b27f0bb720",
+  "hierarchy_hashes_json": "{\"celltype_level1\": \"0cc19b8563a69432b6ebbae4280c7cdf67bd7cd72031da73eb903d52752dad98\", \"celltype_level2\": \"e56c8a7c7e00fc531799d155db833ad89667768e0298e29792f63b05ade7d467\", \"celltype_level3\": \"f35568297f9eda89648a9c6a9ffc1ca252119ceaf8feac2c061f717db56dde35\", \"sample_id\": \"7c233def639b5a9c11b0d80b02d9cb8a9ec3f2742e72cae47af775601b57a522\", \"tier_3\": \"cb2b45137856826b9178cbffdc6a0a6b089a08d7838273def2707b22d4a40031\", \"tier_5\": \"edce13043ad99f62c4c85d738981b8069fa47b298fadf507cabe7fef91e8e2cf\"}",
+  "X_umap_sha256": "",
+  "cells": "2235254",
+  "genes": "33570",
+  "samples": "438",
+  "observed_Level4": "154",
+  "registered_fullfile_sha256": "a037300206a8f87371e9d4fb76f0bbb8c4d369106e28dbe2637901713e803758",
+  "fullfile_hash_verification": "upstream_record_not_rehashed_this_run;current ordered axes/labels read and hashed",
+  "role": "local_public_path",
+  "path": "${HOCA_DATA}/atlas/HOCA_Joint.h5ad"
+}

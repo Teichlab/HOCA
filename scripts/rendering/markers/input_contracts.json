@@ -1,0 +1,57 @@
+{
+  "ExtendedData3a": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3a.h5ad",
+    "bytes": 369247771,
+    "sha256": "156e5d6fa45bd77d6f8b42c0d274a25d960216937680374fe43c0e7fe8772b52"
+  },
+  "ExtendedData3b": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3b.h5ad",
+    "bytes": 916027026,
+    "sha256": "bae31e750954a93e085da85953b1067f1e9a9f4065cc0c41d59ff02345a3127c"
+  },
+  "ExtendedData3c": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3c.h5ad",
+    "bytes": 133560165,
+    "sha256": "ab92706acad6932fd8b94841f889f492740a4833f537a68adced9aee9bf3d7d9"
+  },
+  "ExtendedData3d": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3d.h5ad",
+    "bytes": 948926148,
+    "sha256": "d93e9f04ece4780545e15b7762389d6d80187039f7f7fe66bd31ca0505486496"
+  },
+  "ExtendedData3e": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3e.h5ad",
+    "bytes": 66579690,
+    "sha256": "d3f32e4a65b35f3a577a90fdc898d7d637b8e46d7cefefcd8adea20e7727a1c5"
+  },
+  "ExtendedData3f": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3f.h5ad",
+    "bytes": 13902828,
+    "sha256": "84bf5dc4945bb005ba746438ab9d1a127acb8c020918eed3e001b43a1a8e083c"
+  },
+  "ExtendedData3g": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3g.h5ad",
+    "bytes": 189844920,
+    "sha256": "25a14fabbb22f6f5ebed9895c73a859ddebb14fa8be25c3df0cfc495a35ad4d4"
+  },
+  "ExtendedData3h": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3h.h5ad",
+    "bytes": 285922073,
+    "sha256": "c316e084b5ec6e75e38544b9f4d14ce0a28d970b58057b7e3e9f7f41505104c0"
+  },
+  "ExtendedData3i": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3i.h5ad",
+    "bytes": 372641530,
+    "sha256": "6f7efdd2959112dfb2a1b06c2d8666ffeb1068b7641489b35c920332d1d3acde"
+  },
+  "ExtendedData3j": {
+    "data_relative_path": "atlas/marker_inputs/ExtendedData3j.h5ad",
+    "bytes": 390411131,
+    "sha256": "83bdd7ca28454886fbf101fe84be15f5e7d011f8eec234344b8db623d2d26ccb"
+  },
+  "Joint_fibroblast": {
+    "data_relative_path": "atlas/marker_inputs/Joint_fibroblast.h5ad",
+    "bytes": 1006850269,
+    "sha256": "d5d5df4a91a4a5d5df512769cd81b9e3f7747ae39e12e8e6d06cdc29f3633ab4"
+  }
+}

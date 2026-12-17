@@ -1,0 +1,40 @@
+native_label	display_label	historical_colour_family	adjusted_colour	colour	mapping_role	order	n_cells
+Skeletal muscle	Muscle	Muscle		#9e4b00	display abbreviation and colour transfer only	0	2201
+Schwann cell	Schwann	Schwann		#fdf490	display abbreviation and colour transfer only	1	14184
+Arterial endothelial cell	Art. endo	Arterial endo		#bf03b8	display abbreviation and colour transfer only	2	17032
+Venous endothelial cell	Ven. endo	Venous endo		#573b00	display abbreviation and colour transfer only	3	67100
+Lymphatic endothelial cell	Lymphatic endo	Lymphatic endo		#5d7e66	display abbreviation and colour transfer only	4	11620
+Capillary endothelial cell	Capillary endo	Capillary endo		#a17569	display abbreviation and colour transfer only	5	29097
+Pericyte	Pericyte	Pericyte		#645474	display abbreviation and colour transfer only	6	25933
+Vascular smooth muscle	VSMC	VSMC		#00fdcf	display abbreviation and colour transfer only	7	32534
+Ductal epithelium	Ductal	Ductal		#bcb6ff	display abbreviation and colour transfer only	8	25888
+Acinar epithelium	Acinar	Acinar		#ffa52f	display abbreviation and colour transfer only	9	58650
+Myoepithelium	Myoepithelial	Myoepithelial		#03c600	display abbreviation and colour transfer only	10	4142
+Basal epithelium	Basal epi	Basal epi		#0000dd	display abbreviation and colour transfer only	11	38996
+Specialized epithelium	Specialized epi	Specialized epi		#5900a3	display abbreviation and colour transfer only	12	3251
+Suprabasal epithelium	Suprabasal epi	Suprabasal epi		#005659	display abbreviation and colour transfer only	13	78544
+Junctional epithelium	Junctional epi	Junctional epi		#9c3b4f	display abbreviation and colour transfer only	14	4679
+Pulp stroma	Pulp stroma	Pulp stroma		#00acc6	display abbreviation and colour transfer only	15	64367
+Non-pulp stroma	Non-pulp stroma	Non-pulp stroma		#d60000	display abbreviation and colour transfer only	16	154575
+Macrophage	Macrophage	Macrophage		#004b00	display abbreviation and colour transfer only	17	64607
+Dendritic cell	DC	DC		#8e7900	display abbreviation and colour transfer only	18	55816
+Monocyte	Monocyte	Monocyte		#9ae4ff	display abbreviation and colour transfer only	19	30554
+Mast cell	Mast	Mast		#eb0077	display abbreviation and colour transfer only	20	19180
+Granulocyte	Granulocyte	Granulocyte		#edb8b8	display abbreviation and colour transfer only	21	20255
+CD4 T cell	CD4 T	CD4 T		#ff7ed1	display abbreviation and colour transfer only	22	190305
+CD8 T cell	CD8 T	CD8 T		#8c3bff	display abbreviation and colour transfer only	23	273444
+Follicular helper T cell	Follicular T	Follicular T		#6b004f	display abbreviation and colour transfer only	24	117924
+Regulatory T cell	Treg	Treg		#790000	display abbreviation and colour transfer only	25	102439
+NK cell	NK	NK/ILC		#ff7266	colour family only;not an old-to-new membership mapping	26	32449
+Innate lymphoid cell	ILC	NK/ILC	#cc5b52	#cc5b52	colour family only;not an old-to-new membership mapping	27	7531
+Gamma-delta T cell	Gamma-delta T	Innate-like T		#a57bb8	colour family only;not an old-to-new membership mapping	28	8774
+MAIT cell	MAIT	Innate-like T	#856298	#856298	colour family only;not an old-to-new membership mapping	29	7473
+Memory B cell	Memory B	Memory B		#018700	display abbreviation and colour transfer only	30	161253
+Naive B cell	Naive B	Naive B		#97ff00	display abbreviation and colour transfer only	31	167108
+GC B cell	GC B	GC B		#0774d8	display abbreviation and colour transfer only	32	109933
+Plasma cell	Plasma	Plasma		#95b577	display abbreviation and colour transfer only	33	94055
+Mature B cell	Mature B	Memory B	#63b838	#63b838	colour family only;not an old-to-new membership mapping	34	33170
+Glandular epithelial cell	Glandular epi	Ductal	#a59ce8	#a59ce8	colour family only;not an old-to-new membership mapping	35	28108
+HNSCC-associated epithelial	HNSCC-associated epi	Basal epi	#394c9b	#394c9b	colour family only;not an old-to-new membership mapping	36	76555
+Melanocyte	Melanocyte	Neural crest		#cac300	colour family only;not an old-to-new membership mapping	37	918
+Osteoclast	Osteoclast	DC	#ad8b50	#ad8b50	colour family only;not an old-to-new membership mapping	38	610

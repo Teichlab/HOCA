@@ -1,0 +1,27 @@
+[
+  {
+    "path": "registered_spot_inputs.tsv.gz",
+    "bytes": 304427,
+    "sha256": "75d070c7da1275ed95a226a9212e38bae5af8fd339d0a26f6ec03489dc2d6549"
+  },
+  {
+    "path": "registered_unit_effects.tsv",
+    "bytes": 5849,
+    "sha256": "31840026d96abc179ead98a8e0555e3c5da0d8aa6707a561455f83c564a1d936"
+  },
+  {
+    "path": "registered_six_tests.tsv",
+    "bytes": 1190,
+    "sha256": "a72ab896b38e293cac60caf0388e0b3fb844f5de6f8889c21cf2e1ca38c77352"
+  },
+  {
+    "path": "registered_bar_values.tsv",
+    "bytes": 1260,
+    "sha256": "1e2676a5915f4c71de2d64b9873ef04aab7eceff09f748359a65408b9663b1c4"
+  },
+  {
+    "path": "registered_historical_tests.tsv",
+    "bytes": 1104731,
+    "sha256": "0648bc757e6d1a5c8a2aa2fafee91ae66aae1176ecf4a7d2e5695cbbca5763a6"
+  }
+]

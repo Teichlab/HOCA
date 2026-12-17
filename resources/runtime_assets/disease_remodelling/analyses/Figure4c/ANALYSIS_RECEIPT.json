@@ -1,0 +1,33 @@
+{
+  "status": "EXECUTED_FRESH_FROM_CURRENT_H5AD_COUNTS",
+  "source_metadata": "${HOCA_DATA}/metadata/current/sample_metadata.tsv",
+  "source_metadata_SHA256": "fe431543bfbc141490bdcd0b7957760222a90d23e378d37f4b257c329dc7a754",
+  "source_counts": "${HOCA_DATA}/analyses/HOCA_Figure4_all_current_Drive/current_H5AD_cell_hierarchy_counts.tsv.gz",
+  "source_counts_SHA256": "cbca23258354576ef192ac3e46faa212fd938711aa47c444327c8a636f09eee2",
+  "counts_match_current_438_library_retained_counts": true,
+  "current_Level4_annotations": 154,
+  "Level3_types": 37,
+  "disease_groups": 18,
+  "sample_unit": "sample_id",
+  "within_arm_weight": "equal eligible libraries",
+  "overall_mean_weight": "equal diseases; each disease contributes once",
+  "denominator": "captured non-tumour and healthy-reference-supported Level3 classes, unchanged from the previous Figure4c",
+  "selection": "actual top five positive and five negative means; no manual cell-type substitution",
+  "display_threshold_abs_delta_pp": 1,
+  "hidden_points_retained_in_means": true,
+  "seed": 100,
+  "formal_files_or_figures_changed": false,
+  "models_rerun": false,
+  "historical_counts_or_proportions_reused": false,
+  "fresh_H5AD_count_receipt": "${HOCA_DATA}/analyses/HOCA_Figure4_all_current_Drive/analyses/FRESH_INPUT_VALIDATION.json",
+  "statistics_scope": "descriptive abundance differences; no p-values or q-values generated for this panel",
+  "CD8_increase_rank": 2,
+  "entered_selected": [
+    "Basal epithelium",
+    "Pulp stroma"
+  ],
+  "left_selected": [
+    "Arterial endothelial cell",
+    "CD4 T cell"
+  ]
+}

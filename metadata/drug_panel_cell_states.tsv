@@ -1,0 +1,19 @@
+row_order	current_label	display_label	colour
+0	Basal keratinocyte MHC-II+	"Basal keratinocyte
+MHC-II+"	#B8860B
+1	Basal keratinocyte FSCN1+	"Basal keratinocyte
+FSCN1+"	#8C6D31
+2	Fibroblast CXCL13/CXCL6+	"Fibroblast
+CXCL13/CXCL6+"	#9C9EDE
+3	Myofibroblast CTHRC1/ADAMTS12+	"Myofibroblast
+CTHRC1/ADAMTS12+"	#393B79
+4	Macrophage CXCL9+	Macrophage CXCL9+	#8C564B
+5	Effector-memory CD8 T cell	"Effector-memory
+CD8 T cell"	#637939
+6	Exhausted CD8 T cell	Exhausted CD8 T cell	#B5CF6B
+7	Tph-like CD4 T cell CXCL13+	"Tph-like CD4 T cell
+CXCL13+"	#8BAE3C
+8	Gamma-delta T cell	Gamma-delta T cell	#756BB1
+9	Pericyte SPARC+	Pericyte SPARC+	#7B4173
+10	Venous endothelial cell IL6+	"Venous endothelial
+cell IL6+"	#CE6DBD

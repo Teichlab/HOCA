@@ -1,0 +1,40 @@
+number	source_label	display_label	original_colour_family	colour	display_mapping_reason	original_colour	colour_unchanged	n_cells	broad_lineage
+1	Skeletal muscle	Muscle	Muscle	#8c564b	same colour	#8c564b	True	1246	Muscle
+2	Melanocyte	Melanocyte	Neural crest	#5e4a8a	current specific identity; same colour	#5e4a8a	True	478	Neural
+3	Schwann cell	Schwann	Schwann	#b9a6cf	same colour	#b9a6cf	True	10559	Neural
+4	Arterial endothelial cell	Arterial endo	Arterial endo	#7f1d1d	same colour	#7f1d1d	True	10238	Endothelium
+5	Venous endothelial cell	Venous endo	Venous endo	#a33a3a	same colour	#a33a3a	True	33243	Endothelium
+6	Lymphatic endothelial cell	Lymphatic endo	Lymphatic endo	#c75d5d	same colour	#c75d5d	True	5503	Endothelium
+7	Capillary endothelial cell	Capillary endo	Capillary endo	#de8a8a	same colour	#de8a8a	True	15810	Endothelium
+8	Pericyte	Pericyte	Pericyte	#525252	same colour	#525252	True	10258	Mural
+9	Vascular smooth muscle	VSMC	VSMC	#bdbdbd	same colour	#bdbdbd	True	16904	Mural
+10	Ductal epithelium	Ductal	Ductal	#1b7837	same colour	#1b7837	True	13970	Epithelial
+11	Acinar epithelium	Acinar	Acinar	#2f8f46	same colour	#2f8f46	True	39299	Epithelial
+12	Myoepithelium	Myoepithelial	Myoepithelial	#4f9f5a	same colour	#4f9f5a	True	1934	Epithelial
+13	Basal epithelium	Basal epi	Basal epi	#79b96f	same colour	#79b96f	True	11360	Epithelial
+14	Specialized epithelium	Specialized epi	Specialized epi	#a0c96d	same colour	#a0c96d	True	2336	Epithelial
+15	Suprabasal epithelium	Suprabasal epi	Suprabasal epi	#c5d982	same colour	#c5d982	True	25981	Epithelial
+16	Junctional epithelium	Junctional epi	Junctional epi	#e1e6a3	same colour	#e1e6a3	True	1294	Epithelial
+17	Pulp stroma	"Pulp
+stroma"	Pulp stroma	#7f7a34	same colour	#7f7a34	True	53115	Fibro-stroma
+18	Non-pulp stroma	"Non-pulp
+stroma"	Stromal fib	#c7bf63	same colour	#c7bf63	True	63972	Fibro-stroma
+19	Macrophage	Macrophage	Macrophage	#9c5a1a	same colour	#9c5a1a	True	9877	Myeloid
+20	Dendritic cell	DC	DC	#c2742d	same colour	#c2742d	True	9963	Myeloid
+21	Monocyte	Monocyte	Monocyte	#dc944c	same colour	#dc944c	True	4968	Myeloid
+22	Mast cell	Mast	Mast	#e8b27a	same colour	#e8b27a	True	3745	Myeloid
+23	Granulocyte	Granulocyte	Granulocyte	#f0cda5	same colour	#f0cda5	True	7073	Myeloid
+24	Osteoclast	Osteoclast	Macrophage	#b37b3b	new myeloid identity; nearby brown-orange	#9c5a1a	False	54	Myeloid
+25	CD4 T cell	CD4 T	CD4 T	#084081	same colour	#084081	True	59676	T
+26	CD8 T cell	CD8 T	CD8 T	#0868ac	same colour	#0868ac	True	60860	T
+27	Follicular helper T cell	Follicular T	Follicular T	#2b8cbe	same colour	#2b8cbe	True	35659	T
+28	MAIT cell	MAIT	Innate-like T	#74a9cf	current specific identity; same parent colour	#74a9cf	True	1708	T
+29	Gamma-delta T cell	Gamma-delta T	Innate-like T	#5595bc	current specific identity; nearby blue	#74a9cf	False	809	T
+30	Regulatory T cell	Treg	Treg	#d0d1e6	same colour	#d0d1e6	True	15849	T
+31	NK cell	NK	NK/ILC	#c77dbb	current specific identity; same parent colour	#c77dbb	True	5051	NK/ILC
+32	Innate lymphoid cell	ILC	NK/ILC	#d49acb	current specific identity; nearby pink-purple	#c77dbb	False	1959	NK/ILC
+33	Memory B cell	Memory B	Memory B	#1b6f73	same colour	#1b6f73	True	53803	B
+34	Naive B cell	Naive B	Naive B	#4fa7aa	same colour	#4fa7aa	True	55605	B
+35	GC B cell	GC B	GC B	#9bd2d0	same colour	#9bd2d0	True	11244	B
+36	Mature B cell	Mature B	Memory B	#36898b	new B identity; nearby teal	#1b6f73	False	6107	B
+37	Plasma cell	Plasma	Plasma	#c7a6cf	same colour	#c7a6cf	True	12725	Plasma

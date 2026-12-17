@@ -1,0 +1,12 @@
+resource	purpose
+atlas.h5ad	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+scan	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+discovery	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+programme_association	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+functional_enrichment	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+activity	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+gene_scores	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+programme_go	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+atlas_overview	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+marker_support	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT
+baseline	Original immutable scientific input; configure under HOCA_FIBROBLAST_INPUT

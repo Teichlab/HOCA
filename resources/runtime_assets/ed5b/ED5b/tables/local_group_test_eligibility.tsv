@@ -1,0 +1,21 @@
+group	test_status	target_units	identified_target_donor_keys	informative_target_donor_keys	comparator_groups
+Normal	eligible	120	116	65	ACC;Caries;LPSCC;Leukoplakia;OLP;OSCC;OSF;Periodontitis;Pleomorphic Adenoma;Sjögren's Disease;Tonsillitis
+Gingivitis	NE_fewer_than_two_target_donors_with_exchangeable_comparators	4	4	0	
+Periodontitis	eligible	13	13	10	Normal
+Apical Periodontitis	NE_fewer_than_two_identified_target_donors	4	0	0	
+OLP	eligible	9	9	9	Normal
+OSF	eligible	9	9	9	Normal
+Pemphigoid	NE_fewer_than_two_target_donors_with_exchangeable_comparators	4	4	0	
+Pemphigus	NE_fewer_than_two_target_donors_with_exchangeable_comparators	2	2	0	
+Leukoplakia	eligible	6	3	3	Normal;OSCC
+OSCC	eligible	26	15	9	Leukoplakia;Normal
+LPSCC	eligible	72	54	20	Normal
+Pulpitis	NE_fewer_than_two_target_donors_with_exchangeable_comparators	3	3	0	
+Caries	eligible	8	8	3	Normal
+Sicca	eligible	6	6	6	Sjögren's Disease
+Chronic Sialadenitis	NE_fewer_than_two_target_donors_with_exchangeable_comparators	5	5	0	
+Pleomorphic Adenoma	eligible	4	2	2	Normal
+ACC	eligible	2	2	2	Normal
+Tonsillitis	eligible	16	16	7	Normal
+Adjacent non-tumour	NE_fewer_than_two_identified_target_donors	3	0	0	
+Sjögren's Disease	eligible	17	15	15	Normal;Sicca

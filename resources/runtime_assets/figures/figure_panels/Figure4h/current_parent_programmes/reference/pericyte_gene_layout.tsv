@@ -1,0 +1,16 @@
+gene_order	gene	row_class	original_y_pt
+1	SPARC	Vascular regulation	18.76000928878784
+2	SERPINE1	Vascular regulation	43.709991455078125
+3	COL18A1	Vascular regulation	68.67001342773438
+4	COL1A1	ECM remodeling	93.62499237060548
+5	COL3A1	ECM remodeling	118.57998657226562
+6	POSTN	ECM remodeling	143.53499603271484
+7	LOXL2	ECM remodeling	168.49000549316406
+8	PXDN	ECM remodeling	193.4499969482422
+9	NID2	ECM remodeling	218.3999938964844
+10	IGFBP5	Homeostatic/trophic loss	249.5
+11	CXCL12	Homeostatic/trophic loss	274.45001220703125
+12	TIMP3	Homeostatic/trophic loss	299.4100036621094
+13	FGF7	Homeostatic/trophic loss	324.364990234375
+14	ITIH5	Homeostatic/trophic loss	349.32000732421875
+15	PDK4	Homeostatic/trophic loss	374.2799987792969

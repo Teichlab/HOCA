@@ -1,0 +1,142 @@
+sample_id	include_in_anatomy	tier_5	whole_tissue_abundance_eligible	capture_scope_current	inclusion_basis
+482NC	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+482NL	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+483NC	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+483NL	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+488N	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+489N	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+490N	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+492N	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+494N	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337259.ALTBACO5_45SF3WUL	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337259.C3FTGUO2_XXWXS507	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337263.RFS8OAMH_0OBPDN7K	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337263.XXFNE43Y_X9DH95OZ	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337266.MD651VBH_EYMR91S7	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337266.N1B3SU0A_L7SHYI35	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337283.KJZV2RWX_SFOMYXOK	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337283.V8G80GTX_PS9BAMZ7	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337283.Y7QN780G_P6JKGK63	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337286.EJTO2BAE_Y5MYDEAM	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS19337286.Z3OF7UAQ_MZBHY4TT	True	Palatine Tonsil	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS6955089	True	Dental Follicle	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+ERS6955090	True	Dental Follicle	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4138168	False	Palatine Tonsil	False	CD45	Excluded by anatomical or capture scope
+GSM4138169	False	Palatine Tonsil	False	CD45	Excluded by anatomical or capture scope
+GSM4138170	False	Palatine Tonsil	False	CD45	Excluded by anatomical or capture scope
+GSM4138171	False	Palatine Tonsil	False	CD45	Excluded by anatomical or capture scope
+GSM4138172	False	Palatine Tonsil	False	CD45	Excluded by anatomical or capture scope
+GSM4365601	True	Apical Papilla	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4365602	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4365603	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4365607	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4365608	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4365609	True	Apical Papilla	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4365610	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4600896	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4600897	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4904134	True	Periodontal Ligament (PDL)	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4904135	True	Periodontal Ligament (PDL)	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4904136	True	Periodontal Ligament (PDL)	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4904137	True	Periodontal Ligament (PDL)	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4904138	True	Periodontal Ligament (PDL)	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4998457	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4998458	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4998459	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4998460	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM4998461	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005043	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005044	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005045	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005046	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005047	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005048	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005049	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005050	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005051	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005052	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005053	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005054	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005055	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005056	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5005057	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5177036	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5177037	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5177038	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5177039	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5177040	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5177041	True	Gingival Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5464615	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5464616	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5464617	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5464618	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5514375	False	Not reported	True	No targeted selection documented	Excluded by anatomical or capture scope
+GSM5514376	False	Not reported	True	No targeted selection documented	Excluded by anatomical or capture scope
+GSM5514377	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5514378	True	Lower Laryngopharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5514379	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5514380	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5514381	False	Not reported	True	No targeted selection documented	Excluded by anatomical or capture scope
+GSM5514382	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5514383	True	Oropharyngeal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5525407	True	Palatine Tonsil	True	Retained unseparated tissue libraries	Whole-tissue capture and resolved Tier5
+GSM5525409	True	Palatine Tonsil	True	Retained unseparated tissue libraries	Whole-tissue capture and resolved Tier5
+GSM5525412	True	Posterior Tongue Mucosa	True	Retained unseparated tissue libraries	Whole-tissue capture and resolved Tier5
+GSM5608427	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5683602	True	Parotid Gland	True	Dead-cell removal only	Whole-tissue capture and resolved Tier5
+GSM5965738	True	Submandibular Gland	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM5965739	True	Submandibular Gland	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM6481637	True	Buccal Mucosa	True	Dead-cell removal only	Whole-tissue capture and resolved Tier5
+GSM6704938	True	Lingual Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM6722289	True	Lingual Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM6725455	True	Hard Palatal Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+GSM6725456	True	Hard Palatal Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+GSM8169899	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8452929	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8452930	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8452931	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8452932	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8452933	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8452934	True	Dental Pulp	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8901043	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+GSM8901046	True	Parotid Gland	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+HRR328503	True	Lateral Tongue Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRR328505	True	Lateral Tongue Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRR328507	True	Lateral Tongue Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRR328509	True	Lateral Tongue Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRR328512	True	Lateral Tongue Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRR328517	True	Lateral Tongue Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRR328518	True	Lateral Tongue Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRR328522	True	Gingival Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRX475059	True	Buccal Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HRX475062	True	Buccal Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HTO1	True	Soft Palatal Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+HTO2	True	Soft Palatal Mucosa	True	Viability selection only	Whole-tissue capture and resolved Tier5
+MSG02	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG05	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG14	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG16	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG19	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG21	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG23	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG25	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MSG31	True	Labial Minor SGs	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MUC22	True	Labial Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MUC23	True	Labial Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MUC24	True	Labial Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MUC25	True	Labial Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+MUC26	True	Labial Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+P05_NORMAL	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+P11_NORMAL	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+P12_NORMAL	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+P13_NORMAL	True	Buccal Mucosa	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+SAMPLE1_RUN4_2ND	True	Parotid Gland	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+SAMPLE2_RUN4_2ND	True	Parotid Gland	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+TSP14_SALIVARYGLAND_PAROTID_10X_1_1	False	Parotid Gland	False	MACS-enriched compartments recombined before 10x capture	Excluded by anatomical or capture scope
+TSP14_SALIVARYGLAND_SUBMANDIBULAR_10X_1_1	True	Sublingual Gland	True	No targeted selection documented	Whole-tissue capture and resolved Tier5
+TSP14_TONGUE_ANTERIOR_10X_1_1	True	Filiform Papillae	False	MACS-enriched compartments recombined before 10x capture	Source-assessed recombined capture retained for anatomical coverage
+TSP14_TONGUE_POSTERIOR_10X_1_1	True	Circumvallate Papillae	False	MACS-enriched compartments recombined before 10x capture	Source-assessed recombined capture retained for anatomical coverage
+TSP7_SALIVARYGLAND_PAROTID_10X_1_1	False	Parotid Gland	False	MACS-enriched compartments recombined before 10x capture	Excluded by anatomical or capture scope
+TSP7_SALIVARYGLAND_PAROTID_10X_1_2	False	Parotid Gland	False	MACS-enriched compartments recombined before 10x capture	Excluded by anatomical or capture scope
+TSP7_TONGUE_ANTERIOR_10X_1_2	True	Filiform Papillae	False	MACS-enriched compartments recombined before 10x capture	Source-assessed recombined capture retained for anatomical coverage
+TSP7_TONGUE_POSTERIOR_10X_1_1	True	Circumvallate Papillae	False	MACS-enriched compartments recombined before 10x capture	Source-assessed recombined capture retained for anatomical coverage

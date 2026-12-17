@@ -1,0 +1,23 @@
+celltype_level4	display_label	fill_color	outline_color	registered_order
+Universal fibroblast	Universal fibroblast	#424242	#2c2c2c	0
+Peri-epithelial fibroblast GREM2+	"Peri-epithelial
+fibroblast GREM2+"	#2E7D32	#1e5221	1
+Perivascular fibroblast	Perivascular fibroblast	#5E35B1	#3e2375	2
+Stress-responsive fibroblast	"Stress-responsive
+fibroblast"	#F57C00	#a25200	3
+Inflammatory fibroblast	Inflammatory fibroblast	#D73027	#8e201a	4
+Fibroblast CXCL13/CXCL6+	"Fibroblast
+CXCL13/CXCL6+"	#AD1457	#720d39	5
+Fibroblast PRSS35+	Fibroblast PRSS35+	#00838F	#00565e	6
+Fibroblast WNT16+	Fibroblast WNT16+	#8E2C2C	#5e1d1d	7
+Myofibroblast CTHRC1/ADAMTS12+	"Myofibroblast
+CTHRC1/ADAMTS12+"	#ffbb78	#a87b4f	8
+FRC-like fibroblast CXCL13/CCL19+	"FRC-like fibroblast
+CXCL13/CCL19+"	#00796B	#005047	9
+Antigen-presenting fibroblast	"Antigen-presenting
+fibroblast"	#2458A6	#183a6e	10
+Perineural fibroblast	Perineural fibroblast	#556B2F	#38471f	11
+Peri-epithelial fibroblast TNFRSF11B+	"Peri-epithelial
+fibroblast TNFRSF11B+"	#6A1B9A	#461266	12
+Peri-epithelial fibroblast ASIP+	"Peri-epithelial
+fibroblast ASIP+"	#D89000	#8f5f00	13

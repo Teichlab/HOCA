@@ -1,0 +1,9 @@
+# gsMAP fitting environment: Python 3.11.15.
+# Recorded CUDA build: torch 2.12.0+cu130; install the matching CUDA wheel.
+gsMap==1.73.7
+torch==2.12.0
+numpy==2.4.5
+pandas==2.3.3
+anndata
+scipy
+h5py

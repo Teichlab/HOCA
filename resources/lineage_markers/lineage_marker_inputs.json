@@ -1,0 +1,4063 @@
+[
+  {
+    "code": "H01",
+    "scope": "Healthy",
+    "lineage": "non_pulp_fibroblast",
+    "blocks": {
+      "Peri-epithelial fibroblast GREM2+": [
+        "GREM2",
+        "NTRK3",
+        "ENPP2"
+      ],
+      "Stress-responsive fibroblast": [
+        "DNAJB1",
+        "FOSB",
+        "HSPA1A"
+      ],
+      "Perivascular fibroblast": [
+        "ABCA10",
+        "ABCA6",
+        "LAMA2"
+      ],
+      "Universal fibroblast": [
+        "PI16",
+        "MFAP5",
+        "PCOLCE2"
+      ],
+      "Inflammatory fibroblast": [
+        "CXCL2",
+        "IL6",
+        "TNFAIP6"
+      ],
+      "Fibroblast CXCL13/CXCL6+": [
+        "CXCL13",
+        "CXCL6",
+        "IL24"
+      ],
+      "Fibroblast PRSS35+": [
+        "PRSS35",
+        "COL11A1",
+        "ASPN"
+      ],
+      "Fibroblast WNT16+": [
+        "WNT16",
+        "WIF1",
+        "ENPP1"
+      ],
+      "Peri-epithelial fibroblast TNFRSF11B+": [
+        "TNFRSF11B",
+        "COMP",
+        "CYP26B1"
+      ],
+      "Peri-epithelial fibroblast ASIP+": [
+        "ASIP",
+        "PLCXD3",
+        "CCSER1"
+      ],
+      "FRC-like fibroblast CXCL13/CCL19+": [
+        "CCL21",
+        "CCL19",
+        "PDPN"
+      ],
+      "Perineural fibroblast": [
+        "CLDN1",
+        "SLC2A1",
+        "KRT19"
+      ],
+      "Antigen-presenting fibroblast": [
+        "HLA-DRA",
+        "HLA-DPB1",
+        "CD74"
+      ]
+    },
+    "row_order": [
+      "Peri-epithelial fibroblast GREM2+",
+      "Stress-responsive fibroblast",
+      "Perivascular fibroblast",
+      "Universal fibroblast",
+      "Inflammatory fibroblast",
+      "Fibroblast CXCL13/CXCL6+",
+      "Fibroblast PRSS35+",
+      "Fibroblast WNT16+",
+      "Peri-epithelial fibroblast TNFRSF11B+",
+      "Peri-epithelial fibroblast ASIP+",
+      "FRC-like fibroblast CXCL13/CCL19+",
+      "Perineural fibroblast",
+      "Antigen-presenting fibroblast"
+    ],
+    "display_genes": [
+      "GREM2",
+      "NTRK3",
+      "ENPP2",
+      "DNAJB1",
+      "FOSB",
+      "HSPA1A",
+      "ABCA10",
+      "ABCA6",
+      "LAMA2",
+      "PI16",
+      "MFAP5",
+      "PCOLCE2",
+      "CXCL2",
+      "IL6",
+      "TNFAIP6",
+      "CXCL13",
+      "CXCL6",
+      "IL24",
+      "PRSS35",
+      "COL11A1",
+      "ASPN",
+      "WNT16",
+      "WIF1",
+      "ENPP1",
+      "TNFRSF11B",
+      "COMP",
+      "CYP26B1",
+      "ASIP",
+      "PLCXD3",
+      "CCSER1",
+      "CCL21",
+      "CCL19",
+      "PDPN",
+      "CLDN1",
+      "SLC2A1",
+      "KRT19",
+      "HLA-DRA",
+      "HLA-DPB1",
+      "CD74"
+    ],
+    "cell_counts": {
+      "Peri-epithelial fibroblast GREM2+": 13500,
+      "Stress-responsive fibroblast": 13407,
+      "Perivascular fibroblast": 14480,
+      "Universal fibroblast": 6606,
+      "Inflammatory fibroblast": 7795,
+      "Fibroblast CXCL13/CXCL6+": 4381,
+      "Fibroblast PRSS35+": 1321,
+      "Fibroblast WNT16+": 763,
+      "Peri-epithelial fibroblast TNFRSF11B+": 624,
+      "Peri-epithelial fibroblast ASIP+": 417,
+      "FRC-like fibroblast CXCL13/CCL19+": 284,
+      "Perineural fibroblast": 286,
+      "Antigen-presenting fibroblast": 108
+    },
+    "row_palette": {
+      "Peri-epithelial fibroblast GREM2+": "#4AAE79",
+      "Stress-responsive fibroblast": "#E39C37",
+      "Perivascular fibroblast": "#9E7BB5",
+      "Universal fibroblast": "#8EA4B6",
+      "Inflammatory fibroblast": "#C43C39",
+      "Fibroblast CXCL13/CXCL6+": "#B56C5E",
+      "Fibroblast PRSS35+": "#4EA7B7",
+      "Fibroblast WNT16+": "#8F2D2E",
+      "Peri-epithelial fibroblast TNFRSF11B+": "#7B4EA3",
+      "Peri-epithelial fibroblast ASIP+": "#D49A2A",
+      "FRC-like fibroblast CXCL13/CCL19+": "#2F8F83",
+      "Perineural fibroblast": "#8A9466",
+      "Antigen-presenting fibroblast": "#4F6FAE"
+    },
+    "text_palette": {
+      "Peri-epithelial fibroblast GREM2+": "#347b56",
+      "Stress-responsive fibroblast": "#936524",
+      "Perivascular fibroblast": "#7f6392",
+      "Universal fibroblast": "#61707c",
+      "Inflammatory fibroblast": "#c43c39",
+      "Fibroblast CXCL13/CXCL6+": "#9c5d51",
+      "Fibroblast PRSS35+": "#377782",
+      "Fibroblast WNT16+": "#8f2d2e",
+      "Peri-epithelial fibroblast TNFRSF11B+": "#7b4ea3",
+      "Peri-epithelial fibroblast ASIP+": "#8e671c",
+      "FRC-like fibroblast CXCL13/CCL19+": "#287a70",
+      "Perineural fibroblast": "#6a724e",
+      "Antigen-presenting fibroblast": "#4e6dab"
+    },
+    "numeric_hashes": {
+      "mean": "66068a580c1475bd1f9b0dfc5901376b6779899b71813c89343ec8360fb0dbcc",
+      "fraction": "06cd1c7dff2c71550c1873af503738633935e858eb2f83b4484d693e6b31f548",
+      "scaled": "20cce89aa0e399602714434fcf2f60099bfddcc22842f5af091fabfedccfccdc"
+    },
+    "mean": "data/H01/mean_expression.tsv",
+    "fraction": "data/H01/detection_fraction.tsv",
+    "scaled": "data/H01/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H02",
+    "scope": "Healthy",
+    "lineage": "non_gland_epithelium",
+    "blocks": {
+      "Competing identity context": [
+        "CDH1",
+        "DSP",
+        "KRT13",
+        "EPCAM"
+      ],
+      "Basal keratinocyte": [
+        "ITGA6",
+        "TP63",
+        "COL17A1"
+      ],
+      "Basal keratinocyte CCL2+": [
+        "CCL2",
+        "IL1R2",
+        "AREG"
+      ],
+      "Basal keratinocyte MHC-II+": [
+        "CD74",
+        "HLA-DRA",
+        "HLA-DRB1"
+      ],
+      "Basal keratinocyte WIF1+ KRT23+": [
+        "WIF1",
+        "KRT23",
+        "NKAIN3"
+      ],
+      "Basal junctional keratinocyte FDCSP+": [
+        "FDCSP",
+        "KRT19",
+        "KRT14"
+      ],
+      "Junctional keratinocyte ODAM+": [
+        "ODAM",
+        "ODAPH",
+        "FDCSP"
+      ],
+      "Parabasal keratinocyte": [
+        "DAPL1",
+        "KRT5",
+        "CRABP2"
+      ],
+      "Suprabasal keratinocyte": [
+        "CALML5",
+        "KLK11",
+        "LYPD3"
+      ],
+      "Differentiating keratinocyte": [
+        "S100A2",
+        "CRABP2",
+        "CSTA"
+      ],
+      "Suprabasal keratinocyte TJP1+": [
+        "TJP1",
+        "CLDN1",
+        "OCLN"
+      ],
+      "Keratinocyte KRT36+": [
+        "KRT36",
+        "LGALS7",
+        "KRT6A"
+      ],
+      "Keratinocyte KRT78+": [
+        "KRT78",
+        "PRSS27",
+        "CNFN"
+      ],
+      "Ciliated epithelial cell": [
+        "RSPH1",
+        "PIFO",
+        "SNTN"
+      ],
+      "Merkel cell": [
+        "KRT20",
+        "ATOH1",
+        "ISL1"
+      ],
+      "Keratinocyte CCL20+": [
+        "CCL20",
+        "CLDN10",
+        "TYMP"
+      ],
+      "Epithelium SCGB3A1+": [
+        "MUC5AC",
+        "BPIFB1",
+        "SCGB3A1"
+      ]
+    },
+    "row_order": [
+      "Basal keratinocyte",
+      "Basal keratinocyte CCL2+",
+      "Basal keratinocyte MHC-II+",
+      "Basal keratinocyte WIF1+ KRT23+",
+      "Basal junctional keratinocyte FDCSP+",
+      "Junctional keratinocyte ODAM+",
+      "Parabasal keratinocyte",
+      "Suprabasal keratinocyte",
+      "Differentiating keratinocyte",
+      "Suprabasal keratinocyte TJP1+",
+      "Keratinocyte KRT36+",
+      "Keratinocyte KRT78+",
+      "Ciliated epithelial cell",
+      "Merkel cell",
+      "Keratinocyte CCL20+",
+      "Epithelium SCGB3A1+"
+    ],
+    "display_genes": [
+      "CDH1",
+      "DSP",
+      "KRT13",
+      "EPCAM",
+      "ITGA6",
+      "TP63",
+      "COL17A1",
+      "CCL2",
+      "IL1R2",
+      "AREG",
+      "CD74",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "WIF1",
+      "KRT23",
+      "NKAIN3",
+      "FDCSP",
+      "KRT19",
+      "KRT14",
+      "ODAM",
+      "ODAPH",
+      "DAPL1",
+      "KRT5",
+      "CRABP2",
+      "CALML5",
+      "KLK11",
+      "LYPD3",
+      "S100A2",
+      "CSTA",
+      "TJP1",
+      "CLDN1",
+      "OCLN",
+      "KRT36",
+      "LGALS7",
+      "KRT6A",
+      "KRT78",
+      "PRSS27",
+      "CNFN",
+      "RSPH1",
+      "PIFO",
+      "SNTN",
+      "KRT20",
+      "ATOH1",
+      "ISL1",
+      "CCL20",
+      "CLDN10",
+      "TYMP",
+      "MUC5AC",
+      "BPIFB1",
+      "SCGB3A1"
+    ],
+    "cell_counts": {
+      "Basal keratinocyte": 5314,
+      "Basal keratinocyte CCL2+": 3782,
+      "Basal keratinocyte MHC-II+": 664,
+      "Basal keratinocyte WIF1+ KRT23+": 1384,
+      "Basal junctional keratinocyte FDCSP+": 971,
+      "Junctional keratinocyte ODAM+": 303,
+      "Parabasal keratinocyte": 14584,
+      "Suprabasal keratinocyte": 3283,
+      "Differentiating keratinocyte": 6163,
+      "Suprabasal keratinocyte TJP1+": 716,
+      "Keratinocyte KRT36+": 254,
+      "Keratinocyte KRT78+": 1234,
+      "Ciliated epithelial cell": 1681,
+      "Merkel cell": 66,
+      "Keratinocyte CCL20+": 422,
+      "Epithelium SCGB3A1+": 150
+    },
+    "row_palette": {
+      "Basal keratinocyte": "#1B7837",
+      "Basal keratinocyte CCL2+": "#E1E6A3",
+      "Basal keratinocyte MHC-II+": "#C5D982",
+      "Basal keratinocyte WIF1+ KRT23+": "#0B6E4F",
+      "Basal junctional keratinocyte FDCSP+": "#5E8B63",
+      "Junctional keratinocyte ODAM+": "#79B96F",
+      "Parabasal keratinocyte": "#4F9F5A",
+      "Suprabasal keratinocyte": "#005A32",
+      "Differentiating keratinocyte": "#A0C96D",
+      "Suprabasal keratinocyte TJP1+": "#2E7D46",
+      "Keratinocyte KRT36+": "#8CA35A",
+      "Keratinocyte KRT78+": "#C0785A",
+      "Ciliated epithelial cell": "#B58A4A",
+      "Merkel cell": "#6b6ecf",
+      "Keratinocyte CCL20+": "#393b79",
+      "Epithelium SCGB3A1+": "#2F6F73"
+    },
+    "text_palette": {
+      "Basal keratinocyte": "#1b7837",
+      "Basal keratinocyte CCL2+": "#6e7050",
+      "Basal keratinocyte MHC-II+": "#687345",
+      "Basal keratinocyte WIF1+ KRT23+": "#0b6e4f",
+      "Basal junctional keratinocyte FDCSP+": "#517755",
+      "Junctional keratinocyte ODAM+": "#4f7848",
+      "Parabasal keratinocyte": "#3d7b46",
+      "Suprabasal keratinocyte": "#005a32",
+      "Differentiating keratinocyte": "#5e7640",
+      "Suprabasal keratinocyte TJP1+": "#2e7d46",
+      "Keratinocyte KRT36+": "#647440",
+      "Keratinocyte KRT78+": "#996048",
+      "Ciliated epithelial cell": "#896838",
+      "Merkel cell": "#6265be",
+      "Keratinocyte CCL20+": "#393b79",
+      "Epithelium SCGB3A1+": "#2f6f73"
+    },
+    "numeric_hashes": {
+      "mean": "d960fab4a90f1af8409e6ce04bdedabbf82b09d5a45a86a955add87ff7dd3ca0",
+      "fraction": "09e977cc0ddfd973142bbba4c2661807e49521953c3557d37aa2346cf38a0a64",
+      "scaled": "f2510af34870bfd5f6176e446d7afa9a58eeb8cb97ce30d40afd2063a93616b6"
+    },
+    "mean": "data/H02/mean_expression.tsv",
+    "fraction": "data/H02/detection_fraction.tsv",
+    "scaled": "data/H02/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H03",
+    "scope": "Healthy",
+    "lineage": "gland_epithelium",
+    "blocks": {
+      "Competing identity context": [
+        "EPCAM",
+        "CDH1",
+        "KRT7",
+        "KRT18"
+      ],
+      "Basal duct cell": [
+        "KRT5",
+        "TP63",
+        "KRT15"
+      ],
+      "Ductal epithelial cell ERBB4+": [
+        "SCD5",
+        "ERBB4",
+        "CALCRL"
+      ],
+      "Striated duct cell": [
+        "KLK1",
+        "HSD11B2",
+        "SLC5A5"
+      ],
+      "Intercalated duct cell": [
+        "SCGB3A1",
+        "FOLR1",
+        "DMBT1"
+      ],
+      "Luminal excretory duct cell": [
+        "KRT23",
+        "SERPINA3",
+        "MMP7"
+      ],
+      "Ductal epithelial cell MHC-II+": [
+        "CD74",
+        "HLA-DRA",
+        "HLA-DRB1"
+      ],
+      "Ionocyte": [
+        "ASCL3",
+        "FOXI1",
+        "CFTR"
+      ],
+      "Myoepithelial cell": [
+        "ACTA2",
+        "MYH11",
+        "TAGLN"
+      ],
+      "Serous acinar cell HTN1/HTN3-high": [
+        "HTN1",
+        "HTN3",
+        "STATH"
+      ],
+      "Acinar cell MEIS2-high": [
+        "MEIS2",
+        "CHRM3",
+        "DNER"
+      ],
+      "Seromucous acinar cell": [
+        "MUC7",
+        "ZG16B",
+        "LYZ"
+      ],
+      "Mucous acinar cell MUC5B+ TFF3-high": [
+        "TFF3",
+        "BPIFB2",
+        "MUC5B"
+      ],
+      "Mucous acinar cell MUC5B+ TFF3-low": [
+        "MUC19",
+        "MUC5B",
+        "PLCB4"
+      ]
+    },
+    "row_order": [
+      "Basal duct cell",
+      "Ductal epithelial cell ERBB4+",
+      "Striated duct cell",
+      "Intercalated duct cell",
+      "Luminal excretory duct cell",
+      "Ductal epithelial cell MHC-II+",
+      "Ionocyte",
+      "Myoepithelial cell",
+      "Serous acinar cell HTN1/HTN3-high",
+      "Acinar cell MEIS2-high",
+      "Seromucous acinar cell",
+      "Mucous acinar cell MUC5B+ TFF3-high",
+      "Mucous acinar cell MUC5B+ TFF3-low"
+    ],
+    "display_genes": [
+      "EPCAM",
+      "CDH1",
+      "KRT7",
+      "KRT18",
+      "KRT5",
+      "TP63",
+      "KRT15",
+      "SCD5",
+      "ERBB4",
+      "CALCRL",
+      "KLK1",
+      "HSD11B2",
+      "SLC5A5",
+      "SCGB3A1",
+      "FOLR1",
+      "DMBT1",
+      "KRT23",
+      "SERPINA3",
+      "MMP7",
+      "CD74",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "ASCL3",
+      "FOXI1",
+      "CFTR",
+      "ACTA2",
+      "MYH11",
+      "TAGLN",
+      "HTN1",
+      "HTN3",
+      "STATH",
+      "MEIS2",
+      "CHRM3",
+      "DNER",
+      "MUC7",
+      "ZG16B",
+      "LYZ",
+      "TFF3",
+      "BPIFB2",
+      "MUC5B",
+      "MUC19",
+      "PLCB4"
+    ],
+    "cell_counts": {
+      "Basal duct cell": 2302,
+      "Ductal epithelial cell ERBB4+": 1390,
+      "Striated duct cell": 927,
+      "Intercalated duct cell": 6651,
+      "Luminal excretory duct cell": 1860,
+      "Ductal epithelial cell MHC-II+": 199,
+      "Ionocyte": 641,
+      "Myoepithelial cell": 1934,
+      "Serous acinar cell HTN1/HTN3-high": 9926,
+      "Acinar cell MEIS2-high": 5396,
+      "Seromucous acinar cell": 12656,
+      "Mucous acinar cell MUC5B+ TFF3-high": 8281,
+      "Mucous acinar cell MUC5B+ TFF3-low": 3040
+    },
+    "row_palette": {
+      "Basal duct cell": "#5E8B63",
+      "Ductal epithelial cell ERBB4+": "#C5D982",
+      "Striated duct cell": "#2E7D46",
+      "Intercalated duct cell": "#A0C96D",
+      "Luminal excretory duct cell": "#C0785A",
+      "Ductal epithelial cell MHC-II+": "#8CA35A",
+      "Ionocyte": "#79B96F",
+      "Myoepithelial cell": "#0B6E4F",
+      "Serous acinar cell HTN1/HTN3-high": "#1B7837",
+      "Acinar cell MEIS2-high": "#E1E6A3",
+      "Seromucous acinar cell": "#005A32",
+      "Mucous acinar cell MUC5B+ TFF3-high": "#4F9F5A",
+      "Mucous acinar cell MUC5B+ TFF3-low": "#B58A4A"
+    },
+    "text_palette": {
+      "Basal duct cell": "#517755",
+      "Ductal epithelial cell ERBB4+": "#687345",
+      "Striated duct cell": "#2e7d46",
+      "Intercalated duct cell": "#5e7640",
+      "Luminal excretory duct cell": "#996048",
+      "Ductal epithelial cell MHC-II+": "#647440",
+      "Ionocyte": "#4f7848",
+      "Myoepithelial cell": "#0b6e4f",
+      "Serous acinar cell HTN1/HTN3-high": "#1b7837",
+      "Acinar cell MEIS2-high": "#6e7050",
+      "Seromucous acinar cell": "#005a32",
+      "Mucous acinar cell MUC5B+ TFF3-high": "#3d7b46",
+      "Mucous acinar cell MUC5B+ TFF3-low": "#896838"
+    },
+    "numeric_hashes": {
+      "mean": "0f20f0cfcaededb90b851c1cd8fcfc60afb554b761dbb0ca22052fac1a67f2dd",
+      "fraction": "5acf3dfb02f4f7ff5baed4175e66327abeb9d7874f8c0add54118df2fb4bb5a9",
+      "scaled": "63e3d81220e94c9ab6ead99f0fbe9716e3d1c0143428dfc71c10d46a72259367"
+    },
+    "mean": "data/H03/mean_expression.tsv",
+    "fraction": "data/H03/detection_fraction.tsv",
+    "scaled": "data/H03/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H04",
+    "scope": "Healthy",
+    "lineage": "pulp_stroma",
+    "blocks": {
+      "Pulp stromal cell RSPO2+": [
+        "RSPO2",
+        "COCH",
+        "RARRES1"
+      ],
+      "Pulp stromal cell NGF+": [
+        "NGF",
+        "CHRM3",
+        "IGFBP5"
+      ],
+      "Apical papilla-like cell GPC6+": [
+        "GPC6",
+        "FBN2",
+        "DGKI"
+      ],
+      "Pulp stromal cell SPARCL1+": [
+        "SPARCL1",
+        "ENPP1",
+        "FRZB"
+      ],
+      "ECM-producing stromal cell IBSP+": [
+        "IBSP",
+        "COL12A1",
+        "RUNX2"
+      ],
+      "Odontoblast": [
+        "MMP20",
+        "PHEX",
+        "DMP1"
+      ]
+    },
+    "row_order": [
+      "Pulp stromal cell RSPO2+",
+      "Pulp stromal cell NGF+",
+      "Apical papilla-like cell GPC6+",
+      "Pulp stromal cell SPARCL1+",
+      "ECM-producing stromal cell IBSP+",
+      "Odontoblast"
+    ],
+    "display_genes": [
+      "RSPO2",
+      "COCH",
+      "RARRES1",
+      "NGF",
+      "CHRM3",
+      "IGFBP5",
+      "GPC6",
+      "FBN2",
+      "DGKI",
+      "SPARCL1",
+      "ENPP1",
+      "FRZB",
+      "IBSP",
+      "COL12A1",
+      "RUNX2",
+      "MMP20",
+      "PHEX",
+      "DMP1"
+    ],
+    "cell_counts": {
+      "Pulp stromal cell RSPO2+": 24226,
+      "Pulp stromal cell NGF+": 17085,
+      "Apical papilla-like cell GPC6+": 9163,
+      "Pulp stromal cell SPARCL1+": 1778,
+      "ECM-producing stromal cell IBSP+": 180,
+      "Odontoblast": 683
+    },
+    "row_palette": {
+      "Pulp stromal cell RSPO2+": "#4AAE79",
+      "Pulp stromal cell NGF+": "#4EA7B7",
+      "Apical papilla-like cell GPC6+": "#7B4EA3",
+      "Pulp stromal cell SPARCL1+": "#D49A2A",
+      "ECM-producing stromal cell IBSP+": "#B56C5E",
+      "Odontoblast": "#8F2D2E"
+    },
+    "text_palette": {
+      "Pulp stromal cell RSPO2+": "#347b56",
+      "Pulp stromal cell NGF+": "#377782",
+      "Apical papilla-like cell GPC6+": "#7b4ea3",
+      "Pulp stromal cell SPARCL1+": "#8e671c",
+      "ECM-producing stromal cell IBSP+": "#9c5d51",
+      "Odontoblast": "#8f2d2e"
+    },
+    "numeric_hashes": {
+      "mean": "b7a538b5e5cb20abb2d172abb8a08e3aef51d9c0e212e1f662606f43ef06743e",
+      "fraction": "66f9fe75a2af3b4518407514e2a4a67d26750738ec228f2fafea4ef80b2c151a",
+      "scaled": "0dcf053ea773dc49f309b917395188cf820082f774fc372df163f5d36f7ff848"
+    },
+    "mean": "data/H04/mean_expression.tsv",
+    "fraction": "data/H04/detection_fraction.tsv",
+    "scaled": "data/H04/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H05",
+    "scope": "Healthy",
+    "lineage": "mural",
+    "blocks": {
+      "Vascular smooth muscle cell": [
+        "MYH11",
+        "PLN",
+        "MUSTN1"
+      ],
+      "Pericyte": [
+        "RGS5",
+        "ABCC9",
+        "FRMD3"
+      ],
+      "Pericyte CCL19/TM4SF1+": [
+        "CCL19",
+        "TM4SF1",
+        "ECRG4"
+      ],
+      "Pericyte SPARC+": [
+        "SPARC",
+        "COL3A1",
+        "TSPAN15"
+      ]
+    },
+    "row_order": [
+      "Vascular smooth muscle cell",
+      "Pericyte",
+      "Pericyte CCL19/TM4SF1+",
+      "Pericyte SPARC+"
+    ],
+    "display_genes": [
+      "MYH11",
+      "PLN",
+      "MUSTN1",
+      "RGS5",
+      "ABCC9",
+      "FRMD3",
+      "CCL19",
+      "TM4SF1",
+      "ECRG4",
+      "SPARC",
+      "COL3A1",
+      "TSPAN15"
+    ],
+    "cell_counts": {
+      "Vascular smooth muscle cell": 16904,
+      "Pericyte": 9206,
+      "Pericyte CCL19/TM4SF1+": 786,
+      "Pericyte SPARC+": 266
+    },
+    "row_palette": {
+      "Vascular smooth muscle cell": "#4B4B4B",
+      "Pericyte": "#168A85",
+      "Pericyte CCL19/TM4SF1+": "#2858B7",
+      "Pericyte SPARC+": "#A84789"
+    },
+    "text_palette": {
+      "Vascular smooth muscle cell": "#4b4b4b",
+      "Pericyte": "#147b76",
+      "Pericyte CCL19/TM4SF1+": "#2858b7",
+      "Pericyte SPARC+": "#a84789"
+    },
+    "numeric_hashes": {
+      "mean": "560bd2488acda7d0e9ff50da19f907355d8694aeb0545cd6013f27c1bc27acd0",
+      "fraction": "1b4c6090aaf6bab1cccf97d3c60aa0f5a1fc5d7315e8cc584bd125bc38f4ed09",
+      "scaled": "cb9c4bd1fe52aa624858a380cc3ad63931734e9387df7c8dae5262af44e4580a"
+    },
+    "mean": "data/H05/mean_expression.tsv",
+    "fraction": "data/H05/detection_fraction.tsv",
+    "scaled": "data/H05/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H06",
+    "scope": "Healthy",
+    "lineage": "t_nk_ilc",
+    "blocks": {
+      "Competing identity context": [
+        "CD3D",
+        "TRAC",
+        "CD4",
+        "CD8A",
+        "NKG7"
+      ],
+      "Naive CD4 T cell": [
+        "FHIT",
+        "LEF1",
+        "CCR7"
+      ],
+      "Central-memory non-Tfh CD4 T cell": [
+        "BIRC3",
+        "ITGB1",
+        "LTB"
+      ],
+      "Central-memory pre-Tfh": [
+        "GPR183",
+        "CMTM8",
+        "ANK3"
+      ],
+      "GC Tfh": [
+        "TOX2",
+        "CXCR5",
+        "PDCD1"
+      ],
+      "Tfh IL21+": [
+        "IL21",
+        "CD200",
+        "MAF"
+      ],
+      "Tfr-like CD4 T cell": [
+        "IL10",
+        "PRDM1",
+        "LAG3"
+      ],
+      "Tfh-like CD4 T cell CXCL13+": [
+        "CXCL13",
+        "CHN1",
+        "TSHZ2"
+      ],
+      "Memory CD4 T cell KLRB1+": [
+        "CCR6",
+        "KLRB1",
+        "RORA"
+      ],
+      "T cell IL17A+ CSF2+": [
+        "IL17A",
+        "CSF2",
+        "IL17F"
+      ],
+      "Effector-memory CD4 T cell": [
+        "ANXA1",
+        "CCL5",
+        "GZMK"
+      ],
+      "Resting Treg": [
+        "FOXP3",
+        "CCR7",
+        "SESN3"
+      ],
+      "Effector Treg": [
+        "CTLA4",
+        "LAYN",
+        "TNFRSF4"
+      ],
+      "Activated Treg KLRB1+": [
+        "KLRB1",
+        "IL1R1",
+        "IL2RA"
+      ],
+      "Naive CD8 T cell": [
+        "NELL2",
+        "CD8B",
+        "LINC02446"
+      ],
+      "Central-memory CD8 T cell": [
+        "IL7R",
+        "BIRC3",
+        "ANK3",
+        "GATA3"
+      ],
+      "Effector-memory CD8 T cell": [
+        "GZMK",
+        "GZMA",
+        "KLRG1"
+      ],
+      "Tissue-resident CD8 T cell": [
+        "ITGA1",
+        "ITGAE",
+        "SAMSN1"
+      ],
+      "Gamma-delta T cell": [
+        "TRGC2",
+        "TRDC",
+        "TRG-AS1"
+      ],
+      "Effector cytotoxic CD8 T cell": [
+        "FGFBP2",
+        "GZMH",
+        "GNLY"
+      ],
+      "MAIT cell": [
+        "SLC4A10",
+        "ZBTB16",
+        "KLRB1"
+      ],
+      "NK cell CD56+": [
+        "NCAM1",
+        "KLRC1",
+        "XCL2"
+      ],
+      "NK cell CD16+ CD56dim": [
+        "FCGR3A",
+        "SPON2",
+        "KLRF1"
+      ],
+      "Innate lymphoid cell": [
+        "KIT",
+        "PCDH9",
+        "SPINK2",
+        "NCR2"
+      ]
+    },
+    "row_order": [
+      "Naive CD4 T cell",
+      "Central-memory non-Tfh CD4 T cell",
+      "Central-memory pre-Tfh",
+      "GC Tfh",
+      "Tfh IL21+",
+      "Tfr-like CD4 T cell",
+      "Tfh-like CD4 T cell CXCL13+",
+      "Memory CD4 T cell KLRB1+",
+      "T cell IL17A+ CSF2+",
+      "Effector-memory CD4 T cell",
+      "Resting Treg",
+      "Effector Treg",
+      "Activated Treg KLRB1+",
+      "Naive CD8 T cell",
+      "Central-memory CD8 T cell",
+      "Effector-memory CD8 T cell",
+      "Tissue-resident CD8 T cell",
+      "Gamma-delta T cell",
+      "Effector cytotoxic CD8 T cell",
+      "MAIT cell",
+      "NK cell CD56+",
+      "NK cell CD16+ CD56dim",
+      "Innate lymphoid cell"
+    ],
+    "display_genes": [
+      "CD3D",
+      "TRAC",
+      "CD4",
+      "CD8A",
+      "NKG7",
+      "FHIT",
+      "LEF1",
+      "CCR7",
+      "BIRC3",
+      "ITGB1",
+      "LTB",
+      "GPR183",
+      "CMTM8",
+      "ANK3",
+      "TOX2",
+      "CXCR5",
+      "PDCD1",
+      "IL21",
+      "CD200",
+      "MAF",
+      "IL10",
+      "PRDM1",
+      "LAG3",
+      "CXCL13",
+      "CHN1",
+      "TSHZ2",
+      "CCR6",
+      "KLRB1",
+      "RORA",
+      "IL17A",
+      "CSF2",
+      "IL17F",
+      "ANXA1",
+      "CCL5",
+      "GZMK",
+      "FOXP3",
+      "SESN3",
+      "CTLA4",
+      "LAYN",
+      "TNFRSF4",
+      "IL1R1",
+      "IL2RA",
+      "NELL2",
+      "CD8B",
+      "LINC02446",
+      "IL7R",
+      "GATA3",
+      "GZMA",
+      "KLRG1",
+      "ITGA1",
+      "ITGAE",
+      "SAMSN1",
+      "TRGC2",
+      "TRDC",
+      "TRG-AS1",
+      "FGFBP2",
+      "GZMH",
+      "GNLY",
+      "SLC4A10",
+      "ZBTB16",
+      "NCAM1",
+      "KLRC1",
+      "XCL2",
+      "FCGR3A",
+      "SPON2",
+      "KLRF1",
+      "KIT",
+      "PCDH9",
+      "SPINK2",
+      "NCR2"
+    ],
+    "cell_counts": {
+      "Naive CD4 T cell": 28958,
+      "Central-memory non-Tfh CD4 T cell": 15207,
+      "Central-memory pre-Tfh": 23966,
+      "GC Tfh": 7601,
+      "Tfh IL21+": 1553,
+      "Tfr-like CD4 T cell": 2131,
+      "Tfh-like CD4 T cell CXCL13+": 408,
+      "Memory CD4 T cell KLRB1+": 10407,
+      "T cell IL17A+ CSF2+": 3587,
+      "Effector-memory CD4 T cell": 3749,
+      "Resting Treg": 4971,
+      "Effector Treg": 6882,
+      "Activated Treg KLRB1+": 3996,
+      "Naive CD8 T cell": 4633,
+      "Central-memory CD8 T cell": 1750,
+      "Effector-memory CD8 T cell": 30971,
+      "Tissue-resident CD8 T cell": 19318,
+      "Gamma-delta T cell": 1020,
+      "Effector cytotoxic CD8 T cell": 1745,
+      "MAIT cell": 1708,
+      "NK cell CD56+": 1888,
+      "NK cell CD16+ CD56dim": 3163,
+      "Innate lymphoid cell": 1959
+    },
+    "row_palette": {
+      "Naive CD4 T cell": "#C2788D",
+      "Central-memory non-Tfh CD4 T cell": "#9FA65C",
+      "Central-memory pre-Tfh": "#5E8DB8",
+      "GC Tfh": "#5C93A6",
+      "Tfh IL21+": "#4E9B88",
+      "Tfr-like CD4 T cell": "#4B78A8",
+      "Tfh-like CD4 T cell CXCL13+": "#D7B49E",
+      "Memory CD4 T cell KLRB1+": "#B46AA0",
+      "T cell IL17A+ CSF2+": "#D28B72",
+      "Effector-memory CD4 T cell": "#393b79",
+      "Resting Treg": "#6AA66F",
+      "Effector Treg": "#A6B6D8",
+      "Activated Treg KLRB1+": "#5254a3",
+      "Naive CD8 T cell": "#7B6FAE",
+      "Central-memory CD8 T cell": "#315C8C",
+      "Effector-memory CD8 T cell": "#8D5D9F",
+      "Tissue-resident CD8 T cell": "#637939",
+      "Gamma-delta T cell": "#b5cf6b",
+      "Effector cytotoxic CD8 T cell": "#6b6ecf",
+      "MAIT cell": "#9c9ede",
+      "NK cell CD56+": "#C6A6C9",
+      "NK cell CD16+ CD56dim": "#8B7A5E",
+      "Innate lymphoid cell": "#8ca252"
+    },
+    "text_palette": {
+      "Naive CD4 T cell": "#975d6e",
+      "Central-memory non-Tfh CD4 T cell": "#6d723f",
+      "Central-memory pre-Tfh": "#4c7294",
+      "GC Tfh": "#497483",
+      "Tfh IL21+": "#3d796a",
+      "Tfr-like CD4 T cell": "#47719e",
+      "Tfh-like CD4 T cell CXCL13+": "#7f6a5d",
+      "Memory CD4 T cell KLRB1+": "#985987",
+      "T cell IL17A+ CSF2+": "#946250",
+      "Effector-memory CD4 T cell": "#393b79",
+      "Resting Treg": "#4d7850",
+      "Effector Treg": "#656e83",
+      "Activated Treg KLRB1+": "#5254a3",
+      "Naive CD8 T cell": "#7166a0",
+      "Central-memory CD8 T cell": "#315c8c",
+      "Effector-memory CD8 T cell": "#8d5d9f",
+      "Tissue-resident CD8 T cell": "#607537",
+      "Gamma-delta T cell": "#65743c",
+      "Effector cytotoxic CD8 T cell": "#6265be",
+      "MAIT cell": "#696a96",
+      "NK cell CD56+": "#7c687e",
+      "NK cell CD16+ CD56dim": "#7b6c53",
+      "Innate lymphoid cell": "#64743b"
+    },
+    "numeric_hashes": {
+      "mean": "23f2fb444c990c3a6b0d27c1cdc21a7145e49a9942385e58284a650bc2567a81",
+      "fraction": "3a8059c9bc3bac6de358cb4937778575ea072b741c92a3667504c078989587d9",
+      "scaled": "847e872a126e2459f537618194908cfdff77999ead2735a17fad8919faefd3db"
+    },
+    "mean": "data/H06/mean_expression.tsv",
+    "fraction": "data/H06/detection_fraction.tsv",
+    "scaled": "data/H06/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H07",
+    "scope": "Healthy",
+    "lineage": "b_plasma",
+    "blocks": {
+      "Competing identity context": [
+        "MS4A1",
+        "CD38",
+        "PAX5",
+        "XBP1",
+        "BCL6"
+      ],
+      "Pre-B-like cell": [
+        "VPREB1",
+        "IGLL1",
+        "SOX4"
+      ],
+      "Naive B cell": [
+        "IGHD",
+        "TCL1A",
+        "FCRL1"
+      ],
+      "Activated B cell CD83+": [
+        "CD83",
+        "MIR155HG",
+        "NFKB1"
+      ],
+      "Naive B cell CCND2+": [
+        "CCND2",
+        "PHACTR1",
+        "FCER2"
+      ],
+      "Unswitched memory B cell": [
+        "TNFRSF13B",
+        "ARHGAP24",
+        "IGHM"
+      ],
+      "Class-switched memory B cell": [
+        "TNFRSF13B",
+        "LINC01781",
+        "AIM2"
+      ],
+      "Atypical memory B cell": [
+        "FCRL5",
+        "FCRL4",
+        "SOX5"
+      ],
+      "Activated B cell": [
+        "FOS",
+        "JUNB",
+        "IER2"
+      ],
+      "IFN-responsive B cell": [
+        "IFI44L",
+        "ISG15",
+        "IFIT3"
+      ],
+      "Dark-zone GC B cell": [
+        "AICDA",
+        "BACH2",
+        "SUGCT",
+        "CXCR4"
+      ],
+      "Intermediate GC B cell": [
+        "ELL3",
+        "FCRLA",
+        "LMO2"
+      ],
+      "Recycling centrocytes": [
+        "FABP5",
+        "PCNA",
+        "PCLAF"
+      ],
+      "Light-zone GC B cell": [
+        "GMDS",
+        "FGD6",
+        "BCL2A1"
+      ],
+      "Cycling GC B cell": [
+        "MKI67",
+        "TOP2A",
+        "AICDA"
+      ],
+      "Plasma cell-committed B cell": [
+        "RGS13",
+        "FAM3C",
+        "RASSF6"
+      ],
+      "Plasmablast-like": [
+        "CREB3L2",
+        "PRDM1",
+        "MZB1"
+      ],
+      "Cycling plasma cell": [
+        "MKI67",
+        "TOP2A",
+        "PRDM1"
+      ],
+      "IgA plasma cell": [
+        "IGHA1",
+        "IGHA2",
+        "JCHAIN"
+      ],
+      "IgG plasma cell": [
+        "IGHG1",
+        "IGHG2",
+        "SDC1",
+        "IGHG3"
+      ]
+    },
+    "row_order": [
+      "Pre-B-like cell",
+      "Naive B cell",
+      "Activated B cell CD83+",
+      "Naive B cell CCND2+",
+      "Unswitched memory B cell",
+      "Class-switched memory B cell",
+      "Atypical memory B cell",
+      "Activated B cell",
+      "IFN-responsive B cell",
+      "Dark-zone GC B cell",
+      "Intermediate GC B cell",
+      "Recycling centrocytes",
+      "Light-zone GC B cell",
+      "Cycling GC B cell",
+      "Plasma cell-committed B cell",
+      "Plasmablast-like",
+      "Cycling plasma cell",
+      "IgA plasma cell",
+      "IgG plasma cell"
+    ],
+    "display_genes": [
+      "MS4A1",
+      "CD38",
+      "PAX5",
+      "XBP1",
+      "BCL6",
+      "VPREB1",
+      "IGLL1",
+      "SOX4",
+      "IGHD",
+      "TCL1A",
+      "FCRL1",
+      "CD83",
+      "MIR155HG",
+      "NFKB1",
+      "CCND2",
+      "PHACTR1",
+      "FCER2",
+      "TNFRSF13B",
+      "ARHGAP24",
+      "IGHM",
+      "LINC01781",
+      "AIM2",
+      "FCRL5",
+      "FCRL4",
+      "SOX5",
+      "FOS",
+      "JUNB",
+      "IER2",
+      "IFI44L",
+      "ISG15",
+      "IFIT3",
+      "AICDA",
+      "BACH2",
+      "SUGCT",
+      "CXCR4",
+      "ELL3",
+      "FCRLA",
+      "LMO2",
+      "FABP5",
+      "PCNA",
+      "PCLAF",
+      "GMDS",
+      "FGD6",
+      "BCL2A1",
+      "MKI67",
+      "TOP2A",
+      "RGS13",
+      "FAM3C",
+      "RASSF6",
+      "CREB3L2",
+      "PRDM1",
+      "MZB1",
+      "IGHA1",
+      "IGHA2",
+      "JCHAIN",
+      "IGHG1",
+      "IGHG2",
+      "SDC1",
+      "IGHG3"
+    ],
+    "cell_counts": {
+      "Pre-B-like cell": 27,
+      "Naive B cell": 44528,
+      "Activated B cell CD83+": 1306,
+      "Naive B cell CCND2+": 11050,
+      "Unswitched memory B cell": 19078,
+      "Class-switched memory B cell": 26395,
+      "Atypical memory B cell": 8519,
+      "Activated B cell": 4434,
+      "IFN-responsive B cell": 367,
+      "Dark-zone GC B cell": 1929,
+      "Intermediate GC B cell": 2375,
+      "Recycling centrocytes": 793,
+      "Light-zone GC B cell": 2395,
+      "Cycling GC B cell": 3434,
+      "Plasma cell-committed B cell": 129,
+      "Plasmablast-like": 699,
+      "Cycling plasma cell": 177,
+      "IgA plasma cell": 8697,
+      "IgG plasma cell": 3152
+    },
+    "row_palette": {
+      "Pre-B-like cell": "#7588C0",
+      "Naive B cell": "#2D6F73",
+      "Activated B cell CD83+": "#C0A6CF",
+      "Naive B cell CCND2+": "#7A9C63",
+      "Unswitched memory B cell": "#A6D0C8",
+      "Class-switched memory B cell": "#5AA7A8",
+      "Atypical memory B cell": "#3C8B91",
+      "Activated B cell": "#7EBDB8",
+      "IFN-responsive B cell": "#393b79",
+      "Dark-zone GC B cell": "#D1B6B2",
+      "Intermediate GC B cell": "#5254a3",
+      "Recycling centrocytes": "#4F6FAE",
+      "Light-zone GC B cell": "#9A8EC8",
+      "Cycling GC B cell": "#B5A35B",
+      "Plasma cell-committed B cell": "#6b6ecf",
+      "Plasmablast-like": "#9c9ede",
+      "Cycling plasma cell": "#637939",
+      "IgA plasma cell": "#3d969b",
+      "IgG plasma cell": "#7fbbbb"
+    },
+    "text_palette": {
+      "Pre-B-like cell": "#5e6d9a",
+      "Naive B cell": "#2d6f73",
+      "Activated B cell CD83+": "#796882",
+      "Naive B cell CCND2+": "#5c754b",
+      "Unswitched memory B cell": "#5c736e",
+      "Class-switched memory B cell": "#407778",
+      "Atypical memory B cell": "#34787d",
+      "Activated B cell": "#4e7572",
+      "IFN-responsive B cell": "#393b79",
+      "Dark-zone GC B cell": "#7a6b68",
+      "Intermediate GC B cell": "#5254a3",
+      "Recycling centrocytes": "#4e6dab",
+      "Light-zone GC B cell": "#716893",
+      "Cycling GC B cell": "#7a6e3d",
+      "Plasma cell-committed B cell": "#6265be",
+      "Plasmablast-like": "#696a96",
+      "Cycling plasma cell": "#607537",
+      "IgA plasma cell": "#31787c",
+      "IgG plasma cell": "#4f7575"
+    },
+    "numeric_hashes": {
+      "mean": "74df8ae3c361bb8d4938b3e0ad9b241af51c02fd7cc5fe8f82a8f0aa8d850b46",
+      "fraction": "7f745dcf59c8dd96ad4528794969f0d7961c31b2259fbedcee4b6fe77c1cea4a",
+      "scaled": "f7158edad8ce6d63c098b142c3105e6bd1547544c6ac3eeef178a4909d16b419"
+    },
+    "mean": "data/H07/mean_expression.tsv",
+    "fraction": "data/H07/detection_fraction.tsv",
+    "scaled": "data/H07/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H08",
+    "scope": "Healthy",
+    "lineage": "myeloid",
+    "blocks": {
+      "Classical monocyte S100A8+": [
+        "S100A8",
+        "VCAN",
+        "FCN1"
+      ],
+      "Non-classical monocyte FCGR3A+": [
+        "FCGR3A",
+        "TCF7L2",
+        "CDKN1C"
+      ],
+      "Macrophage C3+": [
+        "C3",
+        "PLXDC2",
+        "HTRA1"
+      ],
+      "Resident macrophage FOLR2+": [
+        "FOLR2",
+        "LYVE1",
+        "MRC1"
+      ],
+      "Macrophage SPP1+": [
+        "SPP1",
+        "GPNMB",
+        "TREM2"
+      ],
+      "Macrophage CXCL9+": [
+        "CXCL9",
+        "CXCL10",
+        "GBP1"
+      ],
+      "cDC1": [
+        "CLEC9A",
+        "XCR1",
+        "CADM1",
+        "BTLA"
+      ],
+      "cDC2": [
+        "CD1C",
+        "CLEC10A",
+        "FCER1A"
+      ],
+      "CDC2A IL22RA2+": [
+        "IL22RA2",
+        "RUNX3",
+        "LTB"
+      ],
+      "DC3": [
+        "CD1C",
+        "CD163",
+        "CD14"
+      ],
+      "Langerhans cell CD207+": [
+        "CD207",
+        "CD1A",
+        "FCER1A"
+      ],
+      "Migratory DC LAMP3+": [
+        "LAMP3",
+        "CCR7",
+        "FSCN1"
+      ],
+      "pDC": [
+        "CLEC4C",
+        "TCF4",
+        "GZMB"
+      ],
+      "DC AXL+ SIGLEC6+": [
+        "AXL",
+        "SIGLEC6",
+        "CD5"
+      ],
+      "Mast cell": [
+        "TPSAB1",
+        "TPSB2",
+        "CPA3",
+        "KIT"
+      ],
+      "Basophil": [
+        "HDC",
+        "IL3RA",
+        "CLC"
+      ],
+      "Neutrophil": [
+        "FCGR3B",
+        "CSF3R",
+        "CXCR2"
+      ],
+      "Osteoclast": [
+        "CTSK",
+        "ACP5",
+        "ATP6V0D2"
+      ],
+      "DC CLEC4A+ LAMP3+": [
+        "CLEC4A",
+        "LAMP3",
+        "PRDM16",
+        "RORC"
+      ]
+    },
+    "row_order": [
+      "Classical monocyte S100A8+",
+      "Non-classical monocyte FCGR3A+",
+      "Macrophage C3+",
+      "Resident macrophage FOLR2+",
+      "Macrophage SPP1+",
+      "Macrophage CXCL9+",
+      "cDC1",
+      "cDC2",
+      "CDC2A IL22RA2+",
+      "DC3",
+      "Langerhans cell CD207+",
+      "Migratory DC LAMP3+",
+      "pDC",
+      "DC AXL+ SIGLEC6+",
+      "Mast cell",
+      "Basophil",
+      "Neutrophil",
+      "Osteoclast",
+      "DC CLEC4A+ LAMP3+"
+    ],
+    "display_genes": [
+      "S100A8",
+      "VCAN",
+      "FCN1",
+      "FCGR3A",
+      "TCF7L2",
+      "CDKN1C",
+      "C3",
+      "PLXDC2",
+      "HTRA1",
+      "FOLR2",
+      "LYVE1",
+      "MRC1",
+      "SPP1",
+      "GPNMB",
+      "TREM2",
+      "CXCL9",
+      "CXCL10",
+      "GBP1",
+      "CLEC9A",
+      "XCR1",
+      "CADM1",
+      "BTLA",
+      "CD1C",
+      "CLEC10A",
+      "FCER1A",
+      "IL22RA2",
+      "RUNX3",
+      "LTB",
+      "CD163",
+      "CD14",
+      "CD207",
+      "CD1A",
+      "LAMP3",
+      "CCR7",
+      "FSCN1",
+      "CLEC4C",
+      "TCF4",
+      "GZMB",
+      "AXL",
+      "SIGLEC6",
+      "CD5",
+      "TPSAB1",
+      "TPSB2",
+      "CPA3",
+      "KIT",
+      "HDC",
+      "IL3RA",
+      "CLC",
+      "FCGR3B",
+      "CSF3R",
+      "CXCR2",
+      "CTSK",
+      "ACP5",
+      "ATP6V0D2",
+      "CLEC4A",
+      "PRDM16",
+      "RORC"
+    ],
+    "cell_counts": {
+      "Classical monocyte S100A8+": 4388,
+      "Non-classical monocyte FCGR3A+": 580,
+      "Macrophage C3+": 2876,
+      "Resident macrophage FOLR2+": 5428,
+      "Macrophage SPP1+": 316,
+      "Macrophage CXCL9+": 1257,
+      "cDC1": 1063,
+      "cDC2": 5721,
+      "CDC2A IL22RA2+": 164,
+      "DC3": 621,
+      "Langerhans cell CD207+": 422,
+      "Migratory DC LAMP3+": 441,
+      "pDC": 1198,
+      "DC AXL+ SIGLEC6+": 222,
+      "Mast cell": 3745,
+      "Basophil": 36,
+      "Neutrophil": 7037,
+      "Osteoclast": 54,
+      "DC CLEC4A+ LAMP3+": 111
+    },
+    "row_palette": {
+      "Classical monocyte S100A8+": "#D55E00",
+      "Non-classical monocyte FCGR3A+": "#0072B2",
+      "Macrophage C3+": "#4E79A7",
+      "Resident macrophage FOLR2+": "#009E73",
+      "Macrophage SPP1+": "#B79F00",
+      "Macrophage CXCL9+": "#B07AA1",
+      "cDC1": "#E69F00",
+      "cDC2": "#2AA7C9",
+      "CDC2A IL22RA2+": "#2F4B7C",
+      "DC3": "#8C564B",
+      "Langerhans cell CD207+": "#E6005C",
+      "Migratory DC LAMP3+": "#F28E2B",
+      "pDC": "#A01A9B",
+      "DC AXL+ SIGLEC6+": "#008080",
+      "Mast cell": "#66A61E",
+      "Basophil": "#9C755F",
+      "Neutrophil": "#D73027",
+      "Osteoclast": "#6B4C3B",
+      "DC CLEC4A+ LAMP3+": "#7B3294"
+    },
+    "text_palette": {
+      "Classical monocyte S100A8+": "#b55000",
+      "Non-classical monocyte FCGR3A+": "#0072b2",
+      "Macrophage C3+": "#49719c",
+      "Resident macrophage FOLR2+": "#007e5b",
+      "Macrophage SPP1+": "#7e6e00",
+      "Macrophage CXCL9+": "#8c6180",
+      "cDC1": "#936500",
+      "cDC2": "#1e7790",
+      "CDC2A IL22RA2+": "#2f4b7c",
+      "DC3": "#8c564b",
+      "Langerhans cell CD207+": "#da0057",
+      "Migratory DC LAMP3+": "#a05e1c",
+      "pDC": "#a01a9b",
+      "DC AXL+ SIGLEC6+": "#007b7b",
+      "Mast cell": "#4b7a16",
+      "Basophil": "#896753",
+      "Neutrophil": "#d02f26",
+      "Osteoclast": "#6b4c3b",
+      "DC CLEC4A+ LAMP3+": "#7b3294"
+    },
+    "numeric_hashes": {
+      "mean": "1f173915448e3439b7684d06d89a7bd4788ec515e9826c8a2b54a93d16297288",
+      "fraction": "650f052d14b79f74bde0ed1aa9b1808150e686f9646d38a12e1f664fb15d8241",
+      "scaled": "45f800d08e649df5d9fc6d68cd460a021dce6da52aee602b96d34b0c9c74a02c"
+    },
+    "mean": "data/H08/mean_expression.tsv",
+    "fraction": "data/H08/detection_fraction.tsv",
+    "scaled": "data/H08/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H09",
+    "scope": "Healthy",
+    "lineage": "endothelium",
+    "blocks": {
+      "Competing identity context": [
+        "CDH5",
+        "PROX1"
+      ],
+      "Arterial endothelial cell": [
+        "SEMA3G",
+        "GJA5",
+        "HEY1"
+      ],
+      "Capillary endothelial cell PDGFD+": [
+        "PDGFD",
+        "PLVAP",
+        "EMCN"
+      ],
+      "Capillary endothelial cell GPIHBP1+": [
+        "GPIHBP1",
+        "PGF",
+        "STK32B"
+      ],
+      "Capillary endothelial cell CD36+": [
+        "CD36",
+        "FABP4",
+        "LPL"
+      ],
+      "Venous endothelial cell": [
+        "ACKR1",
+        "CCL14",
+        "DNM3"
+      ],
+      "Venous endothelial cell IL6+": [
+        "IL6",
+        "SELE",
+        "ADAMTS9"
+      ],
+      "Venous endothelial cell DKK3+": [
+        "DKK3",
+        "POSTN",
+        "CPE",
+        "SULF1"
+      ],
+      "Venous endothelial cell COL15A1+": [
+        "COL15A1",
+        "VWA1",
+        "MEOX1"
+      ],
+      "Capillary lymphatic endothelial cell CCL21+": [
+        "CCL21",
+        "LYVE1",
+        "RELN"
+      ],
+      "Collecting lymphatic endothelial cell NTS+": [
+        "NTS",
+        "FOXP2",
+        "ACKR4"
+      ],
+      "Valve lymphatic endothelial cell CD24+": [
+        "CD24",
+        "NEO1",
+        "SLC41A1"
+      ],
+      "Downstream-valve lymphatic endothelial cell GJA4+": [
+        "GJA4",
+        "FOXC2",
+        "HGF"
+      ]
+    },
+    "row_order": [
+      "Arterial endothelial cell",
+      "Capillary endothelial cell PDGFD+",
+      "Capillary endothelial cell GPIHBP1+",
+      "Capillary endothelial cell CD36+",
+      "Venous endothelial cell",
+      "Venous endothelial cell IL6+",
+      "Venous endothelial cell DKK3+",
+      "Venous endothelial cell COL15A1+",
+      "Capillary lymphatic endothelial cell CCL21+",
+      "Collecting lymphatic endothelial cell NTS+",
+      "Valve lymphatic endothelial cell CD24+",
+      "Downstream-valve lymphatic endothelial cell GJA4+"
+    ],
+    "display_genes": [
+      "CDH5",
+      "PROX1",
+      "SEMA3G",
+      "GJA5",
+      "HEY1",
+      "PDGFD",
+      "PLVAP",
+      "EMCN",
+      "GPIHBP1",
+      "PGF",
+      "STK32B",
+      "CD36",
+      "FABP4",
+      "LPL",
+      "ACKR1",
+      "CCL14",
+      "DNM3",
+      "IL6",
+      "SELE",
+      "ADAMTS9",
+      "DKK3",
+      "POSTN",
+      "CPE",
+      "SULF1",
+      "COL15A1",
+      "VWA1",
+      "MEOX1",
+      "CCL21",
+      "LYVE1",
+      "RELN",
+      "NTS",
+      "FOXP2",
+      "ACKR4",
+      "CD24",
+      "NEO1",
+      "SLC41A1",
+      "GJA4",
+      "FOXC2",
+      "HGF"
+    ],
+    "cell_counts": {
+      "Arterial endothelial cell": 10238,
+      "Capillary endothelial cell PDGFD+": 13593,
+      "Capillary endothelial cell GPIHBP1+": 1342,
+      "Capillary endothelial cell CD36+": 875,
+      "Venous endothelial cell": 27220,
+      "Venous endothelial cell IL6+": 775,
+      "Venous endothelial cell DKK3+": 1688,
+      "Venous endothelial cell COL15A1+": 3560,
+      "Capillary lymphatic endothelial cell CCL21+": 4866,
+      "Collecting lymphatic endothelial cell NTS+": 222,
+      "Valve lymphatic endothelial cell CD24+": 96,
+      "Downstream-valve lymphatic endothelial cell GJA4+": 319
+    },
+    "row_palette": {
+      "Arterial endothelial cell": "#DE8A8A",
+      "Capillary endothelial cell PDGFD+": "#B94A4A",
+      "Capillary endothelial cell GPIHBP1+": "#CF6666",
+      "Capillary endothelial cell CD36+": "#C75D86",
+      "Venous endothelial cell": "#7F1D1D",
+      "Venous endothelial cell IL6+": "#5B8EAA",
+      "Venous endothelial cell DKK3+": "#9F3434",
+      "Venous endothelial cell COL15A1+": "#9E6599",
+      "Capillary lymphatic endothelial cell CCL21+": "#A0B48A",
+      "Collecting lymphatic endothelial cell NTS+": "#7D7FAE",
+      "Valve lymphatic endothelial cell CD24+": "#D2A56C",
+      "Downstream-valve lymphatic endothelial cell GJA4+": "#6EA8A5"
+    },
+    "text_palette": {
+      "Arterial endothelial cell": "#985e5e",
+      "Capillary endothelial cell PDGFD+": "#b94a4a",
+      "Capillary endothelial cell GPIHBP1+": "#ab5454",
+      "Capillary endothelial cell CD36+": "#ab5073",
+      "Venous endothelial cell": "#7f1d1d",
+      "Venous endothelial cell IL6+": "#4a738a",
+      "Venous endothelial cell DKK3+": "#9f3434",
+      "Venous endothelial cell COL15A1+": "#915c8c",
+      "Capillary lymphatic endothelial cell CCL21+": "#667258",
+      "Collecting lymphatic endothelial cell NTS+": "#696b92",
+      "Valve lymphatic endothelial cell CD24+": "#866945",
+      "Downstream-valve lymphatic endothelial cell GJA4+": "#4d7573"
+    },
+    "numeric_hashes": {
+      "mean": "5e50882987f1c031de87cae58147650f0af1cb7adab67ce392ebf3e48d8e4e66",
+      "fraction": "2c892ddc9ba176fd6351886844d61919758dd7e13a75639c881263e0d1b37f71",
+      "scaled": "a16b2c4e7c6b10829ca1e6c8d316c806578a651b4e351677e13d31caab9b7abc"
+    },
+    "mean": "data/H09/mean_expression.tsv",
+    "fraction": "data/H09/detection_fraction.tsv",
+    "scaled": "data/H09/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H10",
+    "scope": "Healthy",
+    "lineage": "neural",
+    "blocks": {
+      "Melanocyte": [
+        "PMEL",
+        "MLANA",
+        "DCT"
+      ],
+      "Myelinating Schwann cell": [
+        "MPZ",
+        "PRX",
+        "MBP"
+      ],
+      "Non-myelinating Schwann cell": [
+        "NCAM1",
+        "SCN7A",
+        "GFRA3",
+        "NGFR"
+      ]
+    },
+    "row_order": [
+      "Melanocyte",
+      "Myelinating Schwann cell",
+      "Non-myelinating Schwann cell"
+    ],
+    "display_genes": [
+      "PMEL",
+      "MLANA",
+      "DCT",
+      "MPZ",
+      "PRX",
+      "MBP",
+      "NCAM1",
+      "SCN7A",
+      "GFRA3",
+      "NGFR"
+    ],
+    "cell_counts": {
+      "Melanocyte": 478,
+      "Myelinating Schwann cell": 4624,
+      "Non-myelinating Schwann cell": 5935
+    },
+    "row_palette": {
+      "Melanocyte": "#8A6F5C",
+      "Myelinating Schwann cell": "#9A82BE",
+      "Non-myelinating Schwann cell": "#5E4A8A"
+    },
+    "text_palette": {
+      "Melanocyte": "#836957",
+      "Myelinating Schwann cell": "#786694",
+      "Non-myelinating Schwann cell": "#5e4a8a"
+    },
+    "numeric_hashes": {
+      "mean": "1aba42ae12b09672634c9218c14e590b7e9b4d6b086b8607a959a17ba4bf7a24",
+      "fraction": "b531e1285feae771968387afd69ef3262484e39f86914afd4b9f1f7050e3d7d4",
+      "scaled": "618b6c475ae41dd927d15633a192d5c73ea1c0dbe0788e4ac27ac0146f2da8bb"
+    },
+    "mean": "data/H10/mean_expression.tsv",
+    "fraction": "data/H10/detection_fraction.tsv",
+    "scaled": "data/H10/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "H11",
+    "scope": "Healthy",
+    "lineage": "muscle",
+    "blocks": {
+      "Skeletal muscle satellite cell": [
+        "PAX7",
+        "MYF5",
+        "DLK1",
+        "NCAM1"
+      ],
+      "Fast skeletal muscle cell": [
+        "MYH2",
+        "TNNT3",
+        "TNNI2"
+      ],
+      "Slow skeletal muscle cell": [
+        "MYH7",
+        "TNNT1",
+        "TNNI1"
+      ]
+    },
+    "row_order": [
+      "Skeletal muscle satellite cell",
+      "Fast skeletal muscle cell",
+      "Slow skeletal muscle cell"
+    ],
+    "display_genes": [
+      "PAX7",
+      "MYF5",
+      "DLK1",
+      "NCAM1",
+      "MYH2",
+      "TNNT3",
+      "TNNI2",
+      "MYH7",
+      "TNNT1",
+      "TNNI1"
+    ],
+    "cell_counts": {
+      "Skeletal muscle satellite cell": 561,
+      "Fast skeletal muscle cell": 447,
+      "Slow skeletal muscle cell": 238
+    },
+    "row_palette": {
+      "Skeletal muscle satellite cell": "#1F5A9D",
+      "Fast skeletal muscle cell": "#C43C35",
+      "Slow skeletal muscle cell": "#2D7F4F"
+    },
+    "text_palette": {
+      "Skeletal muscle satellite cell": "#1f5a9d",
+      "Fast skeletal muscle cell": "#c43c35",
+      "Slow skeletal muscle cell": "#2c7c4d"
+    },
+    "numeric_hashes": {
+      "mean": "a45a70d54b7e6452f960611ec9216ad3898385120b4a74e1f84c87eaccb1f34f",
+      "fraction": "f440f494f77154a0827a6989a1b452fec1d6da7e30bc8736fac37bbfe558d140",
+      "scaled": "aa9982ff5002a27a3471e942d88f4319a70baaff8d9652c7ae6c36cfa3c7f4fb"
+    },
+    "mean": "data/H11/mean_expression.tsv",
+    "fraction": "data/H11/detection_fraction.tsv",
+    "scaled": "data/H11/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J01",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "non_pulp_fibroblast",
+    "blocks": {
+      "Peri-epithelial fibroblast GREM2+": [
+        "GREM2",
+        "NTRK3",
+        "ENPP2"
+      ],
+      "Stress-responsive fibroblast": [
+        "DNAJB1",
+        "FOSB",
+        "HSPA1A"
+      ],
+      "Perivascular fibroblast": [
+        "ABCA10",
+        "ABCA6",
+        "LAMA2"
+      ],
+      "Universal fibroblast": [
+        "PI16",
+        "MFAP5",
+        "PCOLCE2"
+      ],
+      "Inflammatory fibroblast": [
+        "CXCL2",
+        "IL6",
+        "TNFAIP6"
+      ],
+      "Fibroblast CXCL13/CXCL6+": [
+        "CXCL13",
+        "CXCL6",
+        "IL24"
+      ],
+      "Fibroblast PRSS35+": [
+        "PRSS35",
+        "COL11A1",
+        "ASPN"
+      ],
+      "Fibroblast WNT16+": [
+        "WNT16",
+        "WIF1",
+        "ENPP1"
+      ],
+      "Peri-epithelial fibroblast TNFRSF11B+": [
+        "TNFRSF11B",
+        "COMP",
+        "CYP26B1"
+      ],
+      "Peri-epithelial fibroblast ASIP+": [
+        "ASIP",
+        "PLCXD3",
+        "CCSER1"
+      ],
+      "FRC-like fibroblast CXCL13/CCL19+": [
+        "CCL21",
+        "CCL19",
+        "PDPN"
+      ],
+      "Perineural fibroblast": [
+        "CLDN1",
+        "SLC2A1",
+        "KRT19"
+      ],
+      "Antigen-presenting fibroblast": [
+        "HLA-DRA",
+        "HLA-DPB1",
+        "CD74"
+      ],
+      "Myofibroblast CTHRC1/ADAMTS12+": [
+        "CTHRC1",
+        "ADAMTS12",
+        "TAGLN"
+      ]
+    },
+    "row_order": [
+      "Peri-epithelial fibroblast GREM2+",
+      "Stress-responsive fibroblast",
+      "Perivascular fibroblast",
+      "Universal fibroblast",
+      "Inflammatory fibroblast",
+      "Fibroblast CXCL13/CXCL6+",
+      "Fibroblast PRSS35+",
+      "Fibroblast WNT16+",
+      "Peri-epithelial fibroblast TNFRSF11B+",
+      "Peri-epithelial fibroblast ASIP+",
+      "FRC-like fibroblast CXCL13/CCL19+",
+      "Perineural fibroblast",
+      "Antigen-presenting fibroblast",
+      "Myofibroblast CTHRC1/ADAMTS12+"
+    ],
+    "display_genes": [
+      "GREM2",
+      "NTRK3",
+      "ENPP2",
+      "DNAJB1",
+      "FOSB",
+      "HSPA1A",
+      "ABCA10",
+      "ABCA6",
+      "LAMA2",
+      "PI16",
+      "MFAP5",
+      "PCOLCE2",
+      "CXCL2",
+      "IL6",
+      "TNFAIP6",
+      "CXCL13",
+      "CXCL6",
+      "IL24",
+      "PRSS35",
+      "COL11A1",
+      "ASPN",
+      "WNT16",
+      "WIF1",
+      "ENPP1",
+      "TNFRSF11B",
+      "COMP",
+      "CYP26B1",
+      "ASIP",
+      "PLCXD3",
+      "CCSER1",
+      "CCL21",
+      "CCL19",
+      "PDPN",
+      "CLDN1",
+      "SLC2A1",
+      "KRT19",
+      "HLA-DRA",
+      "HLA-DPB1",
+      "CD74",
+      "CTHRC1",
+      "ADAMTS12",
+      "TAGLN"
+    ],
+    "cell_counts": {
+      "Peri-epithelial fibroblast GREM2+": 27551,
+      "Stress-responsive fibroblast": 25111,
+      "Perivascular fibroblast": 34452,
+      "Universal fibroblast": 10861,
+      "Inflammatory fibroblast": 16831,
+      "Fibroblast CXCL13/CXCL6+": 22227,
+      "Fibroblast PRSS35+": 4609,
+      "Fibroblast WNT16+": 852,
+      "Peri-epithelial fibroblast TNFRSF11B+": 668,
+      "Peri-epithelial fibroblast ASIP+": 449,
+      "FRC-like fibroblast CXCL13/CCL19+": 557,
+      "Perineural fibroblast": 918,
+      "Antigen-presenting fibroblast": 2091,
+      "Myofibroblast CTHRC1/ADAMTS12+": 7398
+    },
+    "row_palette": {
+      "Peri-epithelial fibroblast GREM2+": "#4AAE79",
+      "Stress-responsive fibroblast": "#E39C37",
+      "Perivascular fibroblast": "#9E7BB5",
+      "Universal fibroblast": "#8EA4B6",
+      "Inflammatory fibroblast": "#C43C39",
+      "Fibroblast CXCL13/CXCL6+": "#B56C5E",
+      "Fibroblast PRSS35+": "#4EA7B7",
+      "Fibroblast WNT16+": "#8F2D2E",
+      "Peri-epithelial fibroblast TNFRSF11B+": "#7B4EA3",
+      "Peri-epithelial fibroblast ASIP+": "#D49A2A",
+      "FRC-like fibroblast CXCL13/CCL19+": "#2F8F83",
+      "Perineural fibroblast": "#8A9466",
+      "Antigen-presenting fibroblast": "#4F6FAE",
+      "Myofibroblast CTHRC1/ADAMTS12+": "#C23B8A"
+    },
+    "text_palette": {
+      "Peri-epithelial fibroblast GREM2+": "#347b56",
+      "Stress-responsive fibroblast": "#936524",
+      "Perivascular fibroblast": "#7f6392",
+      "Universal fibroblast": "#61707c",
+      "Inflammatory fibroblast": "#c43c39",
+      "Fibroblast CXCL13/CXCL6+": "#9c5d51",
+      "Fibroblast PRSS35+": "#377782",
+      "Fibroblast WNT16+": "#8f2d2e",
+      "Peri-epithelial fibroblast TNFRSF11B+": "#7b4ea3",
+      "Peri-epithelial fibroblast ASIP+": "#8e671c",
+      "FRC-like fibroblast CXCL13/CCL19+": "#287a70",
+      "Perineural fibroblast": "#6a724e",
+      "Antigen-presenting fibroblast": "#4e6dab",
+      "Myofibroblast CTHRC1/ADAMTS12+": "#bd3a87"
+    },
+    "numeric_hashes": {
+      "mean": "8f7c6e249cdc95b034812784654c0379e3c682f8cbc930999e39d824af3fd98b",
+      "fraction": "20d8597807cca2d1fa99c4db066495491b4fb5491d7400581174629aaf723317",
+      "scaled": "818435a5506dd11c9d02b6fc433be3980d66ceffc9fca8697f339706a678059d"
+    },
+    "mean": "data/J01/mean_expression.tsv",
+    "fraction": "data/J01/detection_fraction.tsv",
+    "scaled": "data/J01/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J02",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "non_gland_epithelium",
+    "blocks": {
+      "Competing identity context": [
+        "CDH1",
+        "DSP",
+        "KRT13",
+        "EPCAM"
+      ],
+      "Basal keratinocyte": [
+        "ITGA6",
+        "TP63",
+        "COL17A1"
+      ],
+      "Basal keratinocyte CCL2+": [
+        "CCL2",
+        "IL1R2",
+        "AREG"
+      ],
+      "Basal keratinocyte MHC-II+": [
+        "CD74",
+        "HLA-DRA",
+        "HLA-DRB1"
+      ],
+      "Basal keratinocyte WIF1+ KRT23+": [
+        "WIF1",
+        "KRT23",
+        "NKAIN3"
+      ],
+      "Basal junctional keratinocyte FDCSP+": [
+        "FDCSP",
+        "KRT19",
+        "KRT14"
+      ],
+      "Junctional keratinocyte ODAM+": [
+        "ODAM",
+        "ODAPH",
+        "FDCSP"
+      ],
+      "Parabasal keratinocyte": [
+        "DAPL1",
+        "KRT5",
+        "CRABP2"
+      ],
+      "Suprabasal keratinocyte": [
+        "CALML5",
+        "KLK11",
+        "LYPD3"
+      ],
+      "Differentiating keratinocyte": [
+        "S100A2",
+        "KRT17",
+        "S100A7"
+      ],
+      "Suprabasal keratinocyte TJP1+": [
+        "TJP1",
+        "CLDN1",
+        "OCLN"
+      ],
+      "Keratinocyte KRT36+": [
+        "KRT36",
+        "LGALS7",
+        "KRT6A"
+      ],
+      "Keratinocyte KRT78+": [
+        "KRT78",
+        "PRSS27",
+        "CNFN"
+      ],
+      "Ciliated epithelial cell": [
+        "RSPH1",
+        "PIFO",
+        "SNTN"
+      ],
+      "Merkel cell": [
+        "KRT20",
+        "ATOH1",
+        "ISL1"
+      ],
+      "Keratinocyte CCL20+": [
+        "CCL20",
+        "CLDN10",
+        "TYMP"
+      ],
+      "Epithelium SCGB3A1+": [
+        "MUC5AC",
+        "BPIFB1",
+        "SCGB3A1"
+      ],
+      "Basal-like keratinocyte AKR1C1+": [
+        "AKR1C1",
+        "GPX2",
+        "AKR1C3"
+      ],
+      "Basal-like keratinocyte": [
+        "KRT19",
+        "KRT5",
+        "TP63"
+      ],
+      "Basal keratinocyte FSCN1+": [
+        "FSCN1",
+        "LAMC2",
+        "MMP1"
+      ],
+      "Basal-like keratinocyte GPNMB+": [
+        "GPNMB",
+        "CTSC",
+        "OSMR"
+      ],
+      "Epithelial cell POU2F3+": [
+        "POU2F3",
+        "TRPM5",
+        "HES6"
+      ],
+      "IFN-responsive basal epithelium": [
+        "ISG15",
+        "IFI44L",
+        "MX1"
+      ],
+      "Keratinocyte PI3+": [
+        "PI3",
+        "S100A7",
+        "KRTDAP"
+      ],
+      "Keratinocyte MUC1+ KRT78+": [
+        "MUC1",
+        "KRT78",
+        "LYPD2"
+      ],
+      "Keratinocyte MUC1+": [
+        "MUC1",
+        "CLDN7",
+        "MUC20"
+      ],
+      "Basal-like keratinocyte VEGFA+": [
+        "VEGFA",
+        "EGLN3",
+        "NDRG1"
+      ]
+    },
+    "row_order": [
+      "Basal keratinocyte",
+      "Basal keratinocyte CCL2+",
+      "Basal keratinocyte MHC-II+",
+      "Basal keratinocyte WIF1+ KRT23+",
+      "Basal junctional keratinocyte FDCSP+",
+      "Junctional keratinocyte ODAM+",
+      "Parabasal keratinocyte",
+      "Suprabasal keratinocyte",
+      "Differentiating keratinocyte",
+      "Suprabasal keratinocyte TJP1+",
+      "Keratinocyte KRT36+",
+      "Keratinocyte KRT78+",
+      "Ciliated epithelial cell",
+      "Merkel cell",
+      "Keratinocyte CCL20+",
+      "Epithelium SCGB3A1+",
+      "Basal-like keratinocyte AKR1C1+",
+      "Basal-like keratinocyte",
+      "Basal keratinocyte FSCN1+",
+      "Basal-like keratinocyte GPNMB+",
+      "Epithelial cell POU2F3+",
+      "IFN-responsive basal epithelium",
+      "Keratinocyte PI3+",
+      "Keratinocyte MUC1+ KRT78+",
+      "Keratinocyte MUC1+",
+      "Basal-like keratinocyte VEGFA+"
+    ],
+    "display_genes": [
+      "CDH1",
+      "DSP",
+      "KRT13",
+      "EPCAM",
+      "ITGA6",
+      "TP63",
+      "COL17A1",
+      "CCL2",
+      "IL1R2",
+      "AREG",
+      "CD74",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "WIF1",
+      "KRT23",
+      "NKAIN3",
+      "FDCSP",
+      "KRT19",
+      "KRT14",
+      "ODAM",
+      "ODAPH",
+      "DAPL1",
+      "KRT5",
+      "CRABP2",
+      "CALML5",
+      "KLK11",
+      "LYPD3",
+      "S100A2",
+      "KRT17",
+      "S100A7",
+      "TJP1",
+      "CLDN1",
+      "OCLN",
+      "KRT36",
+      "LGALS7",
+      "KRT6A",
+      "KRT78",
+      "PRSS27",
+      "CNFN",
+      "RSPH1",
+      "PIFO",
+      "SNTN",
+      "KRT20",
+      "ATOH1",
+      "ISL1",
+      "CCL20",
+      "CLDN10",
+      "TYMP",
+      "MUC5AC",
+      "BPIFB1",
+      "SCGB3A1",
+      "AKR1C1",
+      "GPX2",
+      "AKR1C3",
+      "FSCN1",
+      "LAMC2",
+      "MMP1",
+      "GPNMB",
+      "CTSC",
+      "OSMR",
+      "POU2F3",
+      "TRPM5",
+      "HES6",
+      "ISG15",
+      "IFI44L",
+      "MX1",
+      "PI3",
+      "KRTDAP",
+      "MUC1",
+      "LYPD2",
+      "CLDN7",
+      "MUC20",
+      "VEGFA",
+      "EGLN3",
+      "NDRG1"
+    ],
+    "cell_counts": {
+      "Basal keratinocyte": 13048,
+      "Basal keratinocyte CCL2+": 9802,
+      "Basal keratinocyte MHC-II+": 4184,
+      "Basal keratinocyte WIF1+ KRT23+": 2217,
+      "Basal junctional keratinocyte FDCSP+": 3016,
+      "Junctional keratinocyte ODAM+": 1663,
+      "Parabasal keratinocyte": 31713,
+      "Suprabasal keratinocyte": 10489,
+      "Differentiating keratinocyte": 32350,
+      "Suprabasal keratinocyte TJP1+": 1043,
+      "Keratinocyte KRT36+": 259,
+      "Keratinocyte KRT78+": 2690,
+      "Ciliated epithelial cell": 1681,
+      "Merkel cell": 70,
+      "Keratinocyte CCL20+": 1350,
+      "Epithelium SCGB3A1+": 150,
+      "Basal-like keratinocyte AKR1C1+": 10336,
+      "Basal-like keratinocyte": 39002,
+      "Basal keratinocyte FSCN1+": 6043,
+      "Basal-like keratinocyte GPNMB+": 7466,
+      "Epithelial cell POU2F3+": 2361,
+      "IFN-responsive basal epithelium": 3702,
+      "Keratinocyte PI3+": 6934,
+      "Keratinocyte MUC1+ KRT78+": 1990,
+      "Keratinocyte MUC1+": 7182,
+      "Basal-like keratinocyte VEGFA+": 1284
+    },
+    "row_palette": {
+      "Basal keratinocyte": "#1B7837",
+      "Basal keratinocyte CCL2+": "#E1E6A3",
+      "Basal keratinocyte MHC-II+": "#C5D982",
+      "Basal keratinocyte WIF1+ KRT23+": "#0B6E4F",
+      "Basal junctional keratinocyte FDCSP+": "#5E8B63",
+      "Junctional keratinocyte ODAM+": "#79B96F",
+      "Parabasal keratinocyte": "#4F9F5A",
+      "Suprabasal keratinocyte": "#005A32",
+      "Differentiating keratinocyte": "#A0C96D",
+      "Suprabasal keratinocyte TJP1+": "#2E7D46",
+      "Keratinocyte KRT36+": "#8CA35A",
+      "Keratinocyte KRT78+": "#C0785A",
+      "Ciliated epithelial cell": "#B58A4A",
+      "Merkel cell": "#6b6ecf",
+      "Keratinocyte CCL20+": "#393b79",
+      "Epithelium SCGB3A1+": "#2F6F73",
+      "Basal-like keratinocyte AKR1C1+": "#D19C63",
+      "Basal-like keratinocyte": "#5254a3",
+      "Basal keratinocyte FSCN1+": "#009251",
+      "Basal-like keratinocyte GPNMB+": "#25a64c",
+      "Epithelial cell POU2F3+": "#6fb779",
+      "IFN-responsive basal epithelium": "#85b945",
+      "Keratinocyte PI3+": "#d3da77",
+      "Keratinocyte MUC1+ KRT78+": "#7ba680",
+      "Keratinocyte MUC1+": "#c5a472",
+      "Basal-like keratinocyte VEGFA+": "#a35c3e"
+    },
+    "text_palette": {
+      "Basal keratinocyte": "#1b7837",
+      "Basal keratinocyte CCL2+": "#6e7050",
+      "Basal keratinocyte MHC-II+": "#687345",
+      "Basal keratinocyte WIF1+ KRT23+": "#0b6e4f",
+      "Basal junctional keratinocyte FDCSP+": "#517755",
+      "Junctional keratinocyte ODAM+": "#4f7848",
+      "Parabasal keratinocyte": "#3d7b46",
+      "Suprabasal keratinocyte": "#005a32",
+      "Differentiating keratinocyte": "#5e7640",
+      "Suprabasal keratinocyte TJP1+": "#2e7d46",
+      "Keratinocyte KRT36+": "#647440",
+      "Keratinocyte KRT78+": "#996048",
+      "Ciliated epithelial cell": "#896838",
+      "Merkel cell": "#6265be",
+      "Keratinocyte CCL20+": "#393b79",
+      "Epithelium SCGB3A1+": "#2f6f73",
+      "Basal-like keratinocyte AKR1C1+": "#8a6742",
+      "Basal-like keratinocyte": "#5254a3",
+      "Basal keratinocyte FSCN1+": "#007f46",
+      "Basal-like keratinocyte GPNMB+": "#1c7e3a",
+      "Epithelial cell POU2F3+": "#497950",
+      "IFN-responsive basal epithelium": "#56782d",
+      "Keratinocyte PI3+": "#6e723e",
+      "Keratinocyte MUC1+ KRT78+": "#57755b",
+      "Keratinocyte MUC1+": "#806b4a",
+      "Basal-like keratinocyte VEGFA+": "#a35c3e"
+    },
+    "numeric_hashes": {
+      "mean": "2c6c39306589e4409e739ddbad0aefdc64dda31ea9c6e02a346c1c1b07caa8eb",
+      "fraction": "b9d086d821591813367087fdf3ec627d9313ce2e3745d488af1c18eee23f29b1",
+      "scaled": "6feaa83d8589fba1dfc65bcbbd0b4d3cca47b7a06e3736ff1b53bd6a44270a5a"
+    },
+    "mean": "data/J02/mean_expression.tsv",
+    "fraction": "data/J02/detection_fraction.tsv",
+    "scaled": "data/J02/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J03",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "gland_epithelium",
+    "blocks": {
+      "Competing identity context": [
+        "EPCAM",
+        "CDH1",
+        "KRT7",
+        "KRT18"
+      ],
+      "Serous acinar cell HTN1/HTN3-high": [
+        "HTN1",
+        "HTN3",
+        "STATH"
+      ],
+      "Seromucous acinar cell": [
+        "MUC7",
+        "ZG16B",
+        "LYZ"
+      ],
+      "Acinar cell MEIS2-high": [
+        "MEIS2",
+        "CHRM3",
+        "DNER"
+      ],
+      "Mucous acinar cell MUC5B+ TFF3-high": [
+        "TFF3",
+        "BPIFB2",
+        "MUC5B"
+      ],
+      "Mucous acinar cell MUC5B+ TFF3-low": [
+        "MUC19",
+        "MUC5B",
+        "PLCB4"
+      ],
+      "Intercalated duct cell": [
+        "SCGB3A1",
+        "FOLR1",
+        "DMBT1"
+      ],
+      "Ductal epithelial cell MHC-II+": [
+        "CD74",
+        "HLA-DRA",
+        "HLA-DRB1"
+      ],
+      "Basal duct cell": [
+        "KRT5",
+        "TP63",
+        "KRT15"
+      ],
+      "Ductal epithelial cell ERBB4+": [
+        "SCD5",
+        "ERBB4",
+        "CALCRL"
+      ],
+      "Striated duct cell": [
+        "KLK1",
+        "HSD11B2",
+        "SLC5A5"
+      ],
+      "Luminal excretory duct cell": [
+        "KRT23",
+        "SERPINA3",
+        "MMP7"
+      ],
+      "Ionocyte": [
+        "ASCL3",
+        "FOXI1",
+        "CFTR"
+      ],
+      "Myoepithelial cell": [
+        "ACTA2",
+        "MYH11",
+        "TAGLN"
+      ],
+      "Salivary epithelial cell KRT14/ACTA2/EN1+": [
+        "KRT17",
+        "ACTA2",
+        "EN1"
+      ],
+      "Salivary epithelial cell KIT/EN1+": [
+        "KIT",
+        "EN1",
+        "HES4"
+      ],
+      "Salivary epithelial cell EN1+": [
+        "EN1",
+        "MYB",
+        "ESYT2"
+      ],
+      "Salivary epithelial cell KRT14/NTRK2+": [
+        "KRT14",
+        "NTRK2",
+        "SERPINB5"
+      ],
+      "Salivary epithelial cell KRT15/SPINK5+": [
+        "KRT15",
+        "SPINK5",
+        "KRT6A"
+      ],
+      "Salivary epithelial cell ADARB2/SDK1+": [
+        "ADARB2",
+        "SDK1",
+        "SGIP1"
+      ],
+      "Salivary epithelial cell ACAN/COL9A2+": [
+        "ACAN",
+        "COL2A1",
+        "COMP"
+      ],
+      "Salivary epithelial cell BMPR1B/COL9A2+": [
+        "BMPR1B",
+        "COL9A2",
+        "GRIA1"
+      ],
+      "Salivary epithelial cell ALOX15B/MUCL1+": [
+        "ALOX15B",
+        "MUCL1",
+        "FASN"
+      ]
+    },
+    "row_order": [
+      "Serous acinar cell HTN1/HTN3-high",
+      "Seromucous acinar cell",
+      "Acinar cell MEIS2-high",
+      "Mucous acinar cell MUC5B+ TFF3-high",
+      "Mucous acinar cell MUC5B+ TFF3-low",
+      "Intercalated duct cell",
+      "Ductal epithelial cell MHC-II+",
+      "Basal duct cell",
+      "Ductal epithelial cell ERBB4+",
+      "Striated duct cell",
+      "Luminal excretory duct cell",
+      "Ionocyte",
+      "Myoepithelial cell",
+      "Salivary epithelial cell KRT14/ACTA2/EN1+",
+      "Salivary epithelial cell KIT/EN1+",
+      "Salivary epithelial cell EN1+",
+      "Salivary epithelial cell KRT14/NTRK2+",
+      "Salivary epithelial cell KRT15/SPINK5+",
+      "Salivary epithelial cell ADARB2/SDK1+",
+      "Salivary epithelial cell ACAN/COL9A2+",
+      "Salivary epithelial cell BMPR1B/COL9A2+",
+      "Salivary epithelial cell ALOX15B/MUCL1+"
+    ],
+    "display_genes": [
+      "EPCAM",
+      "CDH1",
+      "KRT7",
+      "KRT18",
+      "HTN1",
+      "HTN3",
+      "STATH",
+      "MUC7",
+      "ZG16B",
+      "LYZ",
+      "MEIS2",
+      "CHRM3",
+      "DNER",
+      "TFF3",
+      "BPIFB2",
+      "MUC5B",
+      "MUC19",
+      "PLCB4",
+      "SCGB3A1",
+      "FOLR1",
+      "DMBT1",
+      "CD74",
+      "HLA-DRA",
+      "HLA-DRB1",
+      "KRT5",
+      "TP63",
+      "KRT15",
+      "SCD5",
+      "ERBB4",
+      "CALCRL",
+      "KLK1",
+      "HSD11B2",
+      "SLC5A5",
+      "KRT23",
+      "SERPINA3",
+      "MMP7",
+      "ASCL3",
+      "FOXI1",
+      "CFTR",
+      "ACTA2",
+      "MYH11",
+      "TAGLN",
+      "KRT17",
+      "EN1",
+      "KIT",
+      "HES4",
+      "MYB",
+      "ESYT2",
+      "KRT14",
+      "NTRK2",
+      "SERPINB5",
+      "SPINK5",
+      "KRT6A",
+      "ADARB2",
+      "SDK1",
+      "SGIP1",
+      "ACAN",
+      "COL2A1",
+      "COMP",
+      "BMPR1B",
+      "COL9A2",
+      "GRIA1",
+      "ALOX15B",
+      "MUCL1",
+      "FASN"
+    ],
+    "cell_counts": {
+      "Serous acinar cell HTN1/HTN3-high": 9926,
+      "Seromucous acinar cell": 24877,
+      "Acinar cell MEIS2-high": 7062,
+      "Mucous acinar cell MUC5B+ TFF3-high": 12894,
+      "Mucous acinar cell MUC5B+ TFF3-low": 3891,
+      "Intercalated duct cell": 9634,
+      "Ductal epithelial cell MHC-II+": 232,
+      "Basal duct cell": 4172,
+      "Ductal epithelial cell ERBB4+": 3465,
+      "Striated duct cell": 1342,
+      "Luminal excretory duct cell": 2229,
+      "Ionocyte": 1247,
+      "Myoepithelial cell": 3502,
+      "Salivary epithelial cell KRT14/ACTA2/EN1+": 640,
+      "Salivary epithelial cell KIT/EN1+": 3567,
+      "Salivary epithelial cell EN1+": 3314,
+      "Salivary epithelial cell KRT14/NTRK2+": 9434,
+      "Salivary epithelial cell KRT15/SPINK5+": 858,
+      "Salivary epithelial cell ADARB2/SDK1+": 13550,
+      "Salivary epithelial cell ACAN/COL9A2+": 589,
+      "Salivary epithelial cell BMPR1B/COL9A2+": 273,
+      "Salivary epithelial cell ALOX15B/MUCL1+": 90
+    },
+    "row_palette": {
+      "Serous acinar cell HTN1/HTN3-high": "#1B7837",
+      "Seromucous acinar cell": "#005A32",
+      "Acinar cell MEIS2-high": "#E1E6A3",
+      "Mucous acinar cell MUC5B+ TFF3-high": "#4F9F5A",
+      "Mucous acinar cell MUC5B+ TFF3-low": "#B58A4A",
+      "Intercalated duct cell": "#A0C96D",
+      "Ductal epithelial cell MHC-II+": "#8CA35A",
+      "Basal duct cell": "#5E8B63",
+      "Ductal epithelial cell ERBB4+": "#C5D982",
+      "Striated duct cell": "#2E7D46",
+      "Luminal excretory duct cell": "#C0785A",
+      "Ionocyte": "#79B96F",
+      "Myoepithelial cell": "#0B6E4F",
+      "Salivary epithelial cell KRT14/ACTA2/EN1+": "#009251",
+      "Salivary epithelial cell KIT/EN1+": "#25a64c",
+      "Salivary epithelial cell EN1+": "#6fb779",
+      "Salivary epithelial cell KRT14/NTRK2+": "#85b945",
+      "Salivary epithelial cell KRT15/SPINK5+": "#d3da77",
+      "Salivary epithelial cell ADARB2/SDK1+": "#7ba680",
+      "Salivary epithelial cell ACAN/COL9A2+": "#c5a472",
+      "Salivary epithelial cell BMPR1B/COL9A2+": "#a35c3e",
+      "Salivary epithelial cell ALOX15B/MUCL1+": "#10a174"
+    },
+    "text_palette": {
+      "Serous acinar cell HTN1/HTN3-high": "#1b7837",
+      "Seromucous acinar cell": "#005a32",
+      "Acinar cell MEIS2-high": "#6e7050",
+      "Mucous acinar cell MUC5B+ TFF3-high": "#3d7b46",
+      "Mucous acinar cell MUC5B+ TFF3-low": "#896838",
+      "Intercalated duct cell": "#5e7640",
+      "Ductal epithelial cell MHC-II+": "#647440",
+      "Basal duct cell": "#517755",
+      "Ductal epithelial cell ERBB4+": "#687345",
+      "Striated duct cell": "#2e7d46",
+      "Luminal excretory duct cell": "#996048",
+      "Ionocyte": "#4f7848",
+      "Myoepithelial cell": "#0b6e4f",
+      "Salivary epithelial cell KRT14/ACTA2/EN1+": "#007f46",
+      "Salivary epithelial cell KIT/EN1+": "#1c7e3a",
+      "Salivary epithelial cell EN1+": "#497950",
+      "Salivary epithelial cell KRT14/NTRK2+": "#56782d",
+      "Salivary epithelial cell KRT15/SPINK5+": "#6e723e",
+      "Salivary epithelial cell ADARB2/SDK1+": "#57755b",
+      "Salivary epithelial cell ACAN/COL9A2+": "#806b4a",
+      "Salivary epithelial cell BMPR1B/COL9A2+": "#a35c3e",
+      "Salivary epithelial cell ALOX15B/MUCL1+": "#0c7d5a"
+    },
+    "numeric_hashes": {
+      "mean": "62858861b43c48eaaf003153a01a96d7310f339d57a95430a5ec14b98cb992c5",
+      "fraction": "b56fd3bb2fa8ccd992b2c445bc888af387e1539ce26fad4433fd4f212440a6c5",
+      "scaled": "a80dc75ee290199e6d9020eedf6132e4cbd3a1770f4a82550a60fcf7e8e6edc6"
+    },
+    "mean": "data/J03/mean_expression.tsv",
+    "fraction": "data/J03/detection_fraction.tsv",
+    "scaled": "data/J03/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J04",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "pulp_stroma",
+    "blocks": {
+      "Pulp stromal cell RSPO2+": [
+        "RSPO2",
+        "COCH",
+        "RARRES1"
+      ],
+      "Pulp stromal cell NGF+": [
+        "NGF",
+        "CHRM3",
+        "IGFBP5"
+      ],
+      "Apical papilla-like cell GPC6+": [
+        "GPC6",
+        "FBN2",
+        "DGKI"
+      ],
+      "Pulp stromal cell SPARCL1+": [
+        "SPARCL1",
+        "ENPP1",
+        "FRZB"
+      ],
+      "ECM-producing stromal cell IBSP+": [
+        "IBSP",
+        "COL12A1",
+        "RUNX2"
+      ],
+      "Odontoblast": [
+        "MMP20",
+        "PHEX",
+        "DMP1"
+      ]
+    },
+    "row_order": [
+      "Pulp stromal cell RSPO2+",
+      "Pulp stromal cell NGF+",
+      "Apical papilla-like cell GPC6+",
+      "Pulp stromal cell SPARCL1+",
+      "ECM-producing stromal cell IBSP+",
+      "Odontoblast"
+    ],
+    "display_genes": [
+      "RSPO2",
+      "COCH",
+      "RARRES1",
+      "NGF",
+      "CHRM3",
+      "IGFBP5",
+      "GPC6",
+      "FBN2",
+      "DGKI",
+      "SPARCL1",
+      "ENPP1",
+      "FRZB",
+      "IBSP",
+      "COL12A1",
+      "RUNX2",
+      "MMP20",
+      "PHEX",
+      "DMP1"
+    ],
+    "cell_counts": {
+      "Pulp stromal cell RSPO2+": 31982,
+      "Pulp stromal cell NGF+": 19927,
+      "Apical papilla-like cell GPC6+": 9341,
+      "Pulp stromal cell SPARCL1+": 2102,
+      "ECM-producing stromal cell IBSP+": 180,
+      "Odontoblast": 835
+    },
+    "row_palette": {
+      "Pulp stromal cell RSPO2+": "#4AAE79",
+      "Pulp stromal cell NGF+": "#4EA7B7",
+      "Apical papilla-like cell GPC6+": "#7B4EA3",
+      "Pulp stromal cell SPARCL1+": "#D49A2A",
+      "ECM-producing stromal cell IBSP+": "#B56C5E",
+      "Odontoblast": "#8F2D2E"
+    },
+    "text_palette": {
+      "Pulp stromal cell RSPO2+": "#347b56",
+      "Pulp stromal cell NGF+": "#377782",
+      "Apical papilla-like cell GPC6+": "#7b4ea3",
+      "Pulp stromal cell SPARCL1+": "#8e671c",
+      "ECM-producing stromal cell IBSP+": "#9c5d51",
+      "Odontoblast": "#8f2d2e"
+    },
+    "numeric_hashes": {
+      "mean": "c5f65c95c90db809d719b074dd65a5dcae1d0d5557ddfccf3c7b01c31acbeb96",
+      "fraction": "b79ba18fcec66727f3b3bec069cdf57fea0484d66f1ca9fa6fc2bf0adfd30011",
+      "scaled": "208f1275c68cc05b095971aa3205e3ae36d36199065e9e3c2b39f05185c18726"
+    },
+    "mean": "data/J04/mean_expression.tsv",
+    "fraction": "data/J04/detection_fraction.tsv",
+    "scaled": "data/J04/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J05",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "mural",
+    "blocks": {
+      "Pericyte": [
+        "RGS5",
+        "ABCC9",
+        "FRMD3"
+      ],
+      "Pericyte CCL19/TM4SF1+": [
+        "CCL19",
+        "TM4SF1",
+        "ECRG4"
+      ],
+      "Pericyte SPARC+": [
+        "SPARC",
+        "COL3A1",
+        "TSPAN15"
+      ],
+      "Vascular smooth muscle cell": [
+        "MYH11",
+        "PLN",
+        "MUSTN1"
+      ]
+    },
+    "row_order": [
+      "Pericyte",
+      "Pericyte CCL19/TM4SF1+",
+      "Pericyte SPARC+",
+      "Vascular smooth muscle cell"
+    ],
+    "display_genes": [
+      "RGS5",
+      "ABCC9",
+      "FRMD3",
+      "CCL19",
+      "TM4SF1",
+      "ECRG4",
+      "SPARC",
+      "COL3A1",
+      "TSPAN15",
+      "MYH11",
+      "PLN",
+      "MUSTN1"
+    ],
+    "cell_counts": {
+      "Pericyte": 17944,
+      "Pericyte CCL19/TM4SF1+": 1806,
+      "Pericyte SPARC+": 6183,
+      "Vascular smooth muscle cell": 32534
+    },
+    "row_palette": {
+      "Pericyte": "#168A85",
+      "Pericyte CCL19/TM4SF1+": "#2858B7",
+      "Pericyte SPARC+": "#A84789",
+      "Vascular smooth muscle cell": "#4B4B4B"
+    },
+    "text_palette": {
+      "Pericyte": "#147b76",
+      "Pericyte CCL19/TM4SF1+": "#2858b7",
+      "Pericyte SPARC+": "#a84789",
+      "Vascular smooth muscle cell": "#4b4b4b"
+    },
+    "numeric_hashes": {
+      "mean": "5092600716c85cbe3970b371907afbd8e94f8f587209e4d43fc729421e55715a",
+      "fraction": "d31675484d7b15f2fba652511c755f1993ceccab260f4788672a2a1d3af35b0f",
+      "scaled": "799b9a13c44241089f2b603f030bbcfbc572fb29d1d0e9405f46154db80ed865"
+    },
+    "mean": "data/J05/mean_expression.tsv",
+    "fraction": "data/J05/detection_fraction.tsv",
+    "scaled": "data/J05/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J06",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "t_nk_ilc",
+    "blocks": {
+      "Competing identity context": [
+        "CD3D",
+        "TRAC",
+        "CD4",
+        "CD8A",
+        "NKG7"
+      ],
+      "Naive CD4 T cell": [
+        "FHIT",
+        "LEF1",
+        "CCR7"
+      ],
+      "Central-memory non-Tfh CD4 T cell": [
+        "BIRC3",
+        "ITGB1",
+        "LTB"
+      ],
+      "Memory CD4 T cell KLRB1+": [
+        "CCR6",
+        "KLRB1",
+        "RORA"
+      ],
+      "Effector-memory CD4 T cell": [
+        "ANXA1",
+        "CCL5",
+        "GZMK"
+      ],
+      "CD4 T cell IL17A-high": [
+        "IL17A",
+        "CCL20",
+        "CCR6"
+      ],
+      "T cell IL17A+ CSF2+": [
+        "IL17A",
+        "CSF2",
+        "IL17F"
+      ],
+      "Central-memory pre-Tfh": [
+        "GPR183",
+        "CMTM8",
+        "ANK3"
+      ],
+      "GC Tfh": [
+        "TOX2",
+        "CXCR5",
+        "PDCD1"
+      ],
+      "Tfh IL21+": [
+        "IL21",
+        "CD200",
+        "MAF"
+      ],
+      "Tfr-like CD4 T cell": [
+        "IL10",
+        "PRDM1",
+        "LAG3"
+      ],
+      "Tph-like CD4 T cell CXCL13+": [
+        "CXCL13",
+        "MAF",
+        "PDCD1"
+      ],
+      "Tfh-like CD4 T cell CXCL13+": [
+        "CXCL13",
+        "CHN1",
+        "TSHZ2"
+      ],
+      "Resting Treg": [
+        "FOXP3",
+        "CCR7",
+        "SESN3"
+      ],
+      "Effector Treg": [
+        "CTLA4",
+        "LAYN",
+        "TNFRSF4"
+      ],
+      "Activated Treg KLRB1+": [
+        "KLRB1",
+        "IL1R1",
+        "IL2RA"
+      ],
+      "Naive CD8 T cell": [
+        "NELL2",
+        "CD8B",
+        "LINC02446"
+      ],
+      "Central-memory CD8 T cell": [
+        "IL7R",
+        "BIRC3",
+        "ANK3",
+        "GATA3"
+      ],
+      "Effector-memory CD8 T cell": [
+        "GZMK",
+        "GZMA",
+        "KLRG1"
+      ],
+      "Effector cytotoxic CD8 T cell": [
+        "FGFBP2",
+        "GZMH",
+        "GNLY"
+      ],
+      "Tissue-resident CD8 T cell": [
+        "ITGA1",
+        "ITGAE",
+        "SAMSN1"
+      ],
+      "Exhausted CD8 T cell": [
+        "ENTPD1",
+        "HAVCR2",
+        "CXCL13"
+      ],
+      "MAIT cell": [
+        "SLC4A10",
+        "ZBTB16",
+        "KLRB1"
+      ],
+      "Gamma-delta T cell": [
+        "TRGC2",
+        "TRDC",
+        "TRG-AS1"
+      ],
+      "NK cell CD56+": [
+        "NCAM1",
+        "KLRC1",
+        "XCL2"
+      ],
+      "NK cell CD16+ CD56dim": [
+        "FCGR3A",
+        "SPON2",
+        "KLRF1"
+      ],
+      "Innate lymphoid cell": [
+        "KIT",
+        "PCDH9",
+        "SPINK2",
+        "NCR2"
+      ]
+    },
+    "row_order": [
+      "Naive CD4 T cell",
+      "Central-memory non-Tfh CD4 T cell",
+      "Memory CD4 T cell KLRB1+",
+      "Effector-memory CD4 T cell",
+      "CD4 T cell IL17A-high",
+      "T cell IL17A+ CSF2+",
+      "Central-memory pre-Tfh",
+      "GC Tfh",
+      "Tfh IL21+",
+      "Tfr-like CD4 T cell",
+      "Tph-like CD4 T cell CXCL13+",
+      "Tfh-like CD4 T cell CXCL13+",
+      "Resting Treg",
+      "Effector Treg",
+      "Activated Treg KLRB1+",
+      "Naive CD8 T cell",
+      "Central-memory CD8 T cell",
+      "Effector-memory CD8 T cell",
+      "Effector cytotoxic CD8 T cell",
+      "Tissue-resident CD8 T cell",
+      "Exhausted CD8 T cell",
+      "MAIT cell",
+      "Gamma-delta T cell",
+      "NK cell CD56+",
+      "NK cell CD16+ CD56dim",
+      "Innate lymphoid cell"
+    ],
+    "display_genes": [
+      "CD3D",
+      "TRAC",
+      "CD4",
+      "CD8A",
+      "NKG7",
+      "FHIT",
+      "LEF1",
+      "CCR7",
+      "BIRC3",
+      "ITGB1",
+      "LTB",
+      "CCR6",
+      "KLRB1",
+      "RORA",
+      "ANXA1",
+      "CCL5",
+      "GZMK",
+      "IL17A",
+      "CCL20",
+      "CSF2",
+      "IL17F",
+      "GPR183",
+      "CMTM8",
+      "ANK3",
+      "TOX2",
+      "CXCR5",
+      "PDCD1",
+      "IL21",
+      "CD200",
+      "MAF",
+      "IL10",
+      "PRDM1",
+      "LAG3",
+      "CXCL13",
+      "CHN1",
+      "TSHZ2",
+      "FOXP3",
+      "SESN3",
+      "CTLA4",
+      "LAYN",
+      "TNFRSF4",
+      "IL1R1",
+      "IL2RA",
+      "NELL2",
+      "CD8B",
+      "LINC02446",
+      "IL7R",
+      "GATA3",
+      "GZMA",
+      "KLRG1",
+      "FGFBP2",
+      "GZMH",
+      "GNLY",
+      "ITGA1",
+      "ITGAE",
+      "SAMSN1",
+      "ENTPD1",
+      "HAVCR2",
+      "SLC4A10",
+      "ZBTB16",
+      "TRGC2",
+      "TRDC",
+      "TRG-AS1",
+      "NCAM1",
+      "KLRC1",
+      "XCL2",
+      "FCGR3A",
+      "SPON2",
+      "KLRF1",
+      "KIT",
+      "PCDH9",
+      "SPINK2",
+      "NCR2"
+    ],
+    "cell_counts": {
+      "Naive CD4 T cell": 77162,
+      "Central-memory non-Tfh CD4 T cell": 43190,
+      "Memory CD4 T cell KLRB1+": 24611,
+      "Effector-memory CD4 T cell": 34969,
+      "CD4 T cell IL17A-high": 3370,
+      "T cell IL17A+ CSF2+": 7003,
+      "Central-memory pre-Tfh": 58718,
+      "GC Tfh": 32972,
+      "Tfh IL21+": 6852,
+      "Tfr-like CD4 T cell": 7698,
+      "Tph-like CD4 T cell CXCL13+": 4907,
+      "Tfh-like CD4 T cell CXCL13+": 6777,
+      "Resting Treg": 18161,
+      "Effector Treg": 72738,
+      "Activated Treg KLRB1+": 11540,
+      "Naive CD8 T cell": 16270,
+      "Central-memory CD8 T cell": 1804,
+      "Effector-memory CD8 T cell": 156250,
+      "Effector cytotoxic CD8 T cell": 7538,
+      "Tissue-resident CD8 T cell": 48068,
+      "Exhausted CD8 T cell": 43514,
+      "MAIT cell": 7473,
+      "Gamma-delta T cell": 8774,
+      "NK cell CD56+": 22812,
+      "NK cell CD16+ CD56dim": 9637,
+      "Innate lymphoid cell": 7531
+    },
+    "row_palette": {
+      "Naive CD4 T cell": "#C2788D",
+      "Central-memory non-Tfh CD4 T cell": "#9FA65C",
+      "Memory CD4 T cell KLRB1+": "#B46AA0",
+      "Effector-memory CD4 T cell": "#393b79",
+      "CD4 T cell IL17A-high": "#cedb9c",
+      "T cell IL17A+ CSF2+": "#D28B72",
+      "Central-memory pre-Tfh": "#5E8DB8",
+      "GC Tfh": "#5C93A6",
+      "Tfh IL21+": "#4E9B88",
+      "Tfr-like CD4 T cell": "#4B78A8",
+      "Tph-like CD4 T cell CXCL13+": "#4077b6",
+      "Tfh-like CD4 T cell CXCL13+": "#D7B49E",
+      "Resting Treg": "#6AA66F",
+      "Effector Treg": "#A6B6D8",
+      "Activated Treg KLRB1+": "#5254a3",
+      "Naive CD8 T cell": "#7B6FAE",
+      "Central-memory CD8 T cell": "#315C8C",
+      "Effector-memory CD8 T cell": "#8D5D9F",
+      "Effector cytotoxic CD8 T cell": "#6b6ecf",
+      "Tissue-resident CD8 T cell": "#637939",
+      "Exhausted CD8 T cell": "#44719a",
+      "MAIT cell": "#9c9ede",
+      "Gamma-delta T cell": "#b5cf6b",
+      "NK cell CD56+": "#C6A6C9",
+      "NK cell CD16+ CD56dim": "#8B7A5E",
+      "Innate lymphoid cell": "#8ca252"
+    },
+    "text_palette": {
+      "Naive CD4 T cell": "#975d6e",
+      "Central-memory non-Tfh CD4 T cell": "#6d723f",
+      "Memory CD4 T cell KLRB1+": "#985987",
+      "Effector-memory CD4 T cell": "#393b79",
+      "CD4 T cell IL17A-high": "#6b7151",
+      "T cell IL17A+ CSF2+": "#946250",
+      "Central-memory pre-Tfh": "#4c7294",
+      "GC Tfh": "#497483",
+      "Tfh IL21+": "#3d796a",
+      "Tfr-like CD4 T cell": "#47719e",
+      "Tph-like CD4 T cell CXCL13+": "#3c70ac",
+      "Tfh-like CD4 T cell CXCL13+": "#7f6a5d",
+      "Resting Treg": "#4d7850",
+      "Effector Treg": "#656e83",
+      "Activated Treg KLRB1+": "#5254a3",
+      "Naive CD8 T cell": "#7166a0",
+      "Central-memory CD8 T cell": "#315c8c",
+      "Effector-memory CD8 T cell": "#8d5d9f",
+      "Effector cytotoxic CD8 T cell": "#6265be",
+      "Tissue-resident CD8 T cell": "#607537",
+      "Exhausted CD8 T cell": "#44719a",
+      "MAIT cell": "#696a96",
+      "Gamma-delta T cell": "#65743c",
+      "NK cell CD56+": "#7c687e",
+      "NK cell CD16+ CD56dim": "#7b6c53",
+      "Innate lymphoid cell": "#64743b"
+    },
+    "numeric_hashes": {
+      "mean": "b0061d9dfc673e2c6cd44839db285915266b7c3684437c785e5a5d05bb4e76b3",
+      "fraction": "76a1768f9c233a1be7b1b21a1a315869ba1ce944e16110df7362ffe1ab45db5e",
+      "scaled": "ed1e25071d50c047a72e457f87167f7e3c30cfb48d6dbc56e21b89572103df93"
+    },
+    "mean": "data/J06/mean_expression.tsv",
+    "fraction": "data/J06/detection_fraction.tsv",
+    "scaled": "data/J06/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J07",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "b_plasma",
+    "blocks": {
+      "Competing identity context": [
+        "MS4A1",
+        "CD38",
+        "PAX5",
+        "XBP1",
+        "BCL6"
+      ],
+      "Pre-B-like cell": [
+        "VPREB1",
+        "IGLL1",
+        "SOX4"
+      ],
+      "Naive B cell": [
+        "IGHD",
+        "TCL1A",
+        "FCRL1"
+      ],
+      "Activated B cell CD83+": [
+        "CD83",
+        "MIR155HG",
+        "NFKB1"
+      ],
+      "Naive B cell CCND2+": [
+        "CCND2",
+        "PHACTR1",
+        "FCER2"
+      ],
+      "Unswitched memory B cell": [
+        "TNFRSF13B",
+        "ARHGAP24",
+        "IGHM"
+      ],
+      "Class-switched memory B cell": [
+        "TNFRSF13B",
+        "LINC01781",
+        "AIM2"
+      ],
+      "Atypical memory B cell": [
+        "FCRL5",
+        "FCRL4",
+        "SOX5"
+      ],
+      "Activated B cell": [
+        "FOS",
+        "JUNB",
+        "IER2"
+      ],
+      "IFN-responsive B cell": [
+        "IFI44L",
+        "ISG15",
+        "IFIT3"
+      ],
+      "Dark-zone GC B cell": [
+        "AICDA",
+        "BACH2",
+        "SUGCT",
+        "CXCR4"
+      ],
+      "Intermediate GC B cell": [
+        "ELL3",
+        "FCRLA",
+        "LMO2"
+      ],
+      "Light-zone GC B cell": [
+        "GMDS",
+        "FGD6",
+        "BCL2A1"
+      ],
+      "Cycling GC B cell": [
+        "MKI67",
+        "TOP2A",
+        "AICDA"
+      ],
+      "Plasmablast-like": [
+        "CREB3L2",
+        "PRDM1",
+        "MZB1"
+      ],
+      "IgA plasma cell": [
+        "IGHA1",
+        "IGHA2",
+        "JCHAIN"
+      ],
+      "IgG plasma cell": [
+        "IGHG1",
+        "IGHG2",
+        "SDC1",
+        "IGHG3"
+      ],
+      "Cycling plasma cell": [
+        "MKI67",
+        "TOP2A",
+        "PRDM1"
+      ],
+      "Recycling centrocytes": [
+        "FABP5",
+        "PCNA",
+        "PCLAF"
+      ],
+      "Plasma cell-committed B cell": [
+        "RGS13",
+        "FAM3C",
+        "RASSF6"
+      ]
+    },
+    "row_order": [
+      "Pre-B-like cell",
+      "Naive B cell",
+      "Activated B cell CD83+",
+      "Naive B cell CCND2+",
+      "Unswitched memory B cell",
+      "Class-switched memory B cell",
+      "Atypical memory B cell",
+      "Activated B cell",
+      "IFN-responsive B cell",
+      "Dark-zone GC B cell",
+      "Intermediate GC B cell",
+      "Light-zone GC B cell",
+      "Cycling GC B cell",
+      "Plasmablast-like",
+      "IgA plasma cell",
+      "IgG plasma cell",
+      "Cycling plasma cell",
+      "Recycling centrocytes",
+      "Plasma cell-committed B cell"
+    ],
+    "display_genes": [
+      "MS4A1",
+      "CD38",
+      "PAX5",
+      "XBP1",
+      "BCL6",
+      "VPREB1",
+      "IGLL1",
+      "SOX4",
+      "IGHD",
+      "TCL1A",
+      "FCRL1",
+      "CD83",
+      "MIR155HG",
+      "NFKB1",
+      "CCND2",
+      "PHACTR1",
+      "FCER2",
+      "TNFRSF13B",
+      "ARHGAP24",
+      "IGHM",
+      "LINC01781",
+      "AIM2",
+      "FCRL5",
+      "FCRL4",
+      "SOX5",
+      "FOS",
+      "JUNB",
+      "IER2",
+      "IFI44L",
+      "ISG15",
+      "IFIT3",
+      "AICDA",
+      "BACH2",
+      "SUGCT",
+      "CXCR4",
+      "ELL3",
+      "FCRLA",
+      "LMO2",
+      "GMDS",
+      "FGD6",
+      "BCL2A1",
+      "MKI67",
+      "TOP2A",
+      "CREB3L2",
+      "PRDM1",
+      "MZB1",
+      "IGHA1",
+      "IGHA2",
+      "JCHAIN",
+      "IGHG1",
+      "IGHG2",
+      "SDC1",
+      "IGHG3",
+      "FABP5",
+      "PCNA",
+      "PCLAF",
+      "RGS13",
+      "FAM3C",
+      "RASSF6"
+    ],
+    "cell_counts": {
+      "Pre-B-like cell": 40,
+      "Naive B cell": 145782,
+      "Activated B cell CD83+": 4328,
+      "Naive B cell CCND2+": 21286,
+      "Unswitched memory B cell": 48045,
+      "Class-switched memory B cell": 72365,
+      "Atypical memory B cell": 40843,
+      "Activated B cell": 24742,
+      "IFN-responsive B cell": 4100,
+      "Dark-zone GC B cell": 24965,
+      "Intermediate GC B cell": 37659,
+      "Light-zone GC B cell": 15405,
+      "Cycling GC B cell": 22154,
+      "Plasmablast-like": 7955,
+      "IgA plasma cell": 37197,
+      "IgG plasma cell": 47790,
+      "Cycling plasma cell": 1113,
+      "Recycling centrocytes": 5114,
+      "Plasma cell-committed B cell": 4636
+    },
+    "row_palette": {
+      "Pre-B-like cell": "#7588C0",
+      "Naive B cell": "#2D6F73",
+      "Activated B cell CD83+": "#C0A6CF",
+      "Naive B cell CCND2+": "#7A9C63",
+      "Unswitched memory B cell": "#A6D0C8",
+      "Class-switched memory B cell": "#5AA7A8",
+      "Atypical memory B cell": "#3C8B91",
+      "Activated B cell": "#7EBDB8",
+      "IFN-responsive B cell": "#393b79",
+      "Dark-zone GC B cell": "#D1B6B2",
+      "Intermediate GC B cell": "#5254a3",
+      "Light-zone GC B cell": "#9A8EC8",
+      "Cycling GC B cell": "#B5A35B",
+      "Plasmablast-like": "#9c9ede",
+      "IgA plasma cell": "#3d969b",
+      "IgG plasma cell": "#7fbbbb",
+      "Cycling plasma cell": "#637939",
+      "Recycling centrocytes": "#4F6FAE",
+      "Plasma cell-committed B cell": "#6b6ecf"
+    },
+    "text_palette": {
+      "Pre-B-like cell": "#5e6d9a",
+      "Naive B cell": "#2d6f73",
+      "Activated B cell CD83+": "#796882",
+      "Naive B cell CCND2+": "#5c754b",
+      "Unswitched memory B cell": "#5c736e",
+      "Class-switched memory B cell": "#407778",
+      "Atypical memory B cell": "#34787d",
+      "Activated B cell": "#4e7572",
+      "IFN-responsive B cell": "#393b79",
+      "Dark-zone GC B cell": "#7a6b68",
+      "Intermediate GC B cell": "#5254a3",
+      "Light-zone GC B cell": "#716893",
+      "Cycling GC B cell": "#7a6e3d",
+      "Plasmablast-like": "#696a96",
+      "IgA plasma cell": "#31787c",
+      "IgG plasma cell": "#4f7575",
+      "Cycling plasma cell": "#607537",
+      "Recycling centrocytes": "#4e6dab",
+      "Plasma cell-committed B cell": "#6265be"
+    },
+    "numeric_hashes": {
+      "mean": "42ea509a39e84579505a75ceaa12159092735a6228964827d6aa6dd47c6f064c",
+      "fraction": "ac5300c3a6dceb2c1fe5203123bb2994f44062575a0cdd858264930d74df040c",
+      "scaled": "c85baba90e1bfa3ab52f20e0df66962ff38678b77a7aab47f390383dd4a97a85"
+    },
+    "mean": "data/J07/mean_expression.tsv",
+    "fraction": "data/J07/detection_fraction.tsv",
+    "scaled": "data/J07/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J08",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "myeloid",
+    "blocks": {
+      "Classical monocyte S100A8+": [
+        "S100A8",
+        "VCAN",
+        "FCN1"
+      ],
+      "Non-classical monocyte FCGR3A+": [
+        "FCGR3A",
+        "TCF7L2",
+        "CDKN1C"
+      ],
+      "Macrophage C3+": [
+        "C3",
+        "PLXDC2",
+        "HTRA1"
+      ],
+      "Resident macrophage FOLR2+": [
+        "FOLR2",
+        "LYVE1",
+        "MRC1"
+      ],
+      "Macrophage SPP1+": [
+        "SPP1",
+        "GPNMB",
+        "TREM2"
+      ],
+      "Macrophage CXCL9+": [
+        "CXCL9",
+        "CXCL10",
+        "GBP1"
+      ],
+      "cDC1": [
+        "CLEC9A",
+        "XCR1",
+        "CADM1",
+        "BTLA"
+      ],
+      "cDC2": [
+        "CD1C",
+        "CLEC10A",
+        "FCER1A"
+      ],
+      "DC3": [
+        "CD1C",
+        "CD163",
+        "CD14"
+      ],
+      "CDC2A IL22RA2+": [
+        "IL22RA2",
+        "RUNX3",
+        "LTB"
+      ],
+      "Langerhans cell CD207+": [
+        "CD207",
+        "CD1A",
+        "FCER1A"
+      ],
+      "Migratory DC LAMP3+": [
+        "LAMP3",
+        "CCR7",
+        "FSCN1"
+      ],
+      "DC CLEC4A+ LAMP3+": [
+        "CLEC4A",
+        "LAMP3",
+        "PRDM16",
+        "RORC"
+      ],
+      "pDC": [
+        "CLEC4C",
+        "TCF4",
+        "GZMB"
+      ],
+      "DC AXL+ SIGLEC6+": [
+        "AXL",
+        "SIGLEC6",
+        "CD5"
+      ],
+      "Mast cell": [
+        "TPSAB1",
+        "TPSB2",
+        "CPA3",
+        "KIT"
+      ],
+      "Basophil": [
+        "HDC",
+        "IL3RA",
+        "CLC"
+      ],
+      "Neutrophil": [
+        "FCGR3B",
+        "CSF3R",
+        "CXCR2"
+      ],
+      "Osteoclast": [
+        "CTSK",
+        "ACP5",
+        "ATP6V0D2"
+      ]
+    },
+    "row_order": [
+      "Classical monocyte S100A8+",
+      "Non-classical monocyte FCGR3A+",
+      "Macrophage C3+",
+      "Resident macrophage FOLR2+",
+      "Macrophage SPP1+",
+      "Macrophage CXCL9+",
+      "cDC1",
+      "cDC2",
+      "DC3",
+      "CDC2A IL22RA2+",
+      "Langerhans cell CD207+",
+      "Migratory DC LAMP3+",
+      "DC CLEC4A+ LAMP3+",
+      "pDC",
+      "DC AXL+ SIGLEC6+",
+      "Mast cell",
+      "Basophil",
+      "Neutrophil",
+      "Osteoclast"
+    ],
+    "display_genes": [
+      "S100A8",
+      "VCAN",
+      "FCN1",
+      "FCGR3A",
+      "TCF7L2",
+      "CDKN1C",
+      "C3",
+      "PLXDC2",
+      "HTRA1",
+      "FOLR2",
+      "LYVE1",
+      "MRC1",
+      "SPP1",
+      "GPNMB",
+      "TREM2",
+      "CXCL9",
+      "CXCL10",
+      "GBP1",
+      "CLEC9A",
+      "XCR1",
+      "CADM1",
+      "BTLA",
+      "CD1C",
+      "CLEC10A",
+      "FCER1A",
+      "CD163",
+      "CD14",
+      "IL22RA2",
+      "RUNX3",
+      "LTB",
+      "CD207",
+      "CD1A",
+      "LAMP3",
+      "CCR7",
+      "FSCN1",
+      "CLEC4A",
+      "PRDM16",
+      "RORC",
+      "CLEC4C",
+      "TCF4",
+      "GZMB",
+      "AXL",
+      "SIGLEC6",
+      "CD5",
+      "TPSAB1",
+      "TPSB2",
+      "CPA3",
+      "KIT",
+      "HDC",
+      "IL3RA",
+      "CLC",
+      "FCGR3B",
+      "CSF3R",
+      "CXCR2",
+      "CTSK",
+      "ACP5",
+      "ATP6V0D2"
+    ],
+    "cell_counts": {
+      "Classical monocyte S100A8+": 29357,
+      "Non-classical monocyte FCGR3A+": 1197,
+      "Macrophage C3+": 12336,
+      "Resident macrophage FOLR2+": 24557,
+      "Macrophage SPP1+": 13413,
+      "Macrophage CXCL9+": 14301,
+      "cDC1": 6707,
+      "cDC2": 27406,
+      "DC3": 735,
+      "CDC2A IL22RA2+": 693,
+      "Langerhans cell CD207+": 1828,
+      "Migratory DC LAMP3+": 5367,
+      "DC CLEC4A+ LAMP3+": 451,
+      "pDC": 11009,
+      "DC AXL+ SIGLEC6+": 1620,
+      "Mast cell": 19180,
+      "Basophil": 113,
+      "Neutrophil": 20142,
+      "Osteoclast": 610
+    },
+    "row_palette": {
+      "Classical monocyte S100A8+": "#7E5B45",
+      "Non-classical monocyte FCGR3A+": "#E0B091",
+      "Macrophage C3+": "#8B6B3C",
+      "Resident macrophage FOLR2+": "#E5A76C",
+      "Macrophage SPP1+": "#AFA05B",
+      "Macrophage CXCL9+": "#B45F5A",
+      "cDC1": "#D88A52",
+      "cDC2": "#C66C3E",
+      "DC3": "#A67C52",
+      "CDC2A IL22RA2+": "#393b79",
+      "Langerhans cell CD207+": "#637939",
+      "Migratory DC LAMP3+": "#5254a3",
+      "DC CLEC4A+ LAMP3+": "#6b6ecf",
+      "pDC": "#B85032",
+      "DC AXL+ SIGLEC6+": "#9c9ede",
+      "Mast cell": "#C9827A",
+      "Basophil": "#cedb9c",
+      "Neutrophil": "#8F3A22",
+      "Osteoclast": "#b5cf6b"
+    },
+    "text_palette": {
+      "Classical monocyte S100A8+": "#7e5b45",
+      "Non-classical monocyte FCGR3A+": "#856856",
+      "Macrophage C3+": "#88693b",
+      "Resident macrophage FOLR2+": "#8c6642",
+      "Macrophage SPP1+": "#796e3f",
+      "Macrophage CXCL9+": "#a65753",
+      "cDC1": "#98613a",
+      "cDC2": "#a55a34",
+      "DC3": "#8a6744",
+      "CDC2A IL22RA2+": "#393b79",
+      "Langerhans cell CD207+": "#607537",
+      "Migratory DC LAMP3+": "#5254a3",
+      "DC CLEC4A+ LAMP3+": "#6265be",
+      "pDC": "#b54f31",
+      "DC AXL+ SIGLEC6+": "#696a96",
+      "Mast cell": "#95605a",
+      "Basophil": "#6b7151",
+      "Neutrophil": "#8f3a22",
+      "Osteoclast": "#65743c"
+    },
+    "numeric_hashes": {
+      "mean": "e6174b69f81883634e7d417a453527c5b68cb09bbf7a17fb74cdd0bf3b2ade33",
+      "fraction": "be437d4c9607af272ae874e100a1c4e42eb4322ecd13da2fb39b53299f41ba2d",
+      "scaled": "ca782a4a7866e7ec98eee3c566d51d34214109bf571d1289961df3ebca48483c"
+    },
+    "mean": "data/J08/mean_expression.tsv",
+    "fraction": "data/J08/detection_fraction.tsv",
+    "scaled": "data/J08/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J09",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "endothelium",
+    "blocks": {
+      "Competing identity context": [
+        "CDH5",
+        "PROX1"
+      ],
+      "Arterial endothelial cell": [
+        "SEMA3G",
+        "GJA5",
+        "HEY1"
+      ],
+      "Capillary endothelial cell PDGFD+": [
+        "PDGFD",
+        "PLVAP",
+        "EMCN"
+      ],
+      "Capillary endothelial cell GPIHBP1+": [
+        "GPIHBP1",
+        "PGF",
+        "STK32B"
+      ],
+      "Capillary endothelial cell CD36+": [
+        "CD36",
+        "FABP4",
+        "LPL"
+      ],
+      "Venous endothelial cell": [
+        "ACKR1",
+        "CCL14",
+        "DNM3"
+      ],
+      "Venous endothelial cell IL6+": [
+        "IL6",
+        "SELE",
+        "ADAMTS9"
+      ],
+      "Venous endothelial cell DKK3+": [
+        "DKK3",
+        "POSTN",
+        "CPE",
+        "SULF1"
+      ],
+      "Venous endothelial cell COL15A1+": [
+        "COL15A1",
+        "VWA1",
+        "MEOX1"
+      ],
+      "Capillary lymphatic endothelial cell CCL21+": [
+        "CCL21",
+        "LYVE1",
+        "RELN"
+      ],
+      "Collecting lymphatic endothelial cell NTS+": [
+        "NTS",
+        "FOXP2",
+        "ACKR4"
+      ],
+      "Valve lymphatic endothelial cell CD24+": [
+        "CD24",
+        "NEO1",
+        "SLC41A1"
+      ],
+      "Downstream-valve lymphatic endothelial cell GJA4+": [
+        "GJA4",
+        "FOXC2",
+        "HGF"
+      ]
+    },
+    "row_order": [
+      "Arterial endothelial cell",
+      "Capillary endothelial cell PDGFD+",
+      "Capillary endothelial cell GPIHBP1+",
+      "Capillary endothelial cell CD36+",
+      "Venous endothelial cell",
+      "Venous endothelial cell IL6+",
+      "Venous endothelial cell DKK3+",
+      "Venous endothelial cell COL15A1+",
+      "Capillary lymphatic endothelial cell CCL21+",
+      "Collecting lymphatic endothelial cell NTS+",
+      "Valve lymphatic endothelial cell CD24+",
+      "Downstream-valve lymphatic endothelial cell GJA4+"
+    ],
+    "display_genes": [
+      "CDH5",
+      "PROX1",
+      "SEMA3G",
+      "GJA5",
+      "HEY1",
+      "PDGFD",
+      "PLVAP",
+      "EMCN",
+      "GPIHBP1",
+      "PGF",
+      "STK32B",
+      "CD36",
+      "FABP4",
+      "LPL",
+      "ACKR1",
+      "CCL14",
+      "DNM3",
+      "IL6",
+      "SELE",
+      "ADAMTS9",
+      "DKK3",
+      "POSTN",
+      "CPE",
+      "SULF1",
+      "COL15A1",
+      "VWA1",
+      "MEOX1",
+      "CCL21",
+      "LYVE1",
+      "RELN",
+      "NTS",
+      "FOXP2",
+      "ACKR4",
+      "CD24",
+      "NEO1",
+      "SLC41A1",
+      "GJA4",
+      "FOXC2",
+      "HGF"
+    ],
+    "cell_counts": {
+      "Arterial endothelial cell": 17032,
+      "Capillary endothelial cell PDGFD+": 25148,
+      "Capillary endothelial cell GPIHBP1+": 2736,
+      "Capillary endothelial cell CD36+": 1213,
+      "Venous endothelial cell": 41348,
+      "Venous endothelial cell IL6+": 11748,
+      "Venous endothelial cell DKK3+": 2628,
+      "Venous endothelial cell COL15A1+": 11376,
+      "Capillary lymphatic endothelial cell CCL21+": 10266,
+      "Collecting lymphatic endothelial cell NTS+": 348,
+      "Valve lymphatic endothelial cell CD24+": 285,
+      "Downstream-valve lymphatic endothelial cell GJA4+": 721
+    },
+    "row_palette": {
+      "Arterial endothelial cell": "#DE8A8A",
+      "Capillary endothelial cell PDGFD+": "#B94A4A",
+      "Capillary endothelial cell GPIHBP1+": "#CF6666",
+      "Capillary endothelial cell CD36+": "#C75D86",
+      "Venous endothelial cell": "#7F1D1D",
+      "Venous endothelial cell IL6+": "#5B8EAA",
+      "Venous endothelial cell DKK3+": "#9F3434",
+      "Venous endothelial cell COL15A1+": "#9E6599",
+      "Capillary lymphatic endothelial cell CCL21+": "#A0B48A",
+      "Collecting lymphatic endothelial cell NTS+": "#7D7FAE",
+      "Valve lymphatic endothelial cell CD24+": "#D2A56C",
+      "Downstream-valve lymphatic endothelial cell GJA4+": "#6EA8A5"
+    },
+    "text_palette": {
+      "Arterial endothelial cell": "#985e5e",
+      "Capillary endothelial cell PDGFD+": "#b94a4a",
+      "Capillary endothelial cell GPIHBP1+": "#ab5454",
+      "Capillary endothelial cell CD36+": "#ab5073",
+      "Venous endothelial cell": "#7f1d1d",
+      "Venous endothelial cell IL6+": "#4a738a",
+      "Venous endothelial cell DKK3+": "#9f3434",
+      "Venous endothelial cell COL15A1+": "#915c8c",
+      "Capillary lymphatic endothelial cell CCL21+": "#667258",
+      "Collecting lymphatic endothelial cell NTS+": "#696b92",
+      "Valve lymphatic endothelial cell CD24+": "#866945",
+      "Downstream-valve lymphatic endothelial cell GJA4+": "#4d7573"
+    },
+    "numeric_hashes": {
+      "mean": "ab87d8bb50ed302c5c0b04e76371452b181263f6584991d6e316b86e7d664084",
+      "fraction": "addb994eaf38ce025bf8328bbe598d7f19bd9fe2ffb4d0bcc0d780df013f9608",
+      "scaled": "7c68f9b76e47bd7633f446d41019079164906c3813eb39df90aaac358af4b9a3"
+    },
+    "mean": "data/J09/mean_expression.tsv",
+    "fraction": "data/J09/detection_fraction.tsv",
+    "scaled": "data/J09/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J10",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "neural",
+    "blocks": {
+      "Non-myelinating Schwann cell": [
+        "NCAM1",
+        "SCN7A",
+        "GFRA3",
+        "NGFR"
+      ],
+      "Myelinating Schwann cell": [
+        "MPZ",
+        "PRX",
+        "MBP"
+      ],
+      "Melanocyte": [
+        "PMEL",
+        "MLANA",
+        "DCT"
+      ]
+    },
+    "row_order": [
+      "Non-myelinating Schwann cell",
+      "Myelinating Schwann cell",
+      "Melanocyte"
+    ],
+    "display_genes": [
+      "NCAM1",
+      "SCN7A",
+      "GFRA3",
+      "NGFR",
+      "MPZ",
+      "PRX",
+      "MBP",
+      "PMEL",
+      "MLANA",
+      "DCT"
+    ],
+    "cell_counts": {
+      "Non-myelinating Schwann cell": 8312,
+      "Myelinating Schwann cell": 5872,
+      "Melanocyte": 918
+    },
+    "row_palette": {
+      "Non-myelinating Schwann cell": "#5E4A8A",
+      "Myelinating Schwann cell": "#9A82BE",
+      "Melanocyte": "#8A6F5C"
+    },
+    "text_palette": {
+      "Non-myelinating Schwann cell": "#5e4a8a",
+      "Myelinating Schwann cell": "#786694",
+      "Melanocyte": "#836957"
+    },
+    "numeric_hashes": {
+      "mean": "b06166a19a79b0b880e16b6fa30682985138c173766bfc70ea03fb79305bba6d",
+      "fraction": "d9354de312fd5acc04e23e9dafd828b4dad3d7dcae78070e0e1d2a9477e934e3",
+      "scaled": "a08b980c62c467a972c9704b82ccd73f258175648b11e2ebdc3e6220907fedc8"
+    },
+    "mean": "data/J10/mean_expression.tsv",
+    "fraction": "data/J10/detection_fraction.tsv",
+    "scaled": "data/J10/scaled_mean_expression.tsv"
+  },
+  {
+    "code": "J11",
+    "scope": "Disease_annotation_Joint",
+    "lineage": "muscle",
+    "blocks": {
+      "Skeletal muscle satellite cell": [
+        "PAX7",
+        "MYF5",
+        "DLK1",
+        "NCAM1"
+      ],
+      "Fast skeletal muscle cell": [
+        "MYH2",
+        "TNNT3",
+        "TNNI2"
+      ],
+      "Slow skeletal muscle cell": [
+        "MYH7",
+        "TNNT1",
+        "TNNI1"
+      ]
+    },
+    "row_order": [
+      "Skeletal muscle satellite cell",
+      "Fast skeletal muscle cell",
+      "Slow skeletal muscle cell"
+    ],
+    "display_genes": [
+      "PAX7",
+      "MYF5",
+      "DLK1",
+      "NCAM1",
+      "MYH2",
+      "TNNT3",
+      "TNNI2",
+      "MYH7",
+      "TNNT1",
+      "TNNI1"
+    ],
+    "cell_counts": {
+      "Skeletal muscle satellite cell": 995,
+      "Fast skeletal muscle cell": 631,
+      "Slow skeletal muscle cell": 575
+    },
+    "row_palette": {
+      "Skeletal muscle satellite cell": "#5E4A8A",
+      "Fast skeletal muscle cell": "#A88462",
+      "Slow skeletal muscle cell": "#B46AA0"
+    },
+    "text_palette": {
+      "Skeletal muscle satellite cell": "#5e4a8a",
+      "Fast skeletal muscle cell": "#85694e",
+      "Slow skeletal muscle cell": "#985987"
+    },
+    "numeric_hashes": {
+      "mean": "222fb2fcd89da25266a1bff0f92a11912e7d64da22ca30be7212c689f1a97b99",
+      "fraction": "b45f7ea37459e4a7452bcb1517802ed162dcb7143f7a0028abb70434cecda456",
+      "scaled": "4a68a388d9ae98de9f39eb524a27a7c5e680c1430bb7334f6037b75e73bb1603"
+    },
+    "mean": "data/J11/mean_expression.tsv",
+    "fraction": "data/J11/detection_fraction.tsv",
+    "scaled": "data/J11/scaled_mean_expression.tsv"
+  }
+]

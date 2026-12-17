@@ -1,0 +1,22 @@
+[
+  {
+    "object_id": "Healthy_Atlas",
+    "data_relative_path": "atlas/HOCA_Healthy.h5ad",
+    "bytes": 3259557341,
+    "cells": 674235,
+    "genes": 33570,
+    "ordered_cell_sha256": "a440dc69b0d4b620066f521bd1437030b1d28780f673d61bb88f2bc54399e563",
+    "ordered_ensembl_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+    "celltype_level4_sha256": "e97a09c3aa44ebe3e426ba5dab7eb654fdd5131422ef5f0aa70ab81f484ca470"
+  },
+  {
+    "object_id": "Joint_Atlas",
+    "data_relative_path": "atlas/HOCA_Joint.h5ad",
+    "bytes": 15679513794,
+    "cells": 2235254,
+    "genes": 33570,
+    "ordered_cell_sha256": "511473893fe0d296e3fce5b56db4f05987e0e899533d87b3c2f50d05c06a2084",
+    "ordered_ensembl_sha256": "c4e840083a5d45d7f9522dbd70479d87513307af690c672dcb317a1af708780f",
+    "celltype_level4_sha256": "188b70666d577db36f1cbed19a41269d28f53add38c61874d87323b27f0bb720"
+  }
+]

@@ -1,0 +1,23 @@
+legend_order	tier_5	display_label	colour_hex	original_tissue_reference	original_colour_hex	n_cells	n_samples
+1	Palatine Tonsil	Tonsil	#6A3D9A	Tonsil	#6A3D9A	185361	18
+2	Buccal Mucosa	Buccal	#1F78B4	Buccal Mucosa	#1F78B4	91439	16
+3	Dental Pulp	Dental pulp	#33A02C	Dental Pulp	#33A02C	84911	17
+4	Gingival Mucosa	Gingiva	#E31A1C	Gingival Mucosa	#E31A1C	60638	16
+5	Parotid Gland	Parotid	#FF7F00	Parotid Gland	#FF7F00	39686	7
+6	Labial Minor SGs	Labial minor SG	#17BECF	Labial Minor Salivary Gland	#17BECF	53854	14
+7	Lateral Tongue Mucosa	Lateral tongue	#E377C2	Tongue	#E377C2	25560	7
+8	Posterior Tongue Mucosa	Posterior tongue	#CA67AC	Tongue	#E377C2	8447	1
+9	Oropharyngeal Mucosa	Oropharyngeal	#8C6BB1	Oropharynx	#8C6BB1	35575	14
+10	Submandibular Gland	Submandibular	#B15928	Submandibular Gland	#B15928	10132	2
+11	Sublingual Gland	Sublingual	#D48846	Submandibular Gland	#B15928	5589	1
+12	Circumvallate Papillae	Circumvallate pap.	#A6CEE3	Papillae	#A6CEE3	10047	2
+13	Filiform Papillae	Filiform pap.	#8AB4D3	Papillae	#A6CEE3	4030	2
+14	Apical Papilla	Apical papilla	#B2DF8A	Apical Papilla	#B2DF8A	13046	2
+15	Lingual Minor SGs	Lingual minor SG	#1B9E77	Lingual Minor Salivary Gland	#1B9E77	18084	2
+16	Hard Palatal Mucosa	Hard palate	#FB9A99	Hard Palate	#FB9A99	6511	2
+17	Lower Laryngopharyngeal Mucosa	Laryngopharyngeal	#66A61E	Hypopharynx	#66A61E	4453	1
+18	Dental Follicle	Dental follicle	#7570B3	Dental Follicle	#7570B3	3780	2
+19	Periodontal Ligament (PDL)	PDL	#D95F02	Periodontium	#D95F02	3670	5
+20	Labial Mucosa	Labial	#A6761D	Labial Mucosa	#A6761D	1891	5
+21	Soft Palatal Mucosa	Soft palate	#666666	Soft Palate	#666666	915	2
+22	not_reported	Not reported	#AAAAAA	Oral Cavity	#AAAAAA	6616	3

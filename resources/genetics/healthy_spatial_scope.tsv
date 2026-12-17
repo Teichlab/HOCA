@@ -1,0 +1,38 @@
+unit	section	donor_id	disease	n_QC_spots	model_eligible	primary_eligible	lattice_pitch_pixels	healthy_primary
+block_01__NIDCRDC3481	block_01	NIDCRDC3481	immune system disorder	132	True	False	44.77722635447622	False
+block_01__NIDCRDC3546	block_01	NIDCRDC3546	Sjogren syndrome	190	True	False	44.77722635447622	False
+block_02__NIDCRDC3330	block_02	NIDCRDC3330	Sjogren syndrome	275	True	True	44.77722635447622	False
+block_02__NIDCRDC3639	block_02	NIDCRDC3639	Sjogren syndrome;normal	237	True	True	44.77722635447622	False
+block_03__NIDCRDC3653	block_03	NIDCRDC3653	normal	246	True	True	44.77722635447622	True
+block_04__NIDCRDC3598	block_04	NIDCRDC3598	Sjogren syndrome	237	True	False	44.77722635447622	False
+block_05__NIDCRDC3632	block_05	NIDCRDC3632	normal	256	True	True	44.77722635447622	True
+block_05__NIDCRDC3636	block_05	NIDCRDC3636	normal	227	True	True	44.77722635447622	True
+block_06__NIDCRDC3622	block_06	NIDCRDC3622	Sjogren syndrome	263	True	True	44.77722635447622	False
+block_07__NIDCRDC3618	block_07	NIDCRDC3618	Sjogren syndrome	277	True	False	44.77722635447622	False
+block_08__NIDCRDC3607	block_08	NIDCRDC3607	normal	231	True	False	44.77722635447622	False
+block_09__NIDCRDC3528	block_09	NIDCRDC3528	normal	375	True	True	44.77722635447622	True
+block_09__NIDCRDC3645	block_09	NIDCRDC3645	normal	225	True	True	44.77722635447622	True
+block_10__NIDCRDC3642	block_10	NIDCRDC3642	normal	271	True	True	44.77722635447622	True
+block_13__NIDCRDC3284	block_13	NIDCRDC3284	normal	321	True	True	74.94664769020693	True
+block_13__NIDCRDC3452	block_13	NIDCRDC3452	normal	107	True	True	74.94664769020693	True
+block_14__NIDCRDC3536	block_14	NIDCRDC3536	normal	398	True	True	75.02666192761077	True
+block_15__NIDCRDC3418	block_15	NIDCRDC3418	normal	217	True	True	44.77722635447622	True
+block_15__NIDCRDC3612	block_15	NIDCRDC3612	normal	473	True	True	44.77722635447622	True
+block_16__NIDCRDC3623	block_16	NIDCRDC3623	normal	339	True	True	44.77722635447622	True
+block_18__NIDCRDC3477	block_18	NIDCRDC3477	Sjogren syndrome	190	True	True	44.77722635447622	False
+block_18__NIDCRDC3540	block_18	NIDCRDC3540	Sjogren syndrome	139	True	True	44.77722635447622	False
+block_21__NIDCRDC3601	block_21	NIDCRDC3601	Sjogren syndrome	213	True	True	75.02666192761077	False
+block_21__NIDCRDC3634	block_21	NIDCRDC3634	Sjogren syndrome	203	True	True	75.02666192761077	False
+block_22__NIDCRDC3637	block_22	NIDCRDC3637	Sjogren syndrome	112	True	True	75.02666192761077	False
+block_22__NIDCRDC3640	block_22	NIDCRDC3640	Sjogren syndrome	103	True	True	75.02666192761077	False
+block_24__NIDCRDC3435	block_24	NIDCRDC3435	Sjogren syndrome	225	True	True	75.05997601918082	False
+block_24__NIDCRDC3451	block_24	NIDCRDC3451	Sjogren syndrome	681	True	True	75.05997601918082	False
+block_25__NIDCRDC3429	block_25	NIDCRDC3429	normal	608	True	True	44.77722635447622	True
+block_25__NIDCRDC3550	block_25	NIDCRDC3550	immune system disorder	118	True	True	44.77722635447622	False
+block_26__NIDCRDC3608	block_26	NIDCRDC3608	immune system disorder	245	True	True	44.77722635447622	False
+block_26__NIDCRDC3619	block_26	NIDCRDC3619	normal	209	True	True	44.77722635447622	True
+block_27__NIDCRDC3532	block_27	NIDCRDC3532	normal	182	True	True	74.94664769020693	True
+block_27__NIDCRDC3615	block_27	NIDCRDC3615	normal	303	True	True	74.94664769020693	True
+block_30__NIDCRDC3510	block_30	NIDCRDC3510	immune system disorder	886	True	True	75.02666192761077	False
+block_31__NIDCRDC3554	block_31	NIDCRDC3554	Sjogren syndrome	320	True	True	75.02666192761077	False
+block_31__NIDCRDC3591	block_31	NIDCRDC3591	Sjogren syndrome	238	True	True	75.02666192761077	False

@@ -1,0 +1,33 @@
+{
+  "project": "HOCA",
+  "panels": [
+    "ExtendedData7a",
+    "ExtendedData7b"
+  ],
+  "seed": 100,
+  "RNA_targets": [
+    "PDGFRA",
+    "PDGFRB",
+    "FGFR1",
+    "FGFR2",
+    "FGFR3",
+    "FGFR4",
+    "FLT1",
+    "KDR",
+    "FLT4"
+  ],
+  "canvas_geometry": {
+    "a": {
+      "canvas_pt": [
+        370.2966613769531,
+        272.74737548828125
+      ]
+    },
+    "b": {
+      "canvas_pt": [
+        339.6187744140625,
+        320.6619567871094
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "expression_limits": [
+    0,
+    1.4627749441952318
+  ],
+  "drug_count_area": "(34+250*n/max_count)*0.5",
+  "human_count_area": "250*n/max_count*0.5",
+  "human_legend_counts": [
+    1,
+    3,
+    6
+  ],
+  "max_drug_count": 15,
+  "canvas_inches": [
+    13.2,
+    6.3
+  ],
+  "background_class_alpha": 0.14
+}

@@ -1,0 +1,22 @@
+{
+  "project": "HOCA",
+  "status": "PASS",
+  "current_source": {
+    "path": "atlas/HOCA_Healthy.h5ad",
+    "bytes": 3259557341,
+    "sha256": "fed1fac0cbfc570b29c8e95ea2e93d4896630e2d5171e38603868f1290d6dd9e"
+  },
+  "gland_cell_ids_exact": true,
+  "gland_Level4_labels_exact": true,
+  "RCTD_reference_compatible": true,
+  "gland_cells": 55203,
+  "reference_cells": 45399,
+  "reference_Level3_exact": true,
+  "reference_samples_studies_Tier5_exact": true,
+  "all_reference_genes": 33570,
+  "current_profile_shape": [
+    22185,
+    26
+  ],
+  "profile_max_absolute_difference_to_executed_RCTD": 0.0
+}

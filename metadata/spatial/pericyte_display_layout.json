@@ -1,0 +1,52 @@
+{
+  "canvas_pt": [
+    240,
+    250
+  ],
+  "maps": [
+    {
+      "roi": "HG_ROI2",
+      "background_file": "HE_HG_ROI2.png",
+      "crop": [
+        8762,
+        18946,
+        28909,
+        29805
+      ],
+      "render_scale": 0.1489055442497642,
+      "rotation": 0,
+      "viewport_pt": [
+        48,
+        5.2,
+        218,
+        96.83
+      ],
+      "scale_bar_length_pt": 16.873637166558435
+    },
+    {
+      "roi": "PD_ROI1",
+      "background_file": "HE_PD_ROI1.png",
+      "crop": [
+        11840,
+        0,
+        22297,
+        13832
+      ],
+      "render_scale": 0.2168883747831116,
+      "rotation": 90,
+      "viewport_pt": [
+        48,
+        100.83,
+        218,
+        229.35000000000002
+      ],
+      "scale_bar_length_pt": 24.63993824882982
+    }
+  ],
+  "colourbar_rect_pt": [
+    69,
+    234.83,
+    197,
+    237.83
+  ]
+}

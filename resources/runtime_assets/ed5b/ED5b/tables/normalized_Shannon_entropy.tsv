@@ -1,0 +1,155 @@
+celltype_level4	normalized_Shannon_entropy
+Acinar cell MEIS2-high	0.30844764074704634
+Activated B cell	0.8496023007441741
+Activated B cell CD83+	0.8240011936792304
+Activated Treg KLRB1+	0.8754105013009043
+Antigen-presenting fibroblast	0.7034036471026578
+Apical papilla-like cell GPC6+	0.3075705617990558
+Arterial endothelial cell	0.8840753236984864
+Atypical memory B cell	0.726049017013174
+Basal duct cell	0.4676335886218711
+Basal junctional keratinocyte FDCSP+	0.4430241175398643
+Basal keratinocyte	0.41479099526548285
+Basal keratinocyte CCL2+	0.4989127983366121
+Basal keratinocyte FSCN1+	0.5763914194505231
+Basal keratinocyte MHC-II+	0.31046369705813237
+Basal keratinocyte WIF1+ KRT23+	0.11801387581442176
+Basal-like keratinocyte	0.20881785813244289
+Basal-like keratinocyte AKR1C1+	0.12950197666508026
+Basal-like keratinocyte GPNMB+	0.13057593213082008
+Basal-like keratinocyte VEGFA+	0.04704220060241435
+Basophil	0.6191325245814017
+CD4 T cell IL17A-high	0.7569244005360755
+CDC2A IL22RA2+	0.7822286330304806
+Capillary endothelial cell CD36+	0.7448704653130512
+Capillary endothelial cell GPIHBP1+	0.7925587040290367
+Capillary endothelial cell PDGFD+	0.8283338825539589
+Capillary lymphatic endothelial cell CCL21+	0.6143631767060057
+Central-memory CD8 T cell	0.3777884484959358
+Central-memory non-Tfh CD4 T cell	0.921544321020663
+Central-memory pre-Tfh	0.8296988928631225
+Ciliated epithelial cell	-0.0
+Class-switched memory B cell	0.8102057056534877
+Classical monocyte S100A8+	0.842277099810662
+Collecting lymphatic endothelial cell NTS+	0.6628325687391454
+Cycling GC B cell	0.21409762604252883
+Cycling plasma cell	0.808796136266606
+DC AXL+ SIGLEC6+	0.8521152163396145
+DC CLEC4A+ LAMP3+	0.797611156512577
+DC3	0.38363017555952117
+Dark-zone GC B cell	0.23276000117093879
+Differentiating keratinocyte	0.656698789678069
+Downstream-valve lymphatic endothelial cell GJA4+	0.641213980527636
+Ductal epithelial cell ERBB4+	0.4155488269560623
+Ductal epithelial cell MHC-II+	0.43338167473926326
+ECM-producing stromal cell IBSP+	-0.0
+Effector Treg	0.8368829778758007
+Effector cytotoxic CD8 T cell	0.8873072902305834
+Effector-memory CD4 T cell	0.891345357196986
+Effector-memory CD8 T cell	0.9071807113393042
+Epithelial cell POU2F3+	0.26096177457916436
+Epithelium SCGB3A1+	-0.0
+Exhausted CD8 T cell	0.6868919357758089
+FRC-like fibroblast CXCL13/CCL19+	0.5738026796078985
+Fast skeletal muscle cell	0.40966735612113425
+Fibroblast CXCL13/CXCL6+	0.6673248232872796
+Fibroblast PRSS35+	0.36820867127817436
+Fibroblast WNT16+	0.5501628251111669
+GC Tfh	0.6990877420816155
+Gamma-delta T cell	0.6611320942881842
+IFN-responsive B cell	0.39393518414341283
+IFN-responsive basal epithelium	0.2783437899851248
+IgA plasma cell	0.7562382268977043
+IgG plasma cell	0.684838816457049
+Inflammatory fibroblast	0.5894746805104633
+Innate lymphoid cell	0.8144008683212052
+Intercalated duct cell	0.5020800718119853
+Intermediate GC B cell	0.27039059101907376
+Ionocyte	0.4037760841523986
+Junctional keratinocyte ODAM+	0.22158396035098235
+Keratinocyte CCL20+	0.398507397353658
+Keratinocyte KRT36+	0.2576240507932459
+Keratinocyte KRT78+	0.2951051020143049
+Keratinocyte MUC1+	0.3618025791379484
+Keratinocyte MUC1+ KRT78+	0.16239887259776123
+Keratinocyte PI3+	0.10659663719230582
+Langerhans cell CD207+	0.7396986664409122
+Light-zone GC B cell	0.2721357336873895
+Luminal excretory duct cell	0.5276215385555313
+MAIT cell	0.8739719810571221
+Macrophage C3+	0.51155264199293
+Macrophage CXCL9+	0.752424860962193
+Macrophage SPP1+	0.6604615853371305
+Mast cell	0.7564181077638898
+Melanocyte	0.6906642290890008
+Memory CD4 T cell KLRB1+	0.9194651662981673
+Merkel cell	0.3107857594321211
+Migratory DC LAMP3+	0.8543306736311265
+Mucous acinar cell MUC5B+ TFF3-high	0.3502989866186735
+Mucous acinar cell MUC5B+ TFF3-low	0.2198832736333154
+Myelinating Schwann cell	0.39022144735226466
+Myoepithelial cell	0.4551209779385283
+Myofibroblast CTHRC1/ADAMTS12+	0.7263450080455378
+NK cell CD16+ CD56dim	0.8791101161125306
+NK cell CD56+	0.8485585062708483
+Naive B cell	0.5615402054732898
+Naive B cell CCND2+	0.5021139587236645
+Naive CD4 T cell	0.8052397118809658
+Naive CD8 T cell	0.7763498931168932
+Neutrophil	0.6424636606860833
+Non-classical monocyte FCGR3A+	0.8435570087312763
+Non-myelinating Schwann cell	0.6247775451276674
+Odontoblast	0.08700536337708471
+Osteoclast	0.5644659696315603
+Parabasal keratinocyte	0.4228695537840877
+Peri-epithelial fibroblast ASIP+	0.28307543387209333
+Peri-epithelial fibroblast GREM2+	0.7288067552846115
+Peri-epithelial fibroblast TNFRSF11B+	0.3486160007373907
+Pericyte	0.8179749901887756
+Pericyte CCL19/TM4SF1+	0.7990236150286851
+Pericyte SPARC+	0.7539363843733922
+Perineural fibroblast	0.7362292166365477
+Perivascular fibroblast	0.7872397062709324
+Plasma cell-committed B cell	0.152169893010823
+Plasmablast-like	0.3315761291297209
+Pre-B-like cell	0.3908289643674915
+Pulp stromal cell NGF+	0.30006980925376964
+Pulp stromal cell RSPO2+	0.25013338384526107
+Pulp stromal cell SPARCL1+	0.29684703032486526
+Recycling centrocytes	0.20263935605379643
+Resident macrophage FOLR2+	0.7129500405376495
+Resting Treg	0.9139414497173868
+Salivary epithelial cell ACAN/COL9A2+	0.005016900853430509
+Salivary epithelial cell ADARB2/SDK1+	0.23749559565711373
+Salivary epithelial cell ALOX15B/MUCL1+	-0.0
+Salivary epithelial cell BMPR1B/COL9A2+	-0.0
+Salivary epithelial cell EN1+	0.12729009460468324
+Salivary epithelial cell KIT/EN1+	0.010257267522300153
+Salivary epithelial cell KRT14/ACTA2/EN1+	0.0012593726249508978
+Salivary epithelial cell KRT14/NTRK2+	0.08256777568407003
+Salivary epithelial cell KRT15/SPINK5+	0.1358727336678838
+Seromucous acinar cell	0.5076334550819958
+Serous acinar cell HTN1/HTN3-high	-0.0
+Skeletal muscle satellite cell	0.5093640663014907
+Slow skeletal muscle cell	0.5589759237339922
+Stress-responsive fibroblast	0.7721902954279928
+Striated duct cell	0.3422004426309757
+Suprabasal keratinocyte	0.355575188711848
+Suprabasal keratinocyte TJP1+	0.22798635098110442
+T cell IL17A+ CSF2+	0.8132929918395934
+Tfh IL21+	0.6740396724618852
+Tfh-like CD4 T cell CXCL13+	0.79490704718134
+Tfr-like CD4 T cell	0.7011843460278882
+Tissue-resident CD8 T cell	0.9087665705196958
+Tph-like CD4 T cell CXCL13+	0.5962865946913362
+Universal fibroblast	0.7384610938403685
+Unswitched memory B cell	0.7179897890864166
+Valve lymphatic endothelial cell CD24+	0.7366303292508055
+Vascular smooth muscle cell	0.8885536358129047
+Venous endothelial cell	0.8378914098656789
+Venous endothelial cell COL15A1+	0.8110221160910482
+Venous endothelial cell DKK3+	0.6318997235896723
+Venous endothelial cell IL6+	0.8068467393429488
+cDC1	0.8478404383272189
+cDC2	0.8984000884829888
+pDC	0.8502850718298152

@@ -1,0 +1,5 @@
+pypdf==6.14.2
+PyMuPDF
+Pillow
+fonttools
+matplotlib

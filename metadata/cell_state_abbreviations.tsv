@@ -1,0 +1,58 @@
+celltype_level4	abbreviation
+Basal keratinocyte FSCN1+	Basal KC FSCN1+
+Basal keratinocyte MHC-II+	Basal KC MHC-II+
+Exhausted CD8 T cell	Tex CD8 T
+Myofibroblast CTHRC1/ADAMTS12+	MF CTHRC1/ADAMTS12+
+Tph-like CD4 T cell CXCL13+	Tph-like CD4 T CXCL13+
+IFN-responsive basal epithelium	IFN-resp. basal KC
+Pericyte SPARC+	Pericyte SPARC+
+Venous endothelial cell IL6+	Ven. endo IL6+
+IgG plasma cell	IgG plasma
+Fibroblast CXCL13/CXCL6+	Fib CXCL13/CXCL6+
+Venous endothelial cell COL15A1+	Ven. endo COL15A1+
+Tfh-like CD4 T cell CXCL13+	Tfh-like CD4 T CXCL13+
+Effector Treg	Eff. Treg
+Macrophage SPP1+	Mac SPP1+
+Migratory DC LAMP3+	Mig. DC LAMP3+
+pDC	pDC
+Naive B cell	Naive B
+Naive CD4 T cell	Naive CD4 T
+Antigen-presenting fibroblast	AP fib
+Naive CD8 T cell	Naive CD8 T
+Venous endothelial cell	Ven. endo
+Pericyte	Pericyte
+Basal keratinocyte	Basal KC
+Parabasal keratinocyte	Parabasal KC
+IgA plasma cell	IgA plasma
+Resident macrophage FOLR2+	Res. mac FOLR2+
+Central-memory pre-Tfh	CM pre-Tfh
+Tissue-resident CD8 T cell	TRM CD8 T
+Peri-epithelial fibroblast GREM2+	Peri-epi. GREM2+
+Serous acinar cell HTN1/HTN3-high	Ser. ac. HTN1/HTN3-high
+Memory CD4 T cell KLRB1+	Mem. CD4 T KLRB1+
+Stress-responsive fibroblast	Stress-resp. fib
+Cycling GC B cell	Cycling GC B
+Activated Treg KLRB1+	Act. Treg KLRB1+
+Naive B cell CCND2+	Naive B CCND2+
+DC3	DC3
+Langerhans cell CD207+	LC CD207+
+Central-memory CD8 T cell	CM CD8 T
+Suprabasal keratinocyte	Supra KC
+Tfr-like CD4 T cell	Tfr-like CD4 T
+Peri-epithelial fibroblast TNFRSF11B+	Peri-epi. TNFRSF11B+
+Peri-epithelial fibroblast ASIP+	Peri-epi. ASIP+
+Macrophage CXCL9+	Mac CXCL9+
+Effector-memory CD8 T cell	EM CD8 T
+Gamma-delta T cell	γδ T
+Differentiating keratinocyte	Differentiating KC
+NK cell CD56+	NK CD56+
+Seromucous acinar cell	Seromucous acinar
+Effector-memory CD4 T cell	EM CD4 T
+Plasmablast-like	Plasmablast-like
+Basal keratinocyte CCL2+	Basal KC CCL2+
+NK cell CD16+ CD56dim	NK CD16+ CD56dim
+Venous endothelial cell DKK3+	Ven. endo DKK3+
+Central-memory non-Tfh CD4 T cell	CM non-Tfh CD4 T
+Activated B cell CD83+	Activated B CD83+
+Non-classical monocyte FCGR3A+	NC mono FCGR3A+
+cDC2	cDC2

@@ -1,0 +1,333 @@
+hormone_short	hormone_display	hormone_figures	Tier	receptorgene1	receptorgene2	gene1_name	gene2_name	receptor_type_broad	receptor_type_fine	receptor_status
+asprosin	Asprosin	Asprosin	3	OR4M1		olfactory receptor family 4 subfamily M member 1		gpcr		established
+asprosin	Asprosin	Asprosin	3	PTPRD		protein tyrosine phosphatase receptor delta		enzyme_linked		established
+follistatin_like_1	Follistatin-like 1	Follistatin-like 1		DIP2A						established
+nociceptin	Nociceptin	Nociceptin	N	OPRL1		Opioid Related Nociceptin Receptor 1		gpcr		established
+acth	ACTH	ACTH	1	MC2R		melanocortin 2 receptor		gpcr		established
+activin_a	Activin A	Activin A	2	ACVR2A	ACVR1B	Activin A receptor_type2A	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activin_a	Activin A	Activin A	2	ACVR2B	ACVR1B	Activin A receptor_type2B	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activin_ab	Activin AB	Activin AB	2	ACVR2A	ACVR1B	Activin A receptor_type2A	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activin_ab	Activin AB	Activin AB	2	ACVR2A	ACVR1C	Activin A receptor_type2A	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+activin_ab	Activin AB	Activin AB	2	ACVR2B	ACVR1B	Activin A receptor_type2B	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activin_ab	Activin AB	Activin AB	2	ACVR2B	ACVR1C	Activin A receptor_type2B	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+activin_b	Activin B	Activin B	2	ACVR2A	ACVR1B	Activin A receptor_type2A	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activin_b	Activin B	Activin B	2	ACVR2A	ACVR1C	Activin A receptor_type2A	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+activin_b	Activin B	Activin B	2	ACVR2B	ACVR1B	Activin A receptor_type2B	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activin_b	Activin B	Activin B	2	ACVR2B	ACVR1C	Activin A receptor_type2B	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+activin_e	Activin E	Activin E	3	ACVR2A	ACVR1C	Activin A receptor_type2A	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+activin_e	Activin E	Activin E	3	ACVR2B	ACVR1C	Activin A receptor_type2B	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+activins_all	Activin hormones (all)	Activins	2	ACVR2A	ACVR1	Activin A receptor_type2A	Activin A receptor_type1	enzyme_linked	rtk_ser_thr	established
+activins_all	Activin hormones (all)	Activins	2	ACVR2A	ACVR1B	Activin A receptor_type2A	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activins_all	Activin hormones (all)	Activins	2	ACVR2A	ACVR1C	Activin A receptor_type2A	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+activins_all	Activin hormones (all)	Activins	2	ACVR2B	ACVR1	Activin A receptor_type2B	Activin A receptor_type1	enzyme_linked	rtk_ser_thr	established
+activins_all	Activin hormones (all)	Activins	2	ACVR2B	ACVR1B	Activin A receptor_type2B	Activin A receptor_type1B	enzyme_linked	rtk_ser_thr	established
+activins_all	Activin hormones (all)	Activins	2	ACVR2B	ACVR1C	Activin A receptor_type2B	Activin A receptor_type1C	enzyme_linked	rtk_ser_thr	established
+adiponectin	Adiponectin	Adiponectin	2	ADIPOR1		adiponectin receptor 1		other	paqr	established
+adiponectin	Adiponectin	Adiponectin	2	ADIPOR2		adiponectin receptor 2		other	paqr	established
+adm	Adrenomedullin	Adrenomedullin	3	CALCRL	RAMP2	calcitonin receptor like receptor	receptor activity modifying protein 2	gpcr		established
+adm	Adrenomedullin	Adrenomedullin	3	CALCRL	RAMP3	calcitonin receptor like receptor	receptor activity modifying protein 3	gpcr		established
+adm_all	Adrenomedullin hormones (all)	ADMs	3	CALCRL	RAMP2	calcitonin receptor like receptor	receptor activity modifying protein 2	gpcr		established
+adm_all	Adrenomedullin hormones (all)	ADMs	3	CALCRL	RAMP3	calcitonin receptor like receptor	receptor activity modifying protein 3	gpcr		established
+adm2	Adrenomedullin 2	ADM2	3	CALCRL	RAMP2	calcitonin receptor like receptor	receptor activity modifying protein 2	gpcr		established
+adm2	Adrenomedullin 2	ADM2	3	CALCRL	RAMP3	calcitonin receptor like receptor	receptor activity modifying protein 3	gpcr		established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRA1A		alpha 1A adrenergic receptor		gpcr	gq_coupled	established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRA1B		alpha 1B adrenergic receptor		gpcr	gq_coupled	established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRA1D		alpha 1D adrenergic receptor		gpcr	gq_coupled	established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRA2A		alpha 2A adrenergic receptor		gpcr		established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRA2B		alpha 2B adrenergic receptor		gpcr		established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRA2C		alpha 2C adrenergic receptor		gpcr		established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRB1		aeta 1 adrenergic receptor		gpcr		established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRB2		beta 2 adrenergic receptor		gpcr		established
+adrenaline	Adrenaline (from tyrosine)	Adrenaline	1	ADRB3		beta 3 adrenergic receptor		gpcr		established
+agrp	Agouti related peptide	AGRP	N	MC3R		melanocortin 3 receptor		gpcr		established
+agrp	Agouti related peptide	AGRP	N	MC4R		melanocortin 4 receptor		gpcr		established
+aldosterone	Aldosterone (from cholesterol)	Aldosterone	1	NR3C2		Nuclear Receptor Subfamily 3 Group C Member 2		nhr		established
+amh	Anti-mullerian hormone	AMH	2	AMHR2		antimullerian hormone receptor		enzyme_linked	rtk_ser_thr, TGFbeta receptor family	established
+amylin_iapp	Amylin	Amylin	3	CALCR	RAMP1	calcitonin receptor	receptor activity modifying protein 1	gpcr		established
+amylin_iapp	Amylin	Amylin	3	CALCR	RAMP2	calcitonin receptor	receptor activity modifying protein 2	gpcr		established
+amylin_iapp	Amylin	Amylin	3	CALCR	RAMP3	calcitonin receptor	receptor activity modifying protein 3	gpcr		established
+androgens	Androgens (from cholesterol)	Androgens	1	AR		androgen receptor		nhr		established
+angiotensinogen	Angiotensinogen (angiotensin 2 precursor)	"Angiotensinogen
+Angiotensin 2"	2	AGTR1		angiotensin II receptor type 1		gpcr		established
+angiotensinogen	Angiotensinogen (angiotensin 2 precursor)	"Angiotensinogen
+Angiotensin 2"	2	AGTR2		angiotensin II receptor type 2		gpcr		established
+anp	Atrial natriuretic peptide	ANP	2	NPR1		natriuretic peptide receptor 1		gpcr		established
+apelin	Apelin	Apelin	3	APLNR		apelin receptor		gpcr		established
+asip	Agouti signalling peptide	ASIP	3	MC4R		melanocortin 4 receptor		gpcr		established
+asip	Agouti signalling peptide	ASIP	3	MC1R		melanocortin 1 receptor		gpcr		established
+asip	Agouti signalling peptide	ASIP	3	MC2R		melanocortin 2 receptor		gpcr		established
+asp	Acylation stimulating protein	ASP	3	C5AR2		Complement C5a Receptor 2 (GPR77)		gpcr		established
+avp	Vasopressin	AVP	1	AVPR1A		arginin vasopressin receptor 1A		gpcr		established
+avp	Vasopressin	AVP	1	AVPR1B		arginin vasopressin receptor 1B		gpcr		established
+avp	Vasopressin	AVP	1	AVPR2		arginin vasopressin receptor 1B		gpcr		established
+bdnf	BDNF	BDNF	N	NTRK2		Neurotrophic Receptor Tyrosine Kinase 2		enzyme_linked		established
+bnp	B-type natriuretic peptide	BNP	2	NPR1		natriuretic peptide receptor 1		gpcr		established
+bradykinin	Kininogen (bradykinin precursor)	Kininogen	2	BDKRB1		bradykinin receptor B1		gpcr		established
+bradykinin	Kininogen (bradykinin precursor)	Kininogen	2	BDKRB2		bradykinin receptor B2		gpcr		established
+calcitonin	Calcitonin	Calcitonin	2	CALCR		calcitonin receptor	receptor activity modifying protein 1	gpcr		established
+cck	Cholecystokinin	CCK	2	CCKBR		cholecystokinin B receptor		gpcr		established
+cck_sulfated	Cholecystokinin (sulfated)	CCK (sulfated)	2	CCKAR		cholecystokinin A receptor		gpcr		established
+cck_sulfated	Cholecystokinin (sulfated)	CCK (sulfated)	2	CCKBR		cholecystokinin B receptor		gpcr		established
+cgrp_all	Calcitonin gene related peptides  (all)	CGRPs	2	CALCRL	RAMP1	calcitonin receptor	receptor activity modifying protein 1	gpcr		established
+cgrp_alpha	α-CGRP	α-CGRP	2	CALCRL	RAMP1	calcitonin receptor	receptor activity modifying protein 2	gpcr		established
+cgrp_beta	β-CGRP	β-CGRP	2	CALCRL	RAMP1	calcitonin receptor	receptor activity modifying protein 3	gpcr		established
+chemerin	Chemerin	Chemerin	3	CMKLR1		Chemerin Chemokine-Like Receptor 1		gpcr		established
+chemerin	Chemerin	Chemerin	3	CMKLR2		Chemerin Chemokine-Like Receptor 2		gpcr		established
+cnp	Natriuretic peptide C	CNP	2	NPR2		natriuretic peptide receptor 2		gpcr		established
+cortisol	Cortisol (from cholesterol)	Cortisol	1	NR3C1		Nuclear Receptor Subfamily 3 Group C Member 1		nhr		established
+cortistatin	Cortistatin	Cortistatin	N	MRGPRX2		MAS Related GPR Family Member X		gpcr		established
+cortistatin	Cortistatin	Cortistatin	N	SSTR1		Somatostatin Receptor 1		gpcr		established
+cortistatin	Cortistatin	Cortistatin	N	SSTR2		Somatostatin Receptor 2		gpcr		established
+cortistatin	Cortistatin	Cortistatin	N	SSTR3		Somatostatin Receptor 3		gpcr		established
+cortistatin	Cortistatin	Cortistatin	N	SSTR4		Somatostatin Receptor 4		gpcr		established
+cortistatin	Cortistatin	Cortistatin	N	SSTR5		Somatostatin Receptor 5		gpcr		established
+cortistatin	Cortistatin	Cortistatin	N	GHSR		Growth Hormone Secretagogue Receptor		gpcr		established
+crh	CRH	CRH	1	CRHR1		corticotrophin releasing hormone receptor type 1		gpcr		established
+crh	CRH	CRH	1	CRHR2		corticotrophin releasing hormone receptor type 2		gpcr		established
+csh_all	CSH (all)	CSHs	2	PRLR		prolactin receptor		enzyme_linked		established
+csh1	CSH1	CSH1	2	PRLR		prolactin receptor		enzyme_linked	type1_cytokine	established
+csh2	CSH2	CSH2	2	PRLR		prolactin receptor		enzyme_linked	type1_cytokine	established
+ctrp9	CTRP9	CTRP9	3	ADIPOR1		adiponectin receptor 1		other	paqr	established
+dopamine	Dopamine  (from tyrosine)	Dopamine	2	DRD1		dopamine receptor D1		gpcr		established
+dopamine	Dopamine  (from tyrosine)	Dopamine	1	DRD2		dopamine receptor D2		gpcr		established
+dopamine	Dopamine  (from tyrosine)	Dopamine	1	DRD3		dopamine receptor D3		gpcr		established
+dopamine	Dopamine  (from tyrosine)	Dopamine	1	DRD4		dopamine receptor D4		gpcr		established
+dopamine	Dopamine  (from tyrosine)	Dopamine	1	DRD5		dopamine receptor D5		gpcr		established
+dopamine	Dopamine  (from tyrosine)	Dopamine	1	TAAR1		trace amine-associated receptor 1		gpcr	gs_coupled	established
+dynorphin	Dynorphin	Dynorphin	N	OPRK1		kappa opioid receptor 1		gpcr		established
+endothelin_1	Endothelin 1	Endothelin 1	2	EDNRA		endothelin receptor type A		gpcr		established
+endothelin_1	Endothelin 1	Endothelin 1	2	EDNRB		endothelin receptor type B		gpcr		established
+endothelin_2	Endothelin 2	Endothelin 2	2	EDNRA		endothelin receptor type A		gpcr		established
+endothelin_2	Endothelin 2	Endothelin 2	2	EDNRB		endothelin receptor type B		gpcr		established
+endothelin_3	Endothelin 3	Endothelin 3	2	EDNRB		endothelin receptor type B		gpcr		established
+endothelins_all	Endothelin hormones (all)	Endothelins	2	EDNRA		endothelin receptor type A		gpcr		established
+endothelins_all	Endothelin hormones (all)	Endothelins	2	EDNRB		endothelin receptor type B		gpcr		established
+enkephalin	Enkephalin	Enkephalin	N	OPRD1		delta opioid receptor 1		gpcr	Gi	established
+enkephalin	Enkephalin	Enkephalin	N	OPRM1		mu opiod receptor 1		gpcr	Gi	established
+epo	Erythropoetin	EPO	2	EPOR		erythropoetin receptor		enzyme_linked		established
+estradiol_17beta	Estradiol (from androgens)	17β-estradiol	1	ESR1		estrogen receptor 1		nhr		established
+estradiol_17beta	Estradiol (from androgens)	17β-estradiol	1	ESR2		estrogen receptor 2		nhr		established
+estradiol_17beta	Estradiol (from androgens)	17β-estradiol	1	GPER1		G protein coupled estrogen receptor		nhr		established
+estrogens	Estrogens (from androgens)	Estrogens	1	ESR1		estrogen receptor 1		nhr		established
+estrogens	Estrogens (from androgens)	Estrogens	1	ESR2		estrogen receptor 2		nhr		established
+estrogens	Estrogens (from androgens)	Estrogens	1	GPER1		G protein coupled estrogen receptor		gpcr		established
+fgf19	Fibroblast growth factor 19	FGF19	2	FGFR4	KLB	Fibroblast Growth Factor Receptor 4	Klotho beta	enzyme_linked	FGF receptor	established
+fgf21	Fibroblast growth factor 21	FGF21	2	FGFR1	KLB	Fibroblast Growth Factor Receptor 1	Klotho beta	enzyme_linked	FGF receptor	established
+fgf23	Fibroblast growth factor 23	FGF23	2	FGFR1	KL	Fibroblast Growth Factor Receptor 1	Klotho alpha	enzyme_linked	FGF receptor	established
+fsh	Follicle stimulating hormone	FSH	1	FSHR		follicle stimulating hormone receptor		gpcr		established
+galanin	Galanin	Galanin	N	GALR1		Galanin receptor 1		gpcr		established
+galanin	Galanin	Galanin	N	GALR2		Galanin receptor 2		gpcr		established
+galanin	Galanin	Galanin	N	GALR3		Galanin receptor 2		gpcr		established
+galanin_like_peptide	Galanin-like peptide	Galanin-like peptide	3	GALR1		Galanin receptor 1		gpcr		established
+galanin_like_peptide	Galanin-like peptide	Galanin-like peptide	3	GALR2		Galanin receptor 2		gpcr		established
+galanin_like_peptide	Galanin-like peptide	Galanin-like peptide	3	GALR3		Galanin receptor 2		gpcr		established
+gastrin	Gastrin	Gastrin	2	CCKBR		cholecystokinin B receptor		gpcr		established
+gdf15	GDF15	GDF15	3	GFRAL	RET	DNF family receptor alpha-like	Ret Proto-Oncogene	enzyme_linked		established
+gh	Growth hormone	GH	1	GHR		growth hormone receptor		enzyme_linked	type1_cytokine	established
+gh2_pgh	Growth hormone 2	GH2	1	GHR		growth hormone receptor		enzyme_linked	type1_cytokine	established
+ghrelin_acylated	Ghrelin (acylated)	Ghrelin	2	GHSR		growth hormone secretagogue receptor		gpcr		established
+ghrh	GHRH	GHRH	1	GHRHR		growth hormone releasing hormone receptor		gpcr		established
+gip	GIP	GIP	2	GIPR		gastric inhibitory peptide receptor		gpcr		established
+glp1	Glucagon-like peptide 1	GLP1	2	GLP1R		glucagon like peptide 1 receptor		gpcr		established
+glp2	Glucagon-like peptide 2	GLP2	2	GLP2R		glucagon like peptide 2 receptor		gpcr		established
+glucagon	Glucagon	Glucagon	1	GCGR		glucagon receptor		gpcr		established
+glucagon	Glucagon	Glucagon	1	GLP1R		glucagon like peptide 1 receptor		gpcr		established
+gnrh	Gonadotropin releasing hormone	GNRH	1	GNRHR		gonadotrophin releaing hormone receptor		gpcr		established
+gnrh_2	Gonadotropin releasing hormone 2	GNRH2	1	GNRHR		gonadotrophin releaing hormone receptor		gpcr		established
+grp	Gastrin releasing peptide	Gastrin-releasing peptide	2	GRPR		Prolactin receptor		gpcr		established
+guanylin	Guanylin	Guanylin	3	GUCY2C		Guanylate Cyclase 2C		other		established
+hCG_all	hCG (all)	hCGa	1	LHCGR		luteinizing hormone/choriogonadotropin receptor		gpcr		established
+hepcidin	Hepcidin	Hepcidin	2	SLC40A1		solute carrier family 40 member 1 (ferroportin)		other	solute_carrier	established
+histamine	Histamine (from histidine)	Histamine	2	HRH1		histamine h1 receptor				established
+histamine	Histamine (from histidine)	Histamine	2	HRH2		histamine h2 receptor				established
+histamine	Histamine (from histidine)	Histamine	2	HRH3		histamine h3 receptor				established
+histamine	Histamine (from histidine)	Histamine	2	HRH4		histamine h4 receptor				established
+igf1	Insulin-like growth factor 1	IGF1	2	IGF1R		Insulin-like growth factor 1 receptor		enzyme_linked		established
+igf2	Insulin-like growth factor 2	IGF2	2	IGF1R		Insulin-like growth factor 1 receptor		enzyme_linked		established
+igf2	Insulin-like growth factor 2	IGF2	2	IGF2R		Insulin-like growth factor 2 receptor		enzyme_linked		established
+igf2	Insulin-like growth factor 2	IGF2	2	INSR		insulin receptor		enzyme_linked		established
+inhibin_a	Inhibin A	Inhibin A	2	ACVR2A	TGFBR3	Activin A Receptor Type 2A	Transforming growth factor beta receptor 3	enzyme_linked	rtk_ser_thr	established
+inhibin_a	Inhibin A	Inhibin A	2	ACVR2B	TGFBR3	Activin A Receptor Type 2B	Transforming growth factor beta receptor 3	enzyme_linked	rtk_ser_thr	established
+inhibin_all	Inhibin hormones (all)	Inhibins	2	ACVR2A	TGFBR3	Activin A Receptor Type 2A	Transforming growth factor beta receptor 3	enzyme_linked	rtk_ser_thr	established
+inhibin_all	Inhibin hormones (all)	Inhibins	2	ACVR2A	TGFBR3L	Activin A Receptor Type 2A	Transforming growth factor beta receptor 3-like	enzyme_linked	rtk_ser_thr	established
+inhibin_all	Inhibin hormones (all)	Inhibins	2	ACVR2B	TGFBR3	Activin A Receptor Type 2B	Transforming growth factor beta receptor 3	enzyme_linked	rtk_ser_thr	established
+inhibin_all	Inhibin hormones (all)	Inhibins	2	ACVR2B	TGFBR3L	Activin A Receptor Type 2B	Transforming growth factor beta receptor 3-like	enzyme_linked	rtk_ser_thr	established
+inhibin_b	Inhibin B	Inhibin B	2	ACVR2A	TGFBR3L	Activin A Receptor Type 2A	Transforming growth factor beta receptor 3-like	enzyme_linked	rtk_ser_thr	established
+inhibin_b	Inhibin B	Inhibin B	2	ACVR2B	TGFBR3L	Activin A Receptor Type 2B	Transforming growth factor beta receptor 3-like	enzyme_linked	rtk_ser_thr	established
+insulin	Insulin	insulin	1	INSR		insulin receptor		enzyme_linked	rtk	established
+irisin	Irisin	Irisin	3	ITGA5	ITGB5	Integrin Subunit Alpha 5	Ret Proto-Oncogene	other	integrin	established
+kisspeptin	Kisspeptin	Kisspeptin	N	KISS1R		KISS1 receptor		gpcr		established
+leptin	Leptin	Leptin	2	LEPR		leptin receptor		enzyme_linked		established
+lh	Luteinizing hormone	LH	1	LHCGR		luteinizing hormone/choriogonadotropin receptor		gpcr		established
+lipocalin_2	Lipocalin 2	Lipocalin 2	3	LRP2		LDL receptor related protein 1		other	LDL_receptor	established
+lipocalin_2	Lipocalin 2	Lipocalin 2	3	MC1R		melanocortin 1 receptor		gpcr		established
+lipocalin_2	Lipocalin 2	Lipocalin 2	3	MC2R		melanocortin 2 receptor		gpcr		established
+lipocalin_2	Lipocalin 2	Lipocalin 2	3	MC3R		melanocortin 3 receptor		gpcr		established
+lipocalin_2	Lipocalin 2	Lipocalin 2	3	SLC22A17		Solute Carrier Family 22 Member 17		other	solute_carrier	established
+mch	Melanin-concentrating hormone	MCH	N	MCHR1		Melanin concentrating hormone receptor 1		gpcr		established
+mch	Melanin-concentrating hormone	MCH	N	MCHR2		Melanin concentrating hormone receptor 2		gpcr		established
+melatonin	Melatonin (from troptophan)	Melatonin	2	MTNR1A		melatonin receptor 1A		gpcr		established
+melatonin	Melatonin (from troptophan)	Melatonin	2	MTNR1B		melatonin receptor 1B		gpcr		established
+motilin	Motilin	Motilin	2	MLNR		motilin receptor		gpcr		established
+myostatin	Myostatin	Myostatin	3	ACVR2A		Activin A Receptor Type 2A		enzyme_linked		established
+myostatin	Myostatin	Myostatin	3	ACVR2B		Activin A Receptor Type 2B		enzyme_linked		established
+natriuretic_peptides_all	Natriuretic peptides (all)	Natriuretic peptides	2	NPR1		natriuretic peptide receptor 1		gpcr		established
+natriuretic_peptides_all	Natriuretic peptides (all)	Natriuretic peptides	2	NPR2		natriuretic peptide receptor 2		gpcr		established
+neuromedin_u	Neuromedin U	Neuromedin U	N	NMUR1		neuromedin U receptor 1		gpcr		established
+neuromedin_u	Neuromedin U	Neuromedin U	N	NMUR2		neuromedin U receptor 3		gpcr		established
+neuropeptide_b	Neuropeptide B	Neuropeptide B	N	NPBWR1		Neuropeptides B And W Receptor 1		gpcr		established
+neuropeptide_b	Neuropeptide B	Neuropeptide B	N	NPBWR2		Neuropeptides B And W Receptor 2		gpcr		established
+neuropeptide_ff	Neuropeptide FF	Neuropeptide FF	N	NPFFR1		neuropeptide FF receptor 1		gpcr		established
+neuropeptide_ff	Neuropeptide FF	Neuropeptide FF	N	NPFFR2		neuropeptide FF receptor 1		gpcr		established
+neuropeptide_q	Neuropeptide Q	Spexin	N	GALR2		Galanin receptor 2		gpcr		established
+neuropeptide_q	Neuropeptide Q	Spexin	N	GALR3		Galanin receptor 3		gpcr		established
+neuropeptide_vf	Neuropeptide VF	GNIH	N	NPFFR1		neuropeptide FF receptor 1		gpcr		established
+neuropeptide_vf	Neuropeptide VF	GNIH	N	NPFFR2		neuropeptide FF receptor 1		gpcr		established
+neuropeptide_w	Neuropeptide W	Neuropeptide W	N	NPBWR1		Neuropeptides B And W Receptor 1		gpcr		established
+neuropeptide_w	Neuropeptide W	Neuropeptide W	N	NPBWR2		Neuropeptides B And W Receptor 2		gpcr		established
+neurotensin	Neurotensin	Neurotensin	N 	NTSR1		Neurotensin receptor 1 		gpcr		established
+neurotensin	Neurotensin	Neurotensin	N	NTSR2		Neurotensin receptor 2		gpcr		established
+nka	Neurokinin A	NKA	N	TACR1		Tachykinin receptor 1		gpcr		established
+nkb	Neurokinin B	NKB	N	TACR3		Tachykinin receptor 3		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRA1A		alpha 1A adrenergic receptor		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRA1B		alpha 1B adrenergic receptor		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRA1D		alpha 1D adrenergic receptor		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRA2A		alpha 2A adrenergic receptor		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRA2B		alpha 2B adrenergic receptor		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRA2C		alpha 2C adrenergic receptor		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRB1		beta 1 adrenergic receptor		gpcr		established
+noradrenaline	Noradrenaline  (from tyrosine)	Noradrenaline	1	ADRB3		beta 3 adrenergic receptor		gpcr		established
+npy	Neuropeptide Y	Neuropeptide Y	N	NPY1R		Neuropeptide Y Receptor Y1		gpcr		established
+npy	Neuropeptide Y	Neuropeptide Y	N	NPY2R		Neuropeptide Y Receptor Y2		gpcr		established
+npy	Neuropeptide Y	Neuropeptide Y	N	NPY4R		Neuropeptide Y Receptor Y4		gpcr		established
+npy	Neuropeptide Y	Neuropeptide Y	N	NPY5R		Neuropeptide Y Receptor Y5		gpcr		established
+orexin	Orexin	Orexin	N	HCRTR1		Hypocretin receptor type 1		gpcr		established
+orexin	Orexin	Orexin	N	HCRTR2		Hypocretin receptor type 2		gpcr		established
+osteocalcin	Osteocalcin	Osteocalcin	3	GPR158		G Protein-Coupled Receptor 158		gpcr		established
+osteocalcin	Osteocalcin	Osteocalcin	3	GPRC6A		G Protein-Coupled Receptor Class C Group 6 Member A		gpcr		established
+oxytocin	Oxytocin	Oxytocin	1	OXTR		oxytocin receptor		gpcr		established
+pacap	PACAP	PACAP	N	ADCYAP1R1		Pituitary adenylate cyclase-activating polypeptide type I receptor		gpcr		established
+pacap	PACAP	PACAP	N	VIPR1		Vasoactive Intestinal Peptide Receptor 1 		gpcr		established
+pacap	PACAP	PACAP	N	VIPR2		Vasoactive Intestinal Peptide Receptor 2		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGDR		Prostaglandin D2 receptor 1		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGDR2		Prostaglandin D2 receptor 2		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGER1		Prostaglandin E2 receptor 1 		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGER2		Prostaglandin E2 receptor 2		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGER3		Prostaglandin E2 receptor 3		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGER4		Prostaglandin E2 receptor 4		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGFR		Prostaglanding F2a receptor		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	PTGIR		Prostacyclin I2 receptor		gpcr		established
+pg_all	Prostaglandins (all)	Prostanoids	2	TBXA2R		Thromboxane A2 receptor		gpcr		established
+pg_d2	Prostaglandin D2	PGD2	O	PTGDR		Prostaglandin D2 receptor 1		gpcr		established
+pg_d2	Prostaglandin D2	PGD2	O	PTGDR2		Prostaglandin D2 receptor 2		gpcr		established
+pg_e2	Prostaglandin E2	PGE2	O	PTGER1		Prostaglandin E2 receptor 1 		gpcr		established
+pg_e2	Prostaglandin E2	PGE2	O	PTGER2		Prostaglandin E2 receptor 2		gpcr		established
+pg_e2	Prostaglandin E2	PGE2	O	PTGER3		Prostaglandin E2 receptor 3		gpcr		established
+pg_e2	Prostaglandin E2	PGE2	O	PTGER4		Prostaglandin E2 receptor 4		gpcr		established
+pg_F2alpha	Prostaglandin F2alpha	PGF2A	O	PTGFR		Prostaglanding F2a receptor		gpcr		established
+pg_i2	Prostaglandin I2	Prostacyclin	O	PTGIR		Prostacyclin I2 receptor		gpcr		established
+pomc_aMSH	αMSH (from POMC)	αMSH	N	MC1R		Melanocortin 1 receptor		gpcr		established
+pomc_aMSH	αMSH (from POMC)	αMSH	N	MC3R		Melanocortin 3 receptor		gpcr		established
+pomc_aMSH	αMSH (from POMC)	αMSH	N	MC4R		Melanocortin 4 receptor		gpcr		established
+pomc_aMSH	αMSH (from POMC)	αMSH	N	MC5R		Melanocortin 5 receptor		gpcr		established
+pomc_beta_endorphin	Beta endorphin (from POMC)	β endorphin	N	OPRD1		delta opioid receptor 1		gpcr		established
+pomc_beta_endorphin	Beta endorphin (from POMC)	β endorphin	N	OPRK1		kappa opioid receptor		gpcr		established
+pomc_beta_endorphin	Beta endorphin (from POMC)	β endorphin	N	OPRM1		mu opiod receptor 1		gpcr		established
+pomc_bMSH	βMSH (from POMC)	βMSH	N	MC1R		Melanocortin 1 receptor		gpcr		established
+pomc_bMSH	βMSH (from POMC)	βMSH	N	MC3R		Melanocortin 3 receptor		gpcr		established
+pomc_bMSH	βMSH (from POMC)	βMSH	N	MC4R		Melanocortin 4 receptor		gpcr		established
+pomc_bMSH	βMSH (from POMC)	βMSH	N	MC5R		Melanocortin 5 receptor		gpcr		established
+pomc_gMSH	γMSH (from POMC)	γMSH	N	MC1R		Melanocortin 1 receptor		gpcr		established
+pomc_gMSH	γMSH (from POMC)	γMSH	N	MC3R		Melanocortin 3 receptor		gpcr		established
+pomc_gMSH	γMSH (from POMC)	γMSH	N	MC4R		Melanocortin 4 receptor		gpcr		established
+pomc_gMSH	γMSH (from POMC)	γMSH	N	MC5R		Melanocortin 5 receptor		gpcr		established
+pp	Pancreatic polypeptide	PP	2	NPY4R		Neuropeptide Y Receptor Y4		gpcr		established
+progesterone	Progesterone (from cholesterol)	Progesterone	1	PAQR5		Membrane progestin receptor gamma		other	paqr	established
+progesterone	Progesterone (from cholesterol)	Progesterone	1	PAQR6		Membrane progestin receptor delta		other	paqr	established
+progesterone	Progesterone (from cholesterol)	Progesterone	1	PAQR7		Membrane progestin receptor alpha		other	paqr	established
+progesterone	Progesterone (from cholesterol)	Progesterone	1	PAQR8		Membrane progestin receptor beta		other	paqr	established
+progesterone	Progesterone (from cholesterol)	Progesterone	1	PAQR9		Membrane progestin receptor epsilon		other	paqr	established
+progesterone	Progesterone (from cholesterol)	Progesterone	1	PGR		Progesterone receptor		nhr		established
+prokineticin_1	Prokineticin 1	Prokineticin 1	3	PROKR1		Prokineticin receptor 1		gpcr		established
+prokineticin_1	Prokineticin 1	Prokineticin 1	3	PROKR2		Prokineticin receptor 2		gpcr		established
+prokineticin_2	Prokineticin 2	Prokineticin 2	3	PROKR1		Prokineticin receptor 1		gpcr		established
+prokineticin_2	Prokineticin 2	Prokineticin 2	3	PROKR2		Prokineticin receptor 2		gpcr		established
+prokineticin_all	Prokineticin hormones (all)	Prokineticins	3	PROKR1		Prokineticin receptor 1		gpcr		established
+prokineticin_all	Prokineticin hormones (all)	Prokineticins	3	PROKR2		Prokineticin receptor 2		gpcr		established
+prolactin	Prolactin	Prolactin	1	PRLR		Prolactin receptor		enzyme_linked	type1_cytokine	established
+prrp	Prolactin releasing peptide	PRRP	N	PRLHR		prolactin hormone releasing hormone receptor (GPR10)		gpcr		established
+pth	Parathyroid hormone	PTH	1	PTH1R		parathyroid hormone 1 receptor		gpcr		established
+pth	Parathyroid hormone	PTH	1	PTH2R		parathyroid hormone 2 receptor		gpcr		established
+pthrp	Parathyroid hormone related peptide	PTHRP	2	PTH1R		parathyroid hormone 1 receptor		gpcr		established
+pyy	Peptide YY	PYY	2	NPY1R		Neuropeptide Y Receptor Y1		gpcr		established
+pyy	Peptide YY	PYY	2	NPY2R		Neuropeptide Y Receptor Y2		gpcr		established
+pyy	Peptide YY	PYY	2	NPY4R		Neuropeptide Y Receptor Y4		gpcr		established
+pyy	Peptide YY	PYY	2	NPY5R		Neuropeptide Y Receptor Y5		gpcr		established
+qrfp	Pyroglutamylated RF-amide peptide	QRFP	N	QRFPR		Pyroglutamylated RFamide Peptide Receptor		gpcr		established
+rbp4	Retinol binding protein 4	RBP4	3	STRA6		Signaling Receptor And Transporter Of Retinol STRA6		other		established
+relaxin__relaxin_2	Relaxin	Relaxin	2	RXFP1		Relaxin family peptide receptor 1		gpcr		established
+relaxin__relaxin_2	Relaxin	Relaxin	2	RXFP2		Relaxin family peptide receptor 2		gpcr		established
+relaxin_like__relaxin_1	Relaxin 1 (relaxin-like peptide)	Relaxin 1	2	RXFP1		Relaxin family peptide receptor 1		gpcr		established
+relaxin_like__relaxin_1	Relaxin 1 (relaxin-like peptide)	Relaxin 1	2	RXFP2		Relaxin family peptide receptor 2		gpcr		established
+relaxin_like__relaxin_3	Relaxin 3 (relaxin-like peptide)	Relaxin 3	2	RXFP1		Relaxin family peptide receptor 1		gpcr		established
+relaxin_like__relaxin_3	Relaxin 3 (relaxin-like peptide)	Relaxin 3	2	RXFP3		Relaxin family peptide receptor 3		gpcr		established
+relaxin_like__relaxin_3	Relaxin 3 (relaxin-like peptide)	Relaxin 3	2	RXFP4		Relaxin family peptide receptor 4		gpcr		established
+relaxin_like_all	Relaxin-like peptides (all)	Relaxin-like	2	RXFP1		Relaxin family peptide receptor 1		gpcr		established
+relaxin_like_all	Relaxin-like peptides (all)	Relaxin-like	2	RXFP2		Relaxin family peptide receptor 2		gpcr		established
+relaxin_like_all	Relaxin-like peptides (all)	Relaxin-like	2	RXFP3		Relaxin family peptide receptor 3		gpcr		established
+relaxin_like_all	Relaxin-like peptides (all)	Relaxin-like	2	RXFP4		Relaxin family peptide receptor 4		gpcr		established
+relaxin-like__insl3	Insulin-like peptide 3	INSL3	3	RXFP2		Relaxin family peptide receptor 2		gpcr		established
+relaxin-like__insl3	Insulin-like peptide 3	INSL3	3	RXFP4		Relaxin family peptide receptor 4		gpcr		established
+relaxin-like__insl5	Insulin-like peptide 5	INSL5	2	RXFP4		Relaxin family peptide receptor 4		gpcr		established
+resistin	Resistin	Resistin	3	CAP1		Adenylyl cyclase-associated protein 1		other		established
+resistin	Resistin	Resistin	3	DCN		Decorin		other		established
+resistin	Resistin	Resistin	3	ROR1		 Receptor Tyrosine Kinase Like Orphan Receptor 1		enzyme_linked		established
+resistin	Resistin	Resistin	3	TLR4		Toll-like receptor 4		other	prr	established
+salusin	Salusin	Salusin	3	ATP5F1B		ATP Synthase F1 Subunit Beta		other		established
+sclerostin	Sclerostin	Sclerostin	3	LRP5		Low-density lipoprotein receptor-related protein 5 		other	lipoprotein_receptor	established
+sclerostin	Sclerostin	Sclerostin	3	LRP6		Low-density lipoprotein receptor-related protein 6		other	lipoprotein_receptor	established
+secretin	Secretin	Secretin	2	SCTR		Secretin receptor		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR1A		5-Hydroxytryptamine Receptor 1A		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR1B		5-Hydroxytryptamine Receptor 1B		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR1D		5-Hydroxytryptamine Receptor 1D		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR1E		5-Hydroxytryptamine Receptor 1E		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR1F		5-Hydroxytryptamine Receptor 1F		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR2A		5-Hydroxytryptamine Receptor 2A		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR2B		5-Hydroxytryptamine Receptor 2B		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR2C		5-Hydroxytryptamine Receptor 2C		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR3A		5-Hydroxytryptamine Receptor 3A		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR3B		5-Hydroxytryptamine Receptor 3B		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR3C		5-Hydroxytryptamine Receptor 3C		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR3D		5-Hydroxytryptamine Receptor 3D		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR3E		5-Hydroxytryptamine Receptor 3E		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR4		5-Hydroxytryptamine Receptor 4		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR5A		5-Hydroxytryptamine Receptor 5A		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR6		5-Hydroxytryptamine Receptor 6		gpcr		established
+serotonin	Serotonin (from troptophan)	Serotonin	2	HTR7		5-Hydroxytryptamine Receptor 7		gpcr		established
+somatostatin	Somatostatin	SST	2	SSTR1		Somatostatin Receptor 1		gpcr		established
+somatostatin	Somatostatin	SST	2	SSTR2		Somatostatin Receptor 2		gpcr		established
+somatostatin	Somatostatin	SST	2	SSTR3		Somatostatin Receptor 3		gpcr		established
+somatostatin	Somatostatin	SST	2	SSTR4		Somatostatin Receptor 4		gpcr		established
+somatostatin	Somatostatin	SST	2	SSTR5		Somatostatin Receptor 5		gpcr		established
+substance_p	Substance P 	Substance P	2	TACR1		Tachykinin receptor 1		gpcr		established
+testosterone	Testosterone (from cholesterol)	Testosterone	1	AR		androgen receptor		nhr		established
+thpo	Thrombopoetin	THPO	2	MPL		myeloproliferative leukaemia protein (thrombopoietin receptor)		other 	cytokine type 1	established
+thyroid_hormone	Thyroxine	Thyroid hormone	1	THRA		Thyroid Hormone Receptor alpha		nhr		established
+thyroid_hormone	Thyroxine	Thyroid hormone	1	THRB		Thyroid Hormone Receptor Beta		nhr		established
+trh	Thyrotropin releasing hormone	TRH	1	TRHR		Thyrotropin Releasing Hormone Receptor		gpcr	gq_linked	established
+tsh	Thyroid stimulating hormone	TSH	1	TSHR		Thyrotropin receptor		gpcr	gs_linked	established
+txa2	Thromboxane A2	Thromboxane A2	O	TBXA2R		Thromboxane A2 receptor		gpcr		established
+urocortin_1	Urocortin	Urocortin 1	3	CRHR1		Corticotropin Releasing Hormone Receptor 1		gpcr		established
+urocortin_1	Urocortin	Urocortin 1	3	CRHR2		Corticotropin Releasing Hormone Receptor 2		gpcr		established
+urocortin_2	Urocortin 2	Urocortin 2	3	CRHR2		Corticotropin Releasing Hormone Receptor 1		gpcr		established
+urocortin_3	Urocortin 3	Urocortin 3	3	CRHR2		Corticotropin Releasing Hormone Receptor 2		gpcr		established
+urocortins_all	Urocortins (all)	Urocortins	3	CRHR1		Corticotropin Releasing Hormone Receptor 1		gpcr		established
+urocortins_all	Urocortins (all)	Urocortins	3	CRHR2		Corticotropin Releasing Hormone Receptor 1		gpcr		established
+uroguanylin	Uroguanylin	Uroguanylin	2	GUCY2C		Guanylate Cyclase 2C		other		established
+urotensin_2	Urotensin 2	Urotensin 2	3	UTS2R		Urotensin 2 receptor		gpcr		established
+urp_urotensin_2b	Urotensin related peptide	Urotensin 2B	3	UTS2R		Urotensin 2 receptor		gpcr		established
+vaspin	Vaspin	Vaspin	3	LRP1		LDL receptor related protein 1		other	LDL_receptor	established
+vaspin	Vaspin	Vaspin	3	HSPA5		Heat Shock Protein Family A (Hsp70) Member 5		other		established
+vip	Vasoactive instestinal peptide	VIP	2	VIPR1		Vasoactive Intestinal Peptide Receptor 1 		gpcr		established
+vip	Vasoactive instestinal peptide	VIP	2	VIPR2		Vasoactive Intestinal Peptide Receptor 2		gpcr		established
+vitamin_d	Vitamin D	Vitamin D	1	VDR		Vitamin D receptor		nhr		established

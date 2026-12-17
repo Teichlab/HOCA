@@ -1,15 +1,35 @@
-name: hoca_fig3_replot
+name: hoca-analysis
 channels:
   - conda-forge
 dependencies:
-  - python>=3.10
+  - python=3.11
   - pandas
   - numpy
   - matplotlib
   - seaborn
   - h5py
   - scipy
+  - pillow
+  - zstd
+  - shapely
+  - fonttools
+  - ipykernel
+  - nbclient
+  - nbformat
+  - jupyterlab
+  - statsmodels
+  - scikit-learn
+  - joblib
+  - networkx
+  - openpyxl
+  - pyarrow
+  - threadpoolctl
   - pip
   - pip:
       - scanpy
       - anndata
+      - adjustText
+      - PyMuPDF
+      - pypdf
+      - igraph
+      - leidenalg

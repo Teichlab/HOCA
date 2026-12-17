@@ -1,0 +1,59 @@
+gene	module	module_colour	original_gene_order	role
+GZMB	Cytotoxic effector	#F7E6E6	0	programme_gene
+PRF1	Cytotoxic effector	#F7E6E6	1	programme_gene
+GNLY	Cytotoxic effector	#F7E6E6	2	programme_gene
+NKG7	Cytotoxic effector	#F7E6E6	3	programme_gene
+IFNG	Cytotoxic effector	#F7E6E6	4	programme_gene
+CTSW	Cytotoxic effector	#F7E6E6	5	programme_gene
+OASL	IFN/antiviral	#EAF1FB	6	programme_gene
+OAS1	IFN/antiviral	#EAF1FB	7	programme_gene
+MX1	IFN/antiviral	#EAF1FB	8	programme_gene
+STAT1	IFN/antiviral	#EAF1FB	9	programme_gene
+IRF7	IFN/antiviral	#EAF1FB	10	programme_gene
+ISG15	IFN/antiviral	#EAF1FB	11	programme_gene
+IFIT1	IFN/antiviral	#EAF1FB	12	programme_gene
+IFIT3	IFN/antiviral	#EAF1FB	13	programme_gene
+ENTPD1	Exhaustion/checkpoint	#EFE8F7	14	programme_gene
+HAVCR2	Exhaustion/checkpoint	#EFE8F7	15	programme_gene
+PDCD1	Exhaustion/checkpoint	#EFE8F7	16	programme_gene
+LAG3	Exhaustion/checkpoint	#EFE8F7	17	programme_gene
+TIGIT	Exhaustion/checkpoint	#EFE8F7	18	programme_gene
+TOX	Exhaustion/checkpoint	#EFE8F7	19	programme_gene
+CTLA4	Exhaustion/checkpoint	#EFE8F7	20	programme_gene
+CD69	Resident	#E7F3EE	21	programme_gene
+ZNF683	Resident	#E7F3EE	22	programme_gene
+ITGAE	Resident	#E7F3EE	23	programme_gene
+CXCR6	Resident	#E7F3EE	24	programme_gene
+ITGA1	Resident	#E7F3EE	25	programme_gene
+CD101	Resident	#E7F3EE	26	programme_gene
+CRTAM	Resident	#E7F3EE	27	programme_gene
+CCR7	Chemokine receptor	#E8F4F7	28	programme_gene
+CXCR3	Chemokine receptor	#E8F4F7	29	programme_gene
+CCR5	Chemokine receptor	#E8F4F7	30	programme_gene
+CXCR4	Chemokine receptor	#E8F4F7	31	programme_gene
+CXCR5	Chemokine receptor	#E8F4F7	32	programme_gene
+CCR6	Chemokine receptor	#E8F4F7	33	programme_gene
+MKI67	Proliferation	#FFF3D9	34	programme_gene
+TOP2A	Proliferation	#FFF3D9	35	programme_gene
+PCLAF	Proliferation	#FFF3D9	36	programme_gene
+RRM2	Proliferation	#FFF3D9	37	programme_gene
+TYMS	Proliferation	#FFF3D9	38	programme_gene
+DHFR	Proliferation	#FFF3D9	39	programme_gene
+SELL	Memory	#F1F1E7	40	programme_gene
+TCF7	Memory	#F1F1E7	41	programme_gene
+IL7R	Memory	#F1F1E7	42	programme_gene
+LEF1	Memory	#F1F1E7	43	programme_gene
+BACH2	Memory	#F1F1E7	44	programme_gene
+KLF2	Memory	#F1F1E7	45	programme_gene
+FOXO1	Memory	#F1F1E7	46	programme_gene
+CD3D	TCR/co-stim	#EEF0F7	47	programme_gene
+CD3G	TCR/co-stim	#EEF0F7	48	programme_gene
+CD247	TCR/co-stim	#EEF0F7	49	programme_gene
+LCK	TCR/co-stim	#EEF0F7	50	programme_gene
+LAT	TCR/co-stim	#EEF0F7	51	programme_gene
+THEMIS	TCR/co-stim	#EEF0F7	52	programme_gene
+CD28	TCR/co-stim	#EEF0F7	53	programme_gene
+ICOS	TCR/co-stim	#EEF0F7	54	programme_gene
+CD226	TCR/co-stim	#EEF0F7	55	programme_gene
+TNFRSF9	TCR/co-stim	#EEF0F7	56	programme_gene
+PPP3CA	TCR/co-stim	#EEF0F7	57	programme_gene

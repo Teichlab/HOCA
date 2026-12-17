@@ -1,0 +1,21 @@
+tissue	hormone	pooled_tissue_producer_strength	display_label	status
+Hard Palatal Mucosa	cgrp_beta	6.421576023101807	cgrp_beta	threshold_passing_program_score
+Hard Palatal Mucosa	prokineticin_2	3.348050594329834	prokineticin_2	threshold_passing_program_score
+Hard Palatal Mucosa	cnp	3.969594955444336	cnp	threshold_passing_program_score
+Hard Palatal Mucosa	natriuretic_peptides_all	3.969594955444336	NPs	threshold_passing_program_score
+Hard Palatal Mucosa	vip	6.921877861022949	vip	threshold_passing_program_score
+Hard Palatal Mucosa	follistatin	4.204488754272461	follistatin	threshold_passing_program_score
+Hard Palatal Mucosa	adm	3.4381515979766846	adm	threshold_passing_program_score
+Hard Palatal Mucosa	bdnf	3.1555771827697754	bdnf	threshold_passing_program_score
+Hard Palatal Mucosa	cck_sulfated	6.333596646785736	cck_sulfated	threshold_passing_program_score
+Hard Palatal Mucosa	pacap	3.269784450531006	pacap	threshold_passing_program_score
+Gingival Mucosa	cgrp_beta	7.2013258934021	cgrp_beta	threshold_passing_program_score
+Gingival Mucosa	prokineticin_2	3.997164011001587	prokineticin_2	threshold_passing_program_score
+Gingival Mucosa	cnp	4.449090957641602	cnp	threshold_passing_program_score
+Gingival Mucosa	natriuretic_peptides_all	4.449090957641602	NPs	threshold_passing_program_score
+Gingival Mucosa	vip	7.387772560119629	vip	threshold_passing_program_score
+Gingival Mucosa	follistatin	4.37217378616333	follistatin	threshold_passing_program_score
+Gingival Mucosa	adm		adm	no_threshold_passing_score
+Gingival Mucosa	bdnf		bdnf	no_threshold_passing_score
+Gingival Mucosa	cck_sulfated		cck_sulfated	no_threshold_passing_score
+Gingival Mucosa	pacap		pacap	no_threshold_passing_score

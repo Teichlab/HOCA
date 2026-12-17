@@ -1,0 +1,6 @@
+# RCTD fitting environment recorded by sessionInfo().
+R 4.5.0
+spacexr 2.2.1
+Matrix 1.7-3
+data.table 1.18.4
+jsonlite 2.0.0

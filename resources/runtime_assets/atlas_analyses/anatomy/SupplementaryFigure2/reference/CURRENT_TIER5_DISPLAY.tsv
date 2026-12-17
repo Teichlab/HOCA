@@ -1,0 +1,32 @@
+tier_5	color	display_order	display_label
+Gingival Mucosa	#9E5C52	0	Gingival Mucosa
+Periodontal Ligament (PDL)	#B7845A	1	"Periodontal Ligament
+(PDL)"
+Buccal Mucosa	#C8846A	2	Buccal Mucosa
+Labial Mucosa	#D49A7A	3	Labial Mucosa
+Lateral Tongue Mucosa	#9B7A4A	4	"Lateral Tongue
+Mucosa"
+Posterior Tongue Mucosa	#9B7A4A	5	"Posterior Tongue
+Mucosa"
+Circumvallate Papillae	#B9A05A	6	"Circumvallate
+Papillae"
+Filiform Papillae	#B9A05A	7	Filiform Papillae
+Hard Palatal Mucosa	#8B9E62	8	"Hard Palatal
+Mucosa"
+Soft Palatal Mucosa	#A8B978	9	"Soft Palatal
+Mucosa"
+Oropharyngeal Mucosa	#6D8FA8	10	"Oropharyngeal
+Mucosa"
+Lower Laryngopharyngeal Mucosa	#56788F	11	"Lower Laryngopharyngeal
+Mucosa"
+Palatine Tonsil	#6B68A8	12	Palatine Tonsil
+Dental Pulp	#50A4A5	13	Dental Pulp
+Apical Papilla	#6BAF8A	14	Apical Papilla
+Dental Follicle	#8BBF68	15	Dental Follicle
+Parotid Gland	#5A8F5C	16	Parotid Gland
+Submandibular Gland	#7AA75C	17	"Submandibular
+Gland"
+Sublingual Gland	#639B6D	18	"Sublingual
+Gland"
+Labial Minor SGs	#9BBE71	19	Labial Minor SGs
+Lingual Minor SGs	#AFA45A	20	Lingual Minor SGs

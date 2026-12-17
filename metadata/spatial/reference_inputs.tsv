@@ -1,0 +1,4 @@
+reference_id	directory	source_input	selected_cells	reference_file	reference_key
+A	analyses/figures/atlas_panels/spatial/reference_sets/A	reference/source_input.tsv	reference/selected_cell_ids.tsv.gz	inputs/ref.h5ad	816fb7db91f9433b7c94fa1b1fba7dcf660c91e510806a709351835f0be7f8f0
+B	analyses/figures/atlas_panels/spatial/reference_sets/B	reference/source_input.tsv	reference/selected_cell_ids.tsv.gz	inputs/ref.h5ad	74a978e8b6ac92e0e3229cfd23a2e290fa6f6193a767542afab238cd3cf01d55
+C	analyses/figures/atlas_panels/spatial/reference_sets/C	reference/source_input.tsv	reference/selected_cell_ids.tsv.gz	inputs/ref.h5ad	851280350edcbdbe9df57dfe26789710a9f97091ddbc43603dc63061dac648c9

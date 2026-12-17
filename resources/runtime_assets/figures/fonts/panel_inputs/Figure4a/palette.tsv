@@ -1,0 +1,40 @@
+native_label	display_label	colour	order	n_cells
+Skeletal muscle	Muscle	#9e4b00	0	2201
+Schwann cell	Schwann	#fdf490	1	14184
+Arterial endothelial cell	Art. endo	#bf03b8	2	17032
+Venous endothelial cell	Ven. endo	#573b00	3	67100
+Lymphatic endothelial cell	Lymphatic endo	#5d7e66	4	11620
+Capillary endothelial cell	Capillary endo	#a17569	5	29097
+Pericyte	Pericyte	#645474	6	25933
+Vascular smooth muscle	VSMC	#00fdcf	7	32534
+Ductal epithelium	Ductal	#bcb6ff	8	25888
+Acinar epithelium	Acinar	#ffa52f	9	58650
+Myoepithelium	Myoepithelial	#03c600	10	4142
+Basal epithelium	Basal epi	#0000dd	11	38996
+Specialized epithelium	Specialized epi	#5900a3	12	3251
+Suprabasal epithelium	Suprabasal epi	#005659	13	78544
+Junctional epithelium	Junctional epi	#9c3b4f	14	4679
+Pulp stroma	Pulp stroma	#00acc6	15	64367
+Non-pulp stroma	Non-pulp stroma	#d60000	16	154575
+Macrophage	Macrophage	#004b00	17	64607
+Dendritic cell	DC	#8e7900	18	55816
+Monocyte	Monocyte	#9ae4ff	19	30554
+Mast cell	Mast	#eb0077	20	19180
+Granulocyte	Granulocyte	#edb8b8	21	20255
+CD4 T cell	CD4 T	#ff7ed1	22	190305
+CD8 T cell	CD8 T	#8c3bff	23	273444
+Follicular helper T cell	Follicular T	#6b004f	24	117924
+Regulatory T cell	Treg	#790000	25	102439
+NK cell	NK	#ff7266	26	32449
+Innate lymphoid cell	ILC	#cc5b52	27	7531
+Gamma-delta T cell	Gamma-delta T	#a57bb8	28	8774
+MAIT cell	MAIT	#856298	29	7473
+Memory B cell	Memory B	#018700	30	161253
+Naive B cell	Naive B	#97ff00	31	167108
+GC B cell	GC B	#0774d8	32	109933
+Plasma cell	Plasma	#95b577	33	94055
+Mature B cell	Mature B	#63b838	34	33170
+Glandular epithelial cell	Glandular epi	#a59ce8	35	28108
+HNSCC-associated epithelial	HNSCC-associated epi	#394c9b	36	76555
+Melanocyte	Melanocyte	#cac300	37	918
+Osteoclast	Osteoclast	#ad8b50	38	610

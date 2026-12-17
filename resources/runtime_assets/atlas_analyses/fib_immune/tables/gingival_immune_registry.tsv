@@ -1,0 +1,65 @@
+celltype_level2	celltype_level3	celltype_level4
+B	GC B cell	Cycling GC B cell
+B	GC B cell	Dark-zone GC B cell
+B	GC B cell	Intermediate GC B cell
+B	GC B cell	Light-zone GC B cell
+B	GC B cell	Plasma cell-committed B cell
+B	GC B cell	Recycling centrocytes
+B	Mature B cell	Activated B cell
+B	Mature B cell	Activated B cell CD83+
+B	Mature B cell	IFN-responsive B cell
+B	Memory B cell	Atypical memory B cell
+B	Memory B cell	Class-switched memory B cell
+B	Memory B cell	Unswitched memory B cell
+B	Naive B cell	Naive B cell
+B	Naive B cell	Naive B cell CCND2+
+B	Naive B cell	Pre-B-like cell
+Myeloid	Dendritic cell	CDC2A IL22RA2+
+Myeloid	Dendritic cell	DC AXL+ SIGLEC6+
+Myeloid	Dendritic cell	DC CLEC4A+ LAMP3+
+Myeloid	Dendritic cell	DC3
+Myeloid	Dendritic cell	Langerhans cell CD207+
+Myeloid	Dendritic cell	Migratory DC LAMP3+
+Myeloid	Dendritic cell	cDC1
+Myeloid	Dendritic cell	cDC2
+Myeloid	Dendritic cell	pDC
+Myeloid	Granulocyte	Basophil
+Myeloid	Granulocyte	Neutrophil
+Myeloid	Macrophage	Macrophage C3+
+Myeloid	Macrophage	Macrophage CXCL9+
+Myeloid	Macrophage	Macrophage SPP1+
+Myeloid	Macrophage	Resident macrophage FOLR2+
+Myeloid	Mast cell	Mast cell
+Myeloid	Monocyte	Classical monocyte S100A8+
+Myeloid	Monocyte	Non-classical monocyte FCGR3A+
+Myeloid	Osteoclast	Osteoclast
+NK/ILC	Innate lymphoid cell	Innate lymphoid cell
+NK/ILC	NK cell	NK cell CD16+ CD56dim
+NK/ILC	NK cell	NK cell CD56+
+Plasma	Plasma cell	Cycling plasma cell
+Plasma	Plasma cell	IgA plasma cell
+Plasma	Plasma cell	IgG plasma cell
+Plasma	Plasma cell	Plasmablast-like
+T	CD4 T cell	CD4 T cell IL17A-high
+T	CD4 T cell	Central-memory non-Tfh CD4 T cell
+T	CD4 T cell	Effector-memory CD4 T cell
+T	CD4 T cell	Memory CD4 T cell KLRB1+
+T	CD4 T cell	Naive CD4 T cell
+T	CD4 T cell	T cell IL17A+ CSF2+
+T	CD8 T cell	Central-memory CD8 T cell
+T	CD8 T cell	Effector cytotoxic CD8 T cell
+T	CD8 T cell	Effector-memory CD8 T cell
+T	CD8 T cell	Exhausted CD8 T cell
+T	CD8 T cell	Naive CD8 T cell
+T	CD8 T cell	Tissue-resident CD8 T cell
+T	Follicular helper T cell	Central-memory pre-Tfh
+T	Follicular helper T cell	GC Tfh
+T	Follicular helper T cell	Tfh IL21+
+T	Follicular helper T cell	Tfh-like CD4 T cell CXCL13+
+T	Follicular helper T cell	Tfr-like CD4 T cell
+T	Follicular helper T cell	Tph-like CD4 T cell CXCL13+
+T	Gamma-delta T cell	Gamma-delta T cell
+T	MAIT cell	MAIT cell
+T	Regulatory T cell	Activated Treg KLRB1+
+T	Regulatory T cell	Effector Treg
+T	Regulatory T cell	Resting Treg

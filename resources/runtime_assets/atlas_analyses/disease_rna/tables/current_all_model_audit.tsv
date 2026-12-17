@@ -1,0 +1,703 @@
+celltype_level3	matrix_group	disease	status	n_case_samples	n_healthy_samples	tested_genes	clean_DEGs
+CD4 T cell	L03	OSCC	tested	35	35	10207	655
+CD4 T cell	L03	Leukoplakia	tested	6	9	10651	11
+CD4 T cell	L03	OLP	tested	9	13	9315	940
+CD4 T cell	L03	OSF	tested	8	13	9374	2354
+CD4 T cell	L03	Pemphigoid	tested	3	13	8951	670
+CD4 T cell	L03	Pemphigus	tested	2	13	9575	473
+CD4 T cell	L03	Gingivitis	tested	3	13	6099	738
+CD4 T cell	L03	Periodontitis	tested	15	13	7290	73
+CD4 T cell	L03	Apical Periodontitis	tested	5	13	4792	394
+CD4 T cell	L03	LPSCC	tested	83	15	10467	2321
+CD4 T cell	L03	Tonsillitis	tested	32	18	12151	678
+CD4 T cell	L03	Sjögren's Disease	tested	18	12	5824	743
+CD4 T cell	L03	Sicca	tested	11	12	5369	2622
+CD4 T cell	L03	Chronic Sialadenitis	not_estimable_sample_counts	0	12	0	0
+CD4 T cell	L03	Pleomorphic Adenoma	not_estimable_sample_counts	1	12	0	0
+CD4 T cell	L03	ACC	tested	2	12	11763	1
+CD4 T cell	L03	Caries	tested	5	8	6374	0
+CD4 T cell	L03	Pulpitis	tested	3	8	8913	0
+CD8 T cell	L04	OSCC	tested	35	39	12017	1710
+CD8 T cell	L04	Leukoplakia	tested	6	10	12024	185
+CD8 T cell	L04	OLP	tested	9	14	11572	1059
+CD8 T cell	L04	OSF	tested	8	14	10956	3332
+CD8 T cell	L04	Pemphigoid	tested	3	14	10814	786
+CD8 T cell	L04	Pemphigus	tested	2	14	12312	363
+CD8 T cell	L04	Gingivitis	tested	3	15	7871	797
+CD8 T cell	L04	Periodontitis	tested	15	15	7496	212
+CD8 T cell	L04	Apical Periodontitis	tested	5	15	7055	959
+CD8 T cell	L04	LPSCC	tested	85	16	10843	1926
+CD8 T cell	L04	Tonsillitis	tested	32	18	10917	603
+CD8 T cell	L04	Sjögren's Disease	tested	21	23	7114	1446
+CD8 T cell	L04	Sicca	tested	13	23	6872	3366
+CD8 T cell	L04	Chronic Sialadenitis	tested	2	23	6735	0
+CD8 T cell	L04	Pleomorphic Adenoma	not_estimable_sample_counts	1	23	0	0
+CD8 T cell	L04	ACC	tested	2	23	8022	54
+CD8 T cell	L04	Caries	tested	8	14	4896	36
+CD8 T cell	L04	Pulpitis	tested	3	14	6840	3
+Follicular helper T cell	L08	OSCC	tested	30	16	8153	491
+Follicular helper T cell	L08	Leukoplakia	tested	6	4	7329	0
+Follicular helper T cell	L08	OLP	tested	9	5	8729	379
+Follicular helper T cell	L08	OSF	tested	8	5	5533	11
+Follicular helper T cell	L08	Pemphigoid	not_estimable_sample_counts	1	5	0	0
+Follicular helper T cell	L08	Pemphigus	tested	2	5	5855	8
+Follicular helper T cell	L08	Gingivitis	not_estimable_sample_counts	0	7	0	0
+Follicular helper T cell	L08	Periodontitis	tested	14	7	6100	28
+Follicular helper T cell	L08	Apical Periodontitis	tested	4	7	3387	270
+Follicular helper T cell	L08	LPSCC	tested	69	10	10379	2996
+Follicular helper T cell	L08	Tonsillitis	tested	32	17	13749	1791
+Follicular helper T cell	L08	Sjögren's Disease	tested	7	6	6341	152
+Follicular helper T cell	L08	Sicca	not_estimable_sample_counts	0	6	0	0
+Follicular helper T cell	L08	Chronic Sialadenitis	not_estimable_sample_counts	0	6	0	0
+Follicular helper T cell	L08	Pleomorphic Adenoma	not_estimable_sample_counts	0	6	0	0
+Follicular helper T cell	L08	ACC	not_estimable_sample_counts	1	6	0	0
+Follicular helper T cell	L08	Caries	not_estimable_sample_counts	1	1	0	0
+Follicular helper T cell	L08	Pulpitis	not_estimable_sample_counts	2	1	0	0
+Macrophage	L18	OSCC	tested	30	21	10451	1503
+Macrophage	L18	Leukoplakia	tested	6	4	10855	0
+Macrophage	L18	OLP	tested	8	11	7979	932
+Macrophage	L18	OSF	tested	8	11	7862	2024
+Macrophage	L18	Pemphigoid	tested	2	11	8729	23
+Macrophage	L18	Pemphigus	tested	2	11	9599	140
+Macrophage	L18	Gingivitis	not_estimable_sample_counts	0	6	0	0
+Macrophage	L18	Periodontitis	tested	10	6	6180	0
+Macrophage	L18	Apical Periodontitis	tested	4	6	4555	18
+Macrophage	L18	LPSCC	tested	54	2	14242	659
+Macrophage	L18	Tonsillitis	not_estimable_sample_counts	0	4	0	0
+Macrophage	L18	Sjögren's Disease	tested	12	14	6505	1347
+Macrophage	L18	Sicca	tested	7	14	7293	3051
+Macrophage	L18	Chronic Sialadenitis	not_estimable_sample_counts	1	14	0	0
+Macrophage	L18	Pleomorphic Adenoma	tested	3	14	8304	43
+Macrophage	L18	ACC	tested	2	14	8718	313
+Macrophage	L18	Caries	tested	6	10	6903	0
+Macrophage	L18	Pulpitis	tested	2	10	9091	1018
+Memory B cell	L22	OSCC	tested	23	4	8147	0
+Memory B cell	L22	Leukoplakia	not_estimable_sample_counts	2	1	0	0
+Memory B cell	L22	OLP	not_estimable_sample_counts	7	0	0	0
+Memory B cell	L22	OSF	not_estimable_sample_counts	3	0	0	0
+Memory B cell	L22	Pemphigoid	not_estimable_sample_counts	1	0	0	0
+Memory B cell	L22	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Memory B cell	L22	Gingivitis	tested	2	3	6694	0
+Memory B cell	L22	Periodontitis	tested	10	3	7086	0
+Memory B cell	L22	Apical Periodontitis	tested	5	3	6262	1
+Memory B cell	L22	LPSCC	tested	59	10	10676	3166
+Memory B cell	L22	Tonsillitis	tested	37	17	16056	2057
+Memory B cell	L22	Sjögren's Disease	tested	8	5	8675	0
+Memory B cell	L22	Sicca	not_estimable_sample_counts	0	5	0	0
+Memory B cell	L22	Chronic Sialadenitis	not_estimable_sample_counts	0	5	0	0
+Memory B cell	L22	Pleomorphic Adenoma	not_estimable_sample_counts	0	5	0	0
+Memory B cell	L22	ACC	not_estimable_sample_counts	1	5	0	0
+Memory B cell	L22	Caries	not_estimable_sample_counts	2	1	0	0
+Memory B cell	L22	Pulpitis	not_estimable_sample_counts	2	1	0	0
+Monocyte	L23	OSCC	tested	29	6	9284	575
+Monocyte	L23	Leukoplakia	tested	3	3	8025	23
+Monocyte	L23	OLP	not_estimable_sample_counts	2	1	0	0
+Monocyte	L23	OSF	not_estimable_sample_counts	5	1	0	0
+Monocyte	L23	Pemphigoid	not_estimable_sample_counts	0	1	0	0
+Monocyte	L23	Pemphigus	not_estimable_sample_counts	0	1	0	0
+Monocyte	L23	Gingivitis	not_estimable_sample_counts	0	2	0	0
+Monocyte	L23	Periodontitis	tested	12	2	9742	149
+Monocyte	L23	Apical Periodontitis	tested	4	2	4321	211
+Monocyte	L23	LPSCC	tested	34	2	10160	34
+Monocyte	L23	Tonsillitis	not_estimable_sample_counts	0	2	0	0
+Monocyte	L23	Sjögren's Disease	not_estimable_sample_counts	0	4	0	0
+Monocyte	L23	Sicca	not_estimable_sample_counts	0	4	0	0
+Monocyte	L23	Chronic Sialadenitis	not_estimable_sample_counts	0	4	0	0
+Monocyte	L23	Pleomorphic Adenoma	tested	2	4	9141	0
+Monocyte	L23	ACC	not_estimable_sample_counts	1	4	0	0
+Monocyte	L23	Caries	not_estimable_sample_counts	2	0	0	0
+Monocyte	L23	Pulpitis	not_estimable_sample_counts	2	0	0	0
+NK cell	L25	OSCC	tested	25	14	8113	167
+NK cell	L25	Leukoplakia	tested	4	4	7941	100
+NK cell	L25	OLP	tested	9	5	8287	69
+NK cell	L25	OSF	tested	6	5	5182	0
+NK cell	L25	Pemphigoid	tested	2	5	6543	15
+NK cell	L25	Pemphigus	tested	2	5	5082	3
+NK cell	L25	Gingivitis	tested	2	5	6267	364
+NK cell	L25	Periodontitis	tested	9	5	4274	20
+NK cell	L25	Apical Periodontitis	tested	3	5	3794	17
+NK cell	L25	LPSCC	not_estimable_sample_counts	52	1	0	0
+NK cell	L25	Tonsillitis	not_estimable_sample_counts	0	4	0	0
+NK cell	L25	Sjögren's Disease	not_estimable_sample_counts	0	5	0	0
+NK cell	L25	Sicca	not_estimable_sample_counts	0	5	0	0
+NK cell	L25	Chronic Sialadenitis	not_estimable_sample_counts	0	5	0	0
+NK cell	L25	Pleomorphic Adenoma	not_estimable_sample_counts	0	5	0	0
+NK cell	L25	ACC	not_estimable_sample_counts	1	5	0	0
+NK cell	L25	Caries	not_estimable_sample_counts	0	1	0	0
+NK cell	L25	Pulpitis	not_estimable_sample_counts	1	1	0	0
+Naive B cell	L26	OSCC	tested	2	4	4694	2
+Naive B cell	L26	Leukoplakia	not_estimable_sample_counts	1	1	0	0
+Naive B cell	L26	OLP	not_estimable_sample_counts	0	1	0	0
+Naive B cell	L26	OSF	not_estimable_sample_counts	1	1	0	0
+Naive B cell	L26	Pemphigoid	not_estimable_sample_counts	0	1	0	0
+Naive B cell	L26	Pemphigus	not_estimable_sample_counts	0	1	0	0
+Naive B cell	L26	Gingivitis	not_estimable_sample_counts	0	2	0	0
+Naive B cell	L26	Periodontitis	tested	5	2	5259	0
+Naive B cell	L26	Apical Periodontitis	tested	3	2	3241	5
+Naive B cell	L26	LPSCC	tested	37	10	9409	2591
+Naive B cell	L26	Tonsillitis	tested	37	17	14476	774
+Naive B cell	L26	Sjögren's Disease	tested	5	4	10661	0
+Naive B cell	L26	Sicca	not_estimable_sample_counts	0	4	0	0
+Naive B cell	L26	Chronic Sialadenitis	not_estimable_sample_counts	0	4	0	0
+Naive B cell	L26	Pleomorphic Adenoma	not_estimable_sample_counts	0	4	0	0
+Naive B cell	L26	ACC	not_estimable_sample_counts	0	4	0	0
+Naive B cell	L26	Caries	not_estimable_sample_counts	1	0	0	0
+Naive B cell	L26	Pulpitis	not_estimable_sample_counts	2	0	0	0
+Regulatory T cell	L32	OSCC	tested	35	21	10175	570
+Regulatory T cell	L32	Leukoplakia	tested	6	7	8374	118
+Regulatory T cell	L32	OLP	tested	9	9	9373	590
+Regulatory T cell	L32	OSF	tested	8	9	7102	38
+Regulatory T cell	L32	Pemphigoid	not_estimable_sample_counts	1	9	0	0
+Regulatory T cell	L32	Pemphigus	tested	2	9	6967	128
+Regulatory T cell	L32	Gingivitis	not_estimable_sample_counts	1	5	0	0
+Regulatory T cell	L32	Periodontitis	tested	12	5	7506	46
+Regulatory T cell	L32	Apical Periodontitis	tested	5	5	3108	60
+Regulatory T cell	L32	LPSCC	tested	79	10	10604	2007
+Regulatory T cell	L32	Tonsillitis	tested	28	17	8755	248
+Regulatory T cell	L32	Sjögren's Disease	tested	7	4	6100	27
+Regulatory T cell	L32	Sicca	not_estimable_sample_counts	0	4	0	0
+Regulatory T cell	L32	Chronic Sialadenitis	not_estimable_sample_counts	0	4	0	0
+Regulatory T cell	L32	Pleomorphic Adenoma	not_estimable_sample_counts	0	4	0	0
+Regulatory T cell	L32	ACC	not_estimable_sample_counts	1	4	0	0
+Regulatory T cell	L32	Caries	not_estimable_sample_counts	3	1	0	0
+Regulatory T cell	L32	Pulpitis	not_estimable_sample_counts	2	1	0	0
+Dendritic cell	L06	OSCC	tested	32	29	11692	1373
+Dendritic cell	L06	Leukoplakia	tested	6	6	9693	531
+Dendritic cell	L06	OLP	tested	9	13	10386	1483
+Dendritic cell	L06	OSF	tested	8	13	10295	3263
+Dendritic cell	L06	Pemphigoid	tested	4	13	10597	671
+Dendritic cell	L06	Pemphigus	tested	2	13	12321	162
+Dendritic cell	L06	Gingivitis	tested	2	10	8242	282
+Dendritic cell	L06	Periodontitis	tested	15	10	8856	239
+Dendritic cell	L06	Apical Periodontitis	tested	4	10	6765	38
+Dendritic cell	L06	LPSCC	tested	54	4	12125	130
+Dendritic cell	L06	Tonsillitis	tested	12	12	9811	167
+Dendritic cell	L06	Sjögren's Disease	tested	3	7	8299	1482
+Dendritic cell	L06	Sicca	tested	4	7	7899	2512
+Dendritic cell	L06	Chronic Sialadenitis	not_estimable_sample_counts	0	7	0	0
+Dendritic cell	L06	Pleomorphic Adenoma	tested	3	7	8555	0
+Dendritic cell	L06	ACC	not_estimable_sample_counts	1	7	0	0
+Dendritic cell	L06	Caries	not_estimable_sample_counts	3	0	0	0
+Dendritic cell	L06	Pulpitis	not_estimable_sample_counts	2	0	0	0
+Mature B cell	L20	OSCC	tested	17	6	8209	59
+Mature B cell	L20	Leukoplakia	tested	2	2	5371	0
+Mature B cell	L20	OLP	not_estimable_sample_counts	5	1	0	0
+Mature B cell	L20	OSF	not_estimable_sample_counts	6	1	0	0
+Mature B cell	L20	Pemphigoid	not_estimable_sample_counts	1	1	0	0
+Mature B cell	L20	Pemphigus	not_estimable_sample_counts	0	1	0	0
+Mature B cell	L20	Gingivitis	not_estimable_sample_counts	0	3	0	0
+Mature B cell	L20	Periodontitis	tested	7	3	6158	0
+Mature B cell	L20	Apical Periodontitis	tested	4	3	4029	5
+Mature B cell	L20	LPSCC	tested	39	10	7687	2107
+Mature B cell	L20	Tonsillitis	tested	30	15	7901	753
+Mature B cell	L20	Sjögren's Disease	tested	4	4	6729	2
+Mature B cell	L20	Sicca	not_estimable_sample_counts	0	4	0	0
+Mature B cell	L20	Chronic Sialadenitis	not_estimable_sample_counts	0	4	0	0
+Mature B cell	L20	Pleomorphic Adenoma	not_estimable_sample_counts	0	4	0	0
+Mature B cell	L20	ACC	not_estimable_sample_counts	1	4	0	0
+Mature B cell	L20	Caries	not_estimable_sample_counts	2	1	0	0
+Mature B cell	L20	Pulpitis	not_estimable_sample_counts	2	1	0	0
+Gamma-delta T cell	L10	OSCC	tested	4	2	6234	0
+Gamma-delta T cell	L10	Leukoplakia	not_estimable_sample_counts	3	0	0	0
+Gamma-delta T cell	L10	OLP	not_estimable_sample_counts	7	1	0	0
+Gamma-delta T cell	L10	OSF	not_estimable_sample_counts	0	1	0	0
+Gamma-delta T cell	L10	Pemphigoid	not_estimable_sample_counts	1	1	0	0
+Gamma-delta T cell	L10	Pemphigus	not_estimable_sample_counts	1	1	0	0
+Gamma-delta T cell	L10	Gingivitis	not_estimable_sample_counts	3	1	0	0
+Gamma-delta T cell	L10	Periodontitis	not_estimable_sample_counts	1	1	0	0
+Gamma-delta T cell	L10	Apical Periodontitis	not_estimable_sample_counts	1	1	0	0
+Gamma-delta T cell	L10	LPSCC	not_estimable_sample_counts	3	0	0	0
+Gamma-delta T cell	L10	Tonsillitis	not_estimable_sample_counts	6	0	0	0
+Gamma-delta T cell	L10	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Gamma-delta T cell	L10	Sicca	not_estimable_sample_counts	0	0	0	0
+Gamma-delta T cell	L10	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Gamma-delta T cell	L10	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Gamma-delta T cell	L10	ACC	not_estimable_sample_counts	0	0	0	0
+Gamma-delta T cell	L10	Caries	not_estimable_sample_counts	0	0	0	0
+Gamma-delta T cell	L10	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Granulocyte	L12	OSCC	tested	9	3	6567	215
+Granulocyte	L12	Leukoplakia	tested	2	2	3927	0
+Granulocyte	L12	OLP	not_estimable_sample_counts	1	0	0	0
+Granulocyte	L12	OSF	not_estimable_sample_counts	0	0	0	0
+Granulocyte	L12	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Granulocyte	L12	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Granulocyte	L12	Gingivitis	not_estimable_sample_counts	0	1	0	0
+Granulocyte	L12	Periodontitis	not_estimable_sample_counts	2	1	0	0
+Granulocyte	L12	Apical Periodontitis	not_estimable_sample_counts	0	1	0	0
+Granulocyte	L12	LPSCC	not_estimable_sample_counts	14	0	0	0
+Granulocyte	L12	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Granulocyte	L12	Sjögren's Disease	not_estimable_sample_counts	0	2	0	0
+Granulocyte	L12	Sicca	not_estimable_sample_counts	0	2	0	0
+Granulocyte	L12	Chronic Sialadenitis	not_estimable_sample_counts	0	2	0	0
+Granulocyte	L12	Pleomorphic Adenoma	not_estimable_sample_counts	0	2	0	0
+Granulocyte	L12	ACC	not_estimable_sample_counts	0	2	0	0
+Granulocyte	L12	Caries	not_estimable_sample_counts	0	0	0	0
+Granulocyte	L12	Pulpitis	not_estimable_sample_counts	1	0	0	0
+Innate lymphoid cell	L14	OSCC	tested	2	6	5644	0
+Innate lymphoid cell	L14	Leukoplakia	not_estimable_sample_counts	4	0	0	0
+Innate lymphoid cell	L14	OLP	tested	6	5	4408	1
+Innate lymphoid cell	L14	OSF	not_estimable_sample_counts	1	5	0	0
+Innate lymphoid cell	L14	Pemphigoid	not_estimable_sample_counts	1	5	0	0
+Innate lymphoid cell	L14	Pemphigus	tested	2	5	5031	1
+Innate lymphoid cell	L14	Gingivitis	not_estimable_sample_counts	1	1	0	0
+Innate lymphoid cell	L14	Periodontitis	not_estimable_sample_counts	4	1	0	0
+Innate lymphoid cell	L14	Apical Periodontitis	not_estimable_sample_counts	0	1	0	0
+Innate lymphoid cell	L14	LPSCC	not_estimable_sample_counts	4	0	0	0
+Innate lymphoid cell	L14	Tonsillitis	tested	5	2	7162	2
+Innate lymphoid cell	L14	Sjögren's Disease	not_estimable_sample_counts	0	2	0	0
+Innate lymphoid cell	L14	Sicca	not_estimable_sample_counts	0	2	0	0
+Innate lymphoid cell	L14	Chronic Sialadenitis	not_estimable_sample_counts	0	2	0	0
+Innate lymphoid cell	L14	Pleomorphic Adenoma	not_estimable_sample_counts	0	2	0	0
+Innate lymphoid cell	L14	ACC	not_estimable_sample_counts	0	2	0	0
+Innate lymphoid cell	L14	Caries	not_estimable_sample_counts	0	0	0	0
+Innate lymphoid cell	L14	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Mast cell	L19	OSCC	tested	11	18	6127	331
+Mast cell	L19	Leukoplakia	not_estimable_sample_counts	5	1	0	0
+Mast cell	L19	OLP	tested	3	4	5726	1047
+Mast cell	L19	OSF	tested	8	4	2844	0
+Mast cell	L19	Pemphigoid	not_estimable_sample_counts	0	4	0	0
+Mast cell	L19	Pemphigus	not_estimable_sample_counts	0	4	0	0
+Mast cell	L19	Gingivitis	not_estimable_sample_counts	1	13	0	0
+Mast cell	L19	Periodontitis	tested	11	13	3869	606
+Mast cell	L19	Apical Periodontitis	tested	2	13	5691	31
+Mast cell	L19	LPSCC	not_estimable_sample_counts	25	1	0	0
+Mast cell	L19	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Mast cell	L19	Sjögren's Disease	not_estimable_sample_counts	1	1	0	0
+Mast cell	L19	Sicca	not_estimable_sample_counts	3	1	0	0
+Mast cell	L19	Chronic Sialadenitis	not_estimable_sample_counts	0	1	0	0
+Mast cell	L19	Pleomorphic Adenoma	not_estimable_sample_counts	0	1	0	0
+Mast cell	L19	ACC	not_estimable_sample_counts	0	1	0	0
+Mast cell	L19	Caries	not_estimable_sample_counts	0	0	0	0
+Mast cell	L19	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Non-pulp stroma	L27	OSCC	tested	19	37	15622	3552
+Non-pulp stroma	L27	Leukoplakia	tested	6	7	14493	476
+Non-pulp stroma	L27	OLP	tested	9	15	13981	1364
+Non-pulp stroma	L27	OSF	tested	8	15	15251	4113
+Non-pulp stroma	L27	Pemphigoid	tested	4	15	15482	918
+Non-pulp stroma	L27	Pemphigus	tested	2	15	18268	337
+Non-pulp stroma	L27	Gingivitis	not_estimable_sample_counts	0	15	0	0
+Non-pulp stroma	L27	Periodontitis	tested	13	15	13004	2795
+Non-pulp stroma	L27	Apical Periodontitis	tested	5	15	14242	2069
+Non-pulp stroma	L27	LPSCC	tested	43	14	11597	3522
+Non-pulp stroma	L27	Tonsillitis	not_estimable_sample_counts	0	2	0	0
+Non-pulp stroma	L27	Sjögren's Disease	tested	19	25	10904	1407
+Non-pulp stroma	L27	Sicca	tested	10	25	11313	3302
+Non-pulp stroma	L27	Chronic Sialadenitis	tested	5	25	11283	2
+Non-pulp stroma	L27	Pleomorphic Adenoma	not_estimable_sample_counts	1	25	0	0
+Non-pulp stroma	L27	ACC	tested	2	25	13745	643
+Non-pulp stroma	L27	Caries	not_estimable_sample_counts	0	0	0	0
+Non-pulp stroma	L27	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Plasma cell	L30	OSCC	tested	13	4	9716	784
+Plasma cell	L30	Leukoplakia	not_estimable_sample_counts	4	0	0	0
+Plasma cell	L30	OLP	tested	3	2	11406	741
+Plasma cell	L30	OSF	tested	8	2	9593	0
+Plasma cell	L30	Pemphigoid	not_estimable_sample_counts	1	2	0	0
+Plasma cell	L30	Pemphigus	tested	2	2	7313	847
+Plasma cell	L30	Gingivitis	not_estimable_sample_counts	0	2	0	0
+Plasma cell	L30	Periodontitis	tested	12	2	10237	1
+Plasma cell	L30	Apical Periodontitis	tested	5	2	16519	0
+Plasma cell	L30	LPSCC	tested	59	10	9950	2112
+Plasma cell	L30	Tonsillitis	tested	28	14	12140	962
+Plasma cell	L30	Sjögren's Disease	tested	22	18	9434	721
+Plasma cell	L30	Sicca	tested	14	18	8545	3066
+Plasma cell	L30	Chronic Sialadenitis	tested	5	18	9696	133
+Plasma cell	L30	Pleomorphic Adenoma	not_estimable_sample_counts	1	18	0	0
+Plasma cell	L30	ACC	not_estimable_sample_counts	1	18	0	0
+Plasma cell	L30	Caries	not_estimable_sample_counts	2	1	0	0
+Plasma cell	L30	Pulpitis	not_estimable_sample_counts	2	1	0	0
+Venous endothelial cell	L38	OSCC	tested	9	34	13774	1278
+Venous endothelial cell	L38	Leukoplakia	tested	6	7	12182	57
+Venous endothelial cell	L38	OLP	tested	8	13	11887	1895
+Venous endothelial cell	L38	OSF	tested	8	13	12045	5545
+Venous endothelial cell	L38	Pemphigoid	tested	4	13	12918	757
+Venous endothelial cell	L38	Pemphigus	not_estimable_sample_counts	1	13	0	0
+Venous endothelial cell	L38	Gingivitis	tested	3	14	12794	292
+Venous endothelial cell	L38	Periodontitis	tested	10	14	12666	3453
+Venous endothelial cell	L38	Apical Periodontitis	tested	5	14	12983	3680
+Venous endothelial cell	L38	LPSCC	tested	32	7	10827	2074
+Venous endothelial cell	L38	Tonsillitis	not_estimable_sample_counts	0	2	0	0
+Venous endothelial cell	L38	Sjögren's Disease	tested	13	14	7583	0
+Venous endothelial cell	L38	Sicca	tested	6	14	7884	117
+Venous endothelial cell	L38	Chronic Sialadenitis	not_estimable_sample_counts	0	14	0	0
+Venous endothelial cell	L38	Pleomorphic Adenoma	tested	2	14	8283	79
+Venous endothelial cell	L38	ACC	tested	2	14	8762	92
+Venous endothelial cell	L38	Caries	tested	7	16	13209	3
+Venous endothelial cell	L38	Pulpitis	tested	3	16	13550	24
+Basal epithelium	L02	OSCC	tested	9	20	15753	4065
+Basal epithelium	L02	Leukoplakia	tested	3	3	16675	6701
+Basal epithelium	L02	OLP	not_estimable_sample_counts	1	9	0	0
+Basal epithelium	L02	OSF	tested	2	9	12841	0
+Basal epithelium	L02	Pemphigoid	tested	4	9	11644	757
+Basal epithelium	L02	Pemphigus	not_estimable_sample_counts	1	9	0	0
+Basal epithelium	L02	Gingivitis	tested	3	8	12733	200
+Basal epithelium	L02	Periodontitis	tested	5	8	11670	2230
+Basal epithelium	L02	Apical Periodontitis	not_estimable_sample_counts	1	8	0	0
+Basal epithelium	L02	LPSCC	tested	32	8	12520	3535
+Basal epithelium	L02	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Basal epithelium	L02	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Basal epithelium	L02	Sicca	not_estimable_sample_counts	0	0	0	0
+Basal epithelium	L02	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Basal epithelium	L02	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Basal epithelium	L02	ACC	not_estimable_sample_counts	0	0	0	0
+Basal epithelium	L02	Caries	not_estimable_sample_counts	0	0	0	0
+Basal epithelium	L02	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Vascular smooth muscle	L37	OSCC	not_estimable_sample_counts	1	27	0	0
+Vascular smooth muscle	L37	Leukoplakia	not_estimable_sample_counts	4	0	0	0
+Vascular smooth muscle	L37	OLP	tested	8	15	10249	461
+Vascular smooth muscle	L37	OSF	tested	8	15	10114	2640
+Vascular smooth muscle	L37	Pemphigoid	tested	4	15	11204	689
+Vascular smooth muscle	L37	Pemphigus	tested	2	15	11461	132
+Vascular smooth muscle	L37	Gingivitis	not_estimable_sample_counts	0	12	0	0
+Vascular smooth muscle	L37	Periodontitis	tested	8	12	6402	1545
+Vascular smooth muscle	L37	Apical Periodontitis	tested	5	12	6296	1327
+Vascular smooth muscle	L37	LPSCC	tested	8	4	6390	403
+Vascular smooth muscle	L37	Tonsillitis	not_estimable_sample_counts	0	1	0	0
+Vascular smooth muscle	L37	Sjögren's Disease	tested	10	12	5926	3
+Vascular smooth muscle	L37	Sicca	tested	7	12	5900	98
+Vascular smooth muscle	L37	Chronic Sialadenitis	not_estimable_sample_counts	0	12	0	0
+Vascular smooth muscle	L37	Pleomorphic Adenoma	not_estimable_sample_counts	1	12	0	0
+Vascular smooth muscle	L37	ACC	not_estimable_sample_counts	1	12	0	0
+Vascular smooth muscle	L37	Caries	tested	5	13	10555	0
+Vascular smooth muscle	L37	Pulpitis	not_estimable_sample_counts	1	13	0	0
+Lymphatic endothelial cell	L16	OSCC	tested	6	20	9932	664
+Lymphatic endothelial cell	L16	Leukoplakia	tested	6	5	11205	0
+Lymphatic endothelial cell	L16	OLP	tested	3	8	9029	82
+Lymphatic endothelial cell	L16	OSF	tested	5	8	8292	1805
+Lymphatic endothelial cell	L16	Pemphigoid	not_estimable_sample_counts	0	8	0	0
+Lymphatic endothelial cell	L16	Pemphigus	not_estimable_sample_counts	0	8	0	0
+Lymphatic endothelial cell	L16	Gingivitis	tested	2	7	9135	0
+Lymphatic endothelial cell	L16	Periodontitis	not_estimable_sample_counts	1	7	0	0
+Lymphatic endothelial cell	L16	Apical Periodontitis	not_estimable_sample_counts	0	7	0	0
+Lymphatic endothelial cell	L16	LPSCC	tested	10	2	10001	4
+Lymphatic endothelial cell	L16	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Lymphatic endothelial cell	L16	Sjögren's Disease	not_estimable_sample_counts	0	2	0	0
+Lymphatic endothelial cell	L16	Sicca	not_estimable_sample_counts	0	2	0	0
+Lymphatic endothelial cell	L16	Chronic Sialadenitis	not_estimable_sample_counts	0	2	0	0
+Lymphatic endothelial cell	L16	Pleomorphic Adenoma	not_estimable_sample_counts	0	2	0	0
+Lymphatic endothelial cell	L16	ACC	not_estimable_sample_counts	0	2	0	0
+Lymphatic endothelial cell	L16	Caries	not_estimable_sample_counts	0	0	0	0
+Lymphatic endothelial cell	L16	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Pericyte	L29	OSCC	not_estimable_sample_counts	1	15	0	0
+Pericyte	L29	Leukoplakia	not_estimable_sample_counts	3	0	0	0
+Pericyte	L29	OLP	tested	3	7	9295	50
+Pericyte	L29	OSF	tested	5	7	6737	235
+Pericyte	L29	Pemphigoid	tested	3	7	6392	51
+Pericyte	L29	Pemphigus	not_estimable_sample_counts	1	7	0	0
+Pericyte	L29	Gingivitis	not_estimable_sample_counts	0	8	0	0
+Pericyte	L29	Periodontitis	tested	10	8	6704	831
+Pericyte	L29	Apical Periodontitis	tested	5	8	7150	2642
+Pericyte	L29	LPSCC	tested	13	4	8770	1211
+Pericyte	L29	Tonsillitis	not_estimable_sample_counts	0	1	0	0
+Pericyte	L29	Sjögren's Disease	tested	6	5	5565	11
+Pericyte	L29	Sicca	tested	6	5	5416	51
+Pericyte	L29	Chronic Sialadenitis	not_estimable_sample_counts	0	5	0	0
+Pericyte	L29	Pleomorphic Adenoma	tested	2	5	5403	29
+Pericyte	L29	ACC	tested	2	5	5349	198
+Pericyte	L29	Caries	tested	6	13	9986	0
+Pericyte	L29	Pulpitis	tested	3	13	9526	255
+Suprabasal epithelium	L36	OSCC	tested	9	16	13560	3296
+Suprabasal epithelium	L36	Leukoplakia	tested	2	3	20455	4185
+Suprabasal epithelium	L36	OLP	tested	2	6	12271	68
+Suprabasal epithelium	L36	OSF	tested	3	6	12242	6
+Suprabasal epithelium	L36	Pemphigoid	tested	4	6	16266	51
+Suprabasal epithelium	L36	Pemphigus	not_estimable_sample_counts	1	6	0	0
+Suprabasal epithelium	L36	Gingivitis	tested	2	7	12082	0
+Suprabasal epithelium	L36	Periodontitis	tested	5	7	7667	453
+Suprabasal epithelium	L36	Apical Periodontitis	not_estimable_sample_counts	1	7	0	0
+Suprabasal epithelium	L36	LPSCC	tested	52	6	13809	3428
+Suprabasal epithelium	L36	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Suprabasal epithelium	L36	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Suprabasal epithelium	L36	Sicca	not_estimable_sample_counts	0	0	0	0
+Suprabasal epithelium	L36	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Suprabasal epithelium	L36	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Suprabasal epithelium	L36	ACC	not_estimable_sample_counts	0	0	0	0
+Suprabasal epithelium	L36	Caries	not_estimable_sample_counts	0	0	0	0
+Suprabasal epithelium	L36	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Arterial endothelial cell	L01	OSCC	not_estimable_sample_counts	1	24	0	0
+Arterial endothelial cell	L01	Leukoplakia	not_estimable_sample_counts	4	0	0	0
+Arterial endothelial cell	L01	OLP	tested	2	11	10589	1090
+Arterial endothelial cell	L01	OSF	not_estimable_sample_counts	1	11	0	0
+Arterial endothelial cell	L01	Pemphigoid	tested	4	11	8817	1178
+Arterial endothelial cell	L01	Pemphigus	not_estimable_sample_counts	0	11	0	0
+Arterial endothelial cell	L01	Gingivitis	not_estimable_sample_counts	0	13	0	0
+Arterial endothelial cell	L01	Periodontitis	tested	10	13	8772	2050
+Arterial endothelial cell	L01	Apical Periodontitis	tested	3	13	9634	1401
+Arterial endothelial cell	L01	LPSCC	not_estimable_sample_counts	6	1	0	0
+Arterial endothelial cell	L01	Tonsillitis	not_estimable_sample_counts	0	1	0	0
+Arterial endothelial cell	L01	Sjögren's Disease	tested	5	6	3711	0
+Arterial endothelial cell	L01	Sicca	tested	6	6	5336	5
+Arterial endothelial cell	L01	Chronic Sialadenitis	not_estimable_sample_counts	0	6	0	0
+Arterial endothelial cell	L01	Pleomorphic Adenoma	not_estimable_sample_counts	1	6	0	0
+Arterial endothelial cell	L01	ACC	not_estimable_sample_counts	0	6	0	0
+Arterial endothelial cell	L01	Caries	tested	5	14	10166	10
+Arterial endothelial cell	L01	Pulpitis	tested	2	14	10642	3
+Capillary endothelial cell	L05	OSCC	tested	3	26	11464	422
+Capillary endothelial cell	L05	Leukoplakia	tested	4	2	9745	36
+Capillary endothelial cell	L05	OLP	not_estimable_sample_counts	1	10	0	0
+Capillary endothelial cell	L05	OSF	not_estimable_sample_counts	0	10	0	0
+Capillary endothelial cell	L05	Pemphigoid	tested	2	10	10618	249
+Capillary endothelial cell	L05	Pemphigus	not_estimable_sample_counts	0	10	0	0
+Capillary endothelial cell	L05	Gingivitis	not_estimable_sample_counts	0	14	0	0
+Capillary endothelial cell	L05	Periodontitis	tested	10	14	10238	2609
+Capillary endothelial cell	L05	Apical Periodontitis	tested	4	14	10461	3089
+Capillary endothelial cell	L05	LPSCC	not_estimable_sample_counts	15	1	0	0
+Capillary endothelial cell	L05	Tonsillitis	not_estimable_sample_counts	0	1	0	0
+Capillary endothelial cell	L05	Sjögren's Disease	tested	8	11	7033	15
+Capillary endothelial cell	L05	Sicca	tested	6	11	5225	625
+Capillary endothelial cell	L05	Chronic Sialadenitis	not_estimable_sample_counts	0	11	0	0
+Capillary endothelial cell	L05	Pleomorphic Adenoma	tested	2	11	6783	35
+Capillary endothelial cell	L05	ACC	tested	2	11	6727	53
+Capillary endothelial cell	L05	Caries	tested	6	16	12679	30
+Capillary endothelial cell	L05	Pulpitis	tested	2	16	13703	0
+Skeletal muscle	L34	OSCC	tested	2	3	7939	980
+Skeletal muscle	L34	Leukoplakia	tested	2	2	3856	624
+Skeletal muscle	L34	OLP	not_estimable_sample_counts	0	1	0	0
+Skeletal muscle	L34	OSF	not_estimable_sample_counts	0	1	0	0
+Skeletal muscle	L34	Pemphigoid	not_estimable_sample_counts	1	1	0	0
+Skeletal muscle	L34	Pemphigus	not_estimable_sample_counts	0	1	0	0
+Skeletal muscle	L34	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Skeletal muscle	L34	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Skeletal muscle	L34	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Skeletal muscle	L34	LPSCC	not_estimable_sample_counts	0	2	0	0
+Skeletal muscle	L34	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Skeletal muscle	L34	Sjögren's Disease	not_estimable_sample_counts	0	1	0	0
+Skeletal muscle	L34	Sicca	not_estimable_sample_counts	0	1	0	0
+Skeletal muscle	L34	Chronic Sialadenitis	not_estimable_sample_counts	0	1	0	0
+Skeletal muscle	L34	Pleomorphic Adenoma	not_estimable_sample_counts	0	1	0	0
+Skeletal muscle	L34	ACC	not_estimable_sample_counts	1	1	0	0
+Skeletal muscle	L34	Caries	not_estimable_sample_counts	0	0	0	0
+Skeletal muscle	L34	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	OSCC	not_estimable_sample_counts	0	1	0	0
+Melanocyte	L21	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	OLP	not_estimable_sample_counts	0	1	0	0
+Melanocyte	L21	OSF	not_estimable_sample_counts	0	1	0	0
+Melanocyte	L21	Pemphigoid	not_estimable_sample_counts	3	1	0	0
+Melanocyte	L21	Pemphigus	not_estimable_sample_counts	0	1	0	0
+Melanocyte	L21	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	LPSCC	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Sicca	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	ACC	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Caries	not_estimable_sample_counts	0	0	0	0
+Melanocyte	L21	Pulpitis	not_estimable_sample_counts	0	0	0	0
+MAIT cell	L17	OSCC	tested	5	4	7849	0
+MAIT cell	L17	Leukoplakia	not_estimable_sample_counts	3	0	0	0
+MAIT cell	L17	OLP	not_estimable_sample_counts	2	0	0	0
+MAIT cell	L17	OSF	not_estimable_sample_counts	1	0	0	0
+MAIT cell	L17	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+MAIT cell	L17	Pemphigus	not_estimable_sample_counts	0	0	0	0
+MAIT cell	L17	Gingivitis	tested	2	4	4954	61
+MAIT cell	L17	Periodontitis	tested	2	4	3071	0
+MAIT cell	L17	Apical Periodontitis	not_estimable_sample_counts	1	4	0	0
+MAIT cell	L17	LPSCC	not_estimable_sample_counts	6	0	0	0
+MAIT cell	L17	Tonsillitis	not_estimable_sample_counts	2	0	0	0
+MAIT cell	L17	Sjögren's Disease	not_estimable_sample_counts	0	2	0	0
+MAIT cell	L17	Sicca	not_estimable_sample_counts	0	2	0	0
+MAIT cell	L17	Chronic Sialadenitis	not_estimable_sample_counts	0	2	0	0
+MAIT cell	L17	Pleomorphic Adenoma	not_estimable_sample_counts	0	2	0	0
+MAIT cell	L17	ACC	not_estimable_sample_counts	0	2	0	0
+MAIT cell	L17	Caries	not_estimable_sample_counts	2	1	0	0
+MAIT cell	L17	Pulpitis	not_estimable_sample_counts	1	1	0	0
+Junctional epithelium	L15	OSCC	not_estimable_sample_counts	0	3	0	0
+Junctional epithelium	L15	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	OLP	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	OSF	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Gingivitis	not_estimable_sample_counts	0	3	0	0
+Junctional epithelium	L15	Periodontitis	tested	4	3	10889	113
+Junctional epithelium	L15	Apical Periodontitis	tested	2	3	10644	47
+Junctional epithelium	L15	LPSCC	not_estimable_sample_counts	1	0	0	0
+Junctional epithelium	L15	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Sicca	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	ACC	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Caries	not_estimable_sample_counts	0	0	0	0
+Junctional epithelium	L15	Pulpitis	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	OSCC	not_estimable_sample_counts	1	1	0	0
+GC B cell	L09	Leukoplakia	not_estimable_sample_counts	1	1	0	0
+GC B cell	L09	OLP	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	OSF	not_estimable_sample_counts	1	0	0	0
+GC B cell	L09	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	Pemphigus	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	Gingivitis	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	Periodontitis	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	LPSCC	tested	16	3	8423	7
+GC B cell	L09	Tonsillitis	tested	34	16	16572	398
+GC B cell	L09	Sjögren's Disease	not_estimable_sample_counts	0	1	0	0
+GC B cell	L09	Sicca	not_estimable_sample_counts	0	1	0	0
+GC B cell	L09	Chronic Sialadenitis	not_estimable_sample_counts	0	1	0	0
+GC B cell	L09	Pleomorphic Adenoma	not_estimable_sample_counts	0	1	0	0
+GC B cell	L09	ACC	not_estimable_sample_counts	0	1	0	0
+GC B cell	L09	Caries	not_estimable_sample_counts	0	0	0	0
+GC B cell	L09	Pulpitis	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	OSCC	not_estimable_sample_counts	6	0	0	0
+HNSCC-associated epithelial	L13	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	OLP	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	OSF	not_estimable_sample_counts	1	0	0	0
+HNSCC-associated epithelial	L13	Pemphigoid	not_estimable_sample_counts	1	0	0	0
+HNSCC-associated epithelial	L13	Pemphigus	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Gingivitis	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Periodontitis	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	LPSCC	not_estimable_sample_counts	64	0	0	0
+HNSCC-associated epithelial	L13	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Sicca	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	ACC	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Caries	not_estimable_sample_counts	0	0	0	0
+HNSCC-associated epithelial	L13	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	OSCC	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	OLP	not_estimable_sample_counts	1	0	0	0
+Schwann cell	L33	OSF	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Pemphigoid	not_estimable_sample_counts	1	0	0	0
+Schwann cell	L33	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	LPSCC	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Sicca	not_estimable_sample_counts	2	0	0	0
+Schwann cell	L33	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	ACC	not_estimable_sample_counts	0	0	0	0
+Schwann cell	L33	Caries	tested	7	16	12444	0
+Schwann cell	L33	Pulpitis	tested	3	16	13723	14
+Osteoclast	L28	OSCC	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	OLP	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	OSF	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Periodontitis	not_estimable_sample_counts	1	0	0	0
+Osteoclast	L28	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	LPSCC	not_estimable_sample_counts	1	0	0	0
+Osteoclast	L28	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Sicca	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	ACC	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Caries	not_estimable_sample_counts	0	0	0	0
+Osteoclast	L28	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	OSCC	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	OLP	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	OSF	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	LPSCC	tested	7	2	12663	0
+Specialized epithelium	L35	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Sicca	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	ACC	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Caries	not_estimable_sample_counts	0	0	0	0
+Specialized epithelium	L35	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	OSCC	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	OLP	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	OSF	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	LPSCC	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Sjögren's Disease	tested	18	24	13937	227
+Acinar epithelium	L00	Sicca	tested	9	24	15021	1860
+Acinar epithelium	L00	Chronic Sialadenitis	tested	5	24	17458	3
+Acinar epithelium	L00	Pleomorphic Adenoma	tested	2	24	20129	2478
+Acinar epithelium	L00	ACC	tested	2	24	20044	2354
+Acinar epithelium	L00	Caries	not_estimable_sample_counts	0	0	0	0
+Acinar epithelium	L00	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	OSCC	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	OLP	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	OSF	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	LPSCC	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Sjögren's Disease	tested	16	22	13352	371
+Ductal epithelium	L07	Sicca	tested	8	22	14000	1610
+Ductal epithelium	L07	Chronic Sialadenitis	tested	3	22	15291	5
+Ductal epithelium	L07	Pleomorphic Adenoma	not_estimable_sample_counts	1	22	0	0
+Ductal epithelium	L07	ACC	tested	2	22	16288	4436
+Ductal epithelium	L07	Caries	not_estimable_sample_counts	0	0	0	0
+Ductal epithelium	L07	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	OSCC	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	OLP	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	OSF	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	LPSCC	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Sjögren's Disease	tested	5	13	7438	0
+Myoepithelium	L24	Sicca	tested	4	13	7759	17
+Myoepithelium	L24	Chronic Sialadenitis	not_estimable_sample_counts	1	13	0	0
+Myoepithelium	L24	Pleomorphic Adenoma	not_estimable_sample_counts	0	13	0	0
+Myoepithelium	L24	ACC	not_estimable_sample_counts	1	13	0	0
+Myoepithelium	L24	Caries	not_estimable_sample_counts	0	0	0	0
+Myoepithelium	L24	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	OSCC	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	OLP	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	OSF	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	LPSCC	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Sicca	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Pleomorphic Adenoma	not_estimable_sample_counts	4	0	0	0
+Glandular epithelial cell	L11	ACC	not_estimable_sample_counts	2	0	0	0
+Glandular epithelial cell	L11	Caries	not_estimable_sample_counts	0	0	0	0
+Glandular epithelial cell	L11	Pulpitis	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	OSCC	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Leukoplakia	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	OLP	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	OSF	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Pemphigoid	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Pemphigus	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Gingivitis	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Periodontitis	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Apical Periodontitis	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	LPSCC	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Tonsillitis	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Sjögren's Disease	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Sicca	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Chronic Sialadenitis	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Pleomorphic Adenoma	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	ACC	not_estimable_sample_counts	0	0	0	0
+Pulp stroma	L31	Caries	tested	8	17	16170	0
+Pulp stroma	L31	Pulpitis	tested	2	17	18900	1

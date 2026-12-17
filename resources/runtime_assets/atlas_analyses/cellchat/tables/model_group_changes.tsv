@@ -1,0 +1,13 @@
+model_id	changed_group_cells
+NI6_Healthy	0
+AXL_Healthy	0
+Macrophage CXCL9+_Healthy	0
+Mast cell_Healthy	0
+Neutrophil_Healthy	0
+same_L2_Healthy	0
+NI6_Periodontitis	145
+AXL_Periodontitis	0
+Macrophage CXCL9+_Periodontitis	0
+Mast cell_Periodontitis	0
+Neutrophil_Periodontitis	0
+same_L2_PD	0
